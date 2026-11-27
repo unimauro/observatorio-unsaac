@@ -1,0 +1,5228 @@
+{
+ "_meta": {
+  "titulo": "Presupuesto del comedor universitario y bienestar estudiantil — UNSAAC (pliego 511)",
+  "fuente": "Consulta Amigable MEF (apps5.mineco.gob.pe/transparencia/Navegador/), modo Actividades y Proyectos; Gobierno Nacional > Sector 10 Educación > Pliego 511 U.N. de San Antonio Abad del Cusco.",
+  "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/default.aspx",
+  "corte": "2026-11-16",
+  "extraido": "2026-11-16",
+  "unidad": "S/ corrientes",
+  "definiciones": {
+   "comedor_alimentos": "Específica 2.3.1.1.1.1 'Alimentos y bebidas para consumo humano' dentro de la actividad 5005863 BIENESTAR Y ASISTENCIA SOCIAL (producto 3000786 SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE, PP 0066). Es la mejor aproximación pública a los víveres del comedor.",
+   "bienestar_asistencia_social": "Actividad 5005863 completa (incluye comedor, pero también salud, servicio social, deporte/cultura, personal CAS, etc.).",
+   "columnas": "pia=Presupuesto Inicial de Apertura, pim=Presupuesto Institucional Modificado, cert=certificado, comp_anual=compromiso anual, dev=devengado (gasto reconocido), gir=girado (pagado)."
+  },
+  "caveats": [
+   "La Consulta Amigable no muestra el nombre de la META presupuestal; 'comedor' se infiere por actividad (Bienestar) + específica (alimentos consumo humano). Gastos del comedor en otras específicas (gas, menaje, personal CAS, servicios de terceros) quedan dentro de 'bienestar_asistencia_social' pero mezclados con otros servicios de bienestar.",
+   "Hay alimentos para consumo humano también en otras actividades (Gestión Administrativa, Unidades de Enseñanza y Producción, etc.) que NO se cuentan como comedor (pueden ser refrigerios, eventos, centros de producción).",
+   "Devengado = gasto reconocido contablemente, no raciones servidas. Las compras de víveres pueden ser por lotes; un mes sin devengado no implica que no se haya servido comida, ni viceversa.",
+   "2026 es parcial (corte 16-nov-2026). Noviembre está incompleto. La proyección es aritmética simple (promedio ene-oct), no considera calendario académico, vacaciones, ni contratos ya comprometidos con entregas programadas.",
+   "La API SQL de Datos Abiertos MEF devolvió 404 el 16-nov-2026; no se pudieron obtener nombres de meta ni detalle por META_NOMBRE. Reintentar para confirmar la meta del comedor."
+  ]
+ },
+ "serie": [
+  {
+   "year": 2018,
+   "comedor_alimentos": {
+    "pia": 6693052.0,
+    "pim": 6127964.0,
+    "cert": 4168217.0,
+    "comp_anual": 4168212.0,
+    "dev": 4168155.0,
+    "gir": 4168155.0,
+    "avance_pct": 68.0
+   },
+   "bienestar_asistencia_social": {
+    "pia": 7799610.0,
+    "pim": 7079135.0,
+    "cert": 5053178.0,
+    "comp_anual": 5052815.0,
+    "dev": 5050898.0,
+    "gir": 5050714.0,
+    "avance_pct": 71.3
+   },
+   "producto_apoyo_estudiante": {
+    "pia": 8101930.0,
+    "pim": 7533387.0,
+    "cert": 5359255.0,
+    "dev": 5356426.0,
+    "avance_pct": 71.1
+   },
+   "alimentos_consumo_humano_todo_pliego": {
+    "pia": 9083147.0,
+    "pim": 8016790.0,
+    "cert": 6014337.0,
+    "dev": 6012470.0,
+    "avance_pct": 75.0
+   },
+   "parcial": false
+  },
+  {
+   "year": 2019,
+   "comedor_alimentos": {
+    "pia": 8276434.0,
+    "pim": 6775569.0,
+    "cert": 6198321.0,
+    "comp_anual": 4410683.0,
+    "dev": 4397678.0,
+    "gir": 4397678.0,
+    "avance_pct": 64.9
+   },
+   "bienestar_asistencia_social": {
+    "pia": 9581032.0,
+    "pim": 7722716.0,
+    "cert": 7011833.0,
+    "comp_anual": 5224175.0,
+    "dev": 5210334.0,
+    "gir": 5209693.0,
+    "avance_pct": 67.5
+   },
+   "producto_apoyo_estudiante": {
+    "pia": 10441491.0,
+    "pim": 9664638.0,
+    "cert": 8903874.0,
+    "dev": 6830555.0,
+    "avance_pct": 70.7
+   },
+   "alimentos_consumo_humano_todo_pliego": {
+    "pia": 10545984.0,
+    "pim": 11081646.0,
+    "cert": 8149179.0,
+    "dev": 6348483.0,
+    "avance_pct": 57.3
+   },
+   "parcial": false
+  },
+  {
+   "year": 2020,
+   "comedor_alimentos": {
+    "pia": 7390055.0,
+    "pim": 6454915.0,
+    "cert": 2696466.0,
+    "comp_anual": 2693977.0,
+    "dev": 2693977.0,
+    "gir": 2693977.0,
+    "avance_pct": 41.7
+   },
+   "bienestar_asistencia_social": {
+    "pia": 8595805.0,
+    "pim": 7196926.0,
+    "cert": 3075846.0,
+    "comp_anual": 3073357.0,
+    "dev": 3073357.0,
+    "gir": 3073357.0,
+    "avance_pct": 42.7
+   },
+   "producto_apoyo_estudiante": {
+    "pia": 9388125.0,
+    "pim": 7865607.0,
+    "cert": 3494933.0,
+    "dev": 3492244.0,
+    "avance_pct": 44.4
+   },
+   "alimentos_consumo_humano_todo_pliego": {
+    "pia": 13094214.0,
+    "pim": 12078420.0,
+    "cert": 3297812.0,
+    "dev": 3295323.0,
+    "avance_pct": 27.3
+   },
+   "parcial": false
+  },
+  {
+   "year": 2021,
+   "comedor_alimentos": {
+    "pia": 7479255.0,
+    "pim": 5988511.0,
+    "cert": 1157640.0,
+    "comp_anual": 1157640.0,
+    "dev": 1157640.0,
+    "gir": 1157640.0,
+    "avance_pct": 19.3
+   },
+   "bienestar_asistencia_social": {
+    "pia": 8769948.0,
+    "pim": 7661331.0,
+    "cert": 2151439.0,
+    "comp_anual": 2151439.0,
+    "dev": 2151439.0,
+    "gir": 2151359.0,
+    "avance_pct": 28.1
+   },
+   "producto_apoyo_estudiante": {
+    "pia": 9539065.0,
+    "pim": 8297423.0,
+    "cert": 2334697.0,
+    "dev": 2331997.0,
+    "avance_pct": 28.1
+   },
+   "alimentos_consumo_humano_todo_pliego": {
+    "pia": 11113455.0,
+    "pim": 11345377.0,
+    "cert": 3233944.0,
+    "dev": 3231265.0,
+    "avance_pct": 28.5
+   },
+   "parcial": false
+  },
+  {
+   "year": 2022,
+   "comedor_alimentos": {
+    "pia": 4464200.0,
+    "pim": 2991346.0,
+    "cert": 2945262.0,
+    "comp_anual": 2945252.0,
+    "dev": 2772193.0,
+    "gir": 2772193.0,
+    "avance_pct": 92.7
+   },
+   "bienestar_asistencia_social": {
+    "pia": 5606033.0,
+    "pim": 4221708.0,
+    "cert": 4137914.0,
+    "comp_anual": 4129904.0,
+    "dev": 3943915.0,
+    "gir": 3943915.0,
+    "avance_pct": 93.4
+   },
+   "producto_apoyo_estudiante": {
+    "pia": 6335150.0,
+    "pim": 4786392.0,
+    "cert": 4677548.0,
+    "dev": 4446499.0,
+    "avance_pct": 92.9
+   },
+   "alimentos_consumo_humano_todo_pliego": {
+    "pia": 7278400.0,
+    "pim": 8443324.0,
+    "cert": 8348952.0,
+    "dev": 8175884.0,
+    "avance_pct": 96.8
+   },
+   "parcial": false
+  },
+  {
+   "year": 2023,
+   "comedor_alimentos": {
+    "pia": 4329752.0,
+    "pim": 2278057.0,
+    "cert": 2176917.0,
+    "comp_anual": 2176917.0,
+    "dev": 2176917.0,
+    "gir": 2176917.0,
+    "avance_pct": 95.6
+   },
+   "bienestar_asistencia_social": {
+    "pia": 5316292.0,
+    "pim": 3689585.0,
+    "cert": 3550638.0,
+    "comp_anual": 3550192.0,
+    "dev": 3525816.0,
+    "gir": 3525816.0,
+    "avance_pct": 95.6
+   },
+   "producto_apoyo_estudiante": {
+    "pia": 5757409.0,
+    "pim": 3914223.0,
+    "cert": 3766100.0,
+    "dev": 3740778.0,
+    "avance_pct": 95.6
+   },
+   "alimentos_consumo_humano_todo_pliego": {
+    "pia": 9130338.0,
+    "pim": 7182623.0,
+    "cert": 7055422.0,
+    "dev": 7055359.0,
+    "avance_pct": 98.2
+   },
+   "parcial": false
+  },
+  {
+   "year": 2024,
+   "comedor_alimentos": {
+    "pia": 3500000.0,
+    "pim": 1075194.0,
+    "cert": 2789154.0,
+    "comp_anual": 2788708.0,
+    "dev": 2788708.0,
+    "gir": 2788708.0,
+    "avance_pct": 259.4
+   },
+   "bienestar_asistencia_social": {
+    "pia": 5763432.0,
+    "pim": 4873135.0,
+    "cert": 4680899.0,
+    "comp_anual": 4679954.0,
+    "dev": 4677692.0,
+    "gir": 4677662.0,
+    "avance_pct": 96.0
+   },
+   "producto_apoyo_estudiante": {
+    "pia": 6092963.0,
+    "pim": 5400850.0,
+    "cert": 5124370.0,
+    "dev": 5093155.0,
+    "avance_pct": 94.3
+   },
+   "alimentos_consumo_humano_todo_pliego": {
+    "pia": 9976232.0,
+    "pim": 4231738.0,
+    "cert": 5749406.0,
+    "dev": 5748960.0,
+    "avance_pct": 135.9
+   },
+   "parcial": false
+  },
+  {
+   "year": 2025,
+   "comedor_alimentos": {
+    "pia": 4478977.0,
+    "pim": 3108653.0,
+    "cert": 2928524.0,
+    "comp_anual": 2914851.0,
+    "dev": 2914851.0,
+    "gir": 2914851.0,
+    "avance_pct": 93.8
+   },
+   "bienestar_asistencia_social": {
+    "pia": 5729202.0,
+    "pim": 6146274.0,
+    "cert": 5741636.0,
+    "comp_anual": 5694002.0,
+    "dev": 5622908.0,
+    "gir": 5622908.0,
+    "avance_pct": 91.5
+   },
+   "producto_apoyo_estudiante": {
+    "pia": 6187432.0,
+    "pim": 6247316.0,
+    "cert": 5842678.0,
+    "dev": 5723173.0,
+    "avance_pct": 91.6
+   },
+   "alimentos_consumo_humano_todo_pliego": {
+    "pia": 9048377.0,
+    "pim": 6295674.0,
+    "cert": 5928921.0,
+    "dev": 5866709.0,
+    "avance_pct": 93.2
+   },
+   "parcial": false
+  },
+  {
+   "year": 2026,
+   "comedor_alimentos": {
+    "pia": 3000000.0,
+    "pim": 4427636.0,
+    "cert": 4059405.0,
+    "comp_anual": 2663712.0,
+    "dev": 2261466.0,
+    "gir": 2261466.0,
+    "avance_pct": 51.1
+   },
+   "bienestar_asistencia_social": {
+    "pia": 4612263.0,
+    "pim": 7116383.0,
+    "cert": 6707436.0,
+    "comp_anual": 4781159.0,
+    "dev": 3683935.0,
+    "gir": 3639883.0,
+    "avance_pct": 51.8
+   },
+   "producto_apoyo_estudiante": {
+    "pia": 5324179.0,
+    "pim": 8395496.0,
+    "cert": 7640787.0,
+    "dev": 3929136.0,
+    "avance_pct": 46.8
+   },
+   "alimentos_consumo_humano_todo_pliego": {
+    "pia": 6960523.0,
+    "pim": 7836791.0,
+    "cert": 6873295.0,
+    "dev": 4394534.0,
+    "avance_pct": 56.1
+   },
+   "parcial": true
+  }
+ ],
+ "detalle_anual": {
+  "2018": {
+   "year": 2018,
+   "actividades_apoyo_estudiante": [
+    {
+     "code": "5005862",
+     "name": "APOYO ACADEMICO",
+     "pia": 70000.0,
+     "pim": 88803.0,
+     "cert": 88135.0,
+     "comp_anual": 88135.0,
+     "comp_mensual": 88135.0,
+     "dev": 87585.0,
+     "gir": 87097.0,
+     "avance_pct": 98.6
+    },
+    {
+     "code": "5005863",
+     "name": "BIENESTAR Y ASISTENCIA SOCIAL",
+     "pia": 7799610.0,
+     "pim": 7079135.0,
+     "cert": 5053178.0,
+     "comp_anual": 5052815.0,
+     "comp_mensual": 5050955.0,
+     "dev": 5050898.0,
+     "gir": 5050714.0,
+     "avance_pct": 71.3
+    },
+    {
+     "code": "5005864",
+     "name": "SERVICIOS EDUCACIONALES COMPLEMENTARIOS",
+     "pia": 232320.0,
+     "pim": 365449.0,
+     "cert": 217942.0,
+     "comp_anual": 217942.0,
+     "comp_mensual": 217942.0,
+     "dev": 217942.0,
+     "gir": 211022.0,
+     "avance_pct": 59.6
+    }
+   ],
+   "producto_apoyo_estudiante": {
+    "code": "3000786",
+    "name": "SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
+    "pia": 8101930.0,
+    "pim": 7533387.0,
+    "cert": 5359255.0,
+    "comp_anual": 5358893.0,
+    "comp_mensual": 5357033.0,
+    "dev": 5356426.0,
+    "gir": 5348832.0,
+    "avance_pct": 71.1
+   },
+   "bienestar_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 6693052.0,
+     "pim": 6127964.0,
+     "cert": 4168217.0,
+     "comp_anual": 4168212.0,
+     "comp_mensual": 4168212.0,
+     "dev": 4168155.0,
+     "gir": 4168155.0,
+     "avance_pct": 68.0
+    }
+   ],
+   "bienestar_alimentos_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 663684.0,
+     "comp_anual": 26676.0,
+     "comp_mensual": 26677.0,
+     "dev": 26677.0,
+     "gir": 26677.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 414175.0,
+     "comp_anual": 248340.0,
+     "comp_mensual": 196455.0,
+     "dev": 195496.0,
+     "gir": 195496.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 518001.0,
+     "comp_anual": 902268.0,
+     "comp_mensual": 449690.0,
+     "dev": 427530.0,
+     "gir": 427530.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 362688.0,
+     "comp_anual": 340880.0,
+     "comp_mensual": 85494.0,
+     "dev": 108614.0,
+     "gir": 108614.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 41514.0,
+     "comp_anual": 41514.0,
+     "comp_mensual": 113789.0,
+     "dev": 82437.0,
+     "gir": 82437.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": -302493.0,
+     "comp_anual": 10237.0,
+     "comp_mensual": 65192.0,
+     "dev": 72078.0,
+     "gir": 72078.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 304219.0,
+     "comp_anual": 504384.0,
+     "comp_mensual": 337144.0,
+     "dev": 298501.0,
+     "gir": 298501.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": 83784.0,
+     "comp_anual": 235705.0,
+     "comp_mensual": 304645.0,
+     "dev": 273365.0,
+     "gir": 273365.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 749961.0,
+     "comp_anual": 47615.0,
+     "comp_mensual": 137467.0,
+     "dev": 231857.0,
+     "gir": 231857.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": 2191038.0,
+     "comp_anual": 299593.0,
+     "comp_mensual": 454160.0,
+     "dev": 361376.0,
+     "gir": 361376.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": -166684.0,
+     "comp_anual": 181220.0,
+     "comp_mensual": 502502.0,
+     "dev": 195164.0,
+     "gir": 195164.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": -691670.0,
+     "comp_anual": 1329778.0,
+     "comp_mensual": 1494995.0,
+     "dev": 1895060.0,
+     "gir": 1895060.0
+    }
+   ],
+   "bienestar_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 806895.0,
+     "comp_anual": 59847.0,
+     "comp_mensual": 51572.0,
+     "dev": 29903.0,
+     "gir": 29644.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 606124.0,
+     "comp_anual": 416034.0,
+     "comp_mensual": 240268.0,
+     "dev": 238182.0,
+     "gir": 238441.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 549688.0,
+     "comp_anual": 937825.0,
+     "comp_mensual": 515276.0,
+     "dev": 506379.0,
+     "gir": 506379.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 504917.0,
+     "comp_anual": 483689.0,
+     "comp_mensual": 232783.0,
+     "dev": 169672.0,
+     "gir": 169481.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 58286.0,
+     "comp_anual": 58286.0,
+     "comp_mensual": 129336.0,
+     "dev": 183387.0,
+     "gir": 183578.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": -273679.0,
+     "comp_anual": 122322.0,
+     "comp_mensual": 185007.0,
+     "dev": 200176.0,
+     "gir": 200176.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 437225.0,
+     "comp_anual": 530898.0,
+     "comp_mensual": 396659.0,
+     "dev": 340189.0,
+     "gir": 340189.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": 86934.0,
+     "comp_anual": 239010.0,
+     "comp_mensual": 341904.0,
+     "dev": 310623.0,
+     "gir": 310623.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 808781.0,
+     "comp_anual": 107386.0,
+     "comp_mensual": 211835.0,
+     "dev": 311041.0,
+     "gir": 285001.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": 2217172.0,
+     "comp_anual": 330001.0,
+     "comp_mensual": 485198.0,
+     "dev": 411261.0,
+     "gir": 420952.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": -155199.0,
+     "comp_anual": 299138.0,
+     "comp_mensual": 538981.0,
+     "dev": 217699.0,
+     "gir": 234048.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": -593966.0,
+     "comp_anual": 1468382.0,
+     "comp_mensual": 1722138.0,
+     "dev": 2132388.0,
+     "gir": 2132203.0
+    }
+   ],
+   "bienestar_generica": [
+    {
+     "code": "5-23",
+     "name": "BIENES Y SERVICIOS",
+     "pia": 7722610.0,
+     "pim": 7043313.0,
+     "cert": 5033102.0,
+     "comp_anual": 5032739.0,
+     "comp_mensual": 5030879.0,
+     "dev": 5030822.0,
+     "gir": 5030638.0,
+     "avance_pct": 71.4
+    },
+    {
+     "code": "5-25",
+     "name": "OTROS GASTOS",
+     "pia": 57000.0,
+     "pim": 18072.0,
+     "cert": 10186.0,
+     "comp_anual": 10186.0,
+     "comp_mensual": 10186.0,
+     "dev": 10186.0,
+     "gir": 10186.0,
+     "avance_pct": 56.4
+    },
+    {
+     "code": "6-26",
+     "name": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 20000.0,
+     "pim": 17750.0,
+     "cert": 9890.0,
+     "comp_anual": 9890.0,
+     "comp_mensual": 9890.0,
+     "dev": 9890.0,
+     "gir": 9890.0,
+     "avance_pct": 55.7
+    }
+   ],
+   "pliego_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 9083147.0,
+     "pim": 8016790.0,
+     "cert": 6014337.0,
+     "comp_anual": 6012527.0,
+     "comp_mensual": 6012527.0,
+     "dev": 6012470.0,
+     "gir": 6012470.0,
+     "avance_pct": 75.0
+    },
+    {
+     "code": "2",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+     "pia": 800500.0,
+     "pim": 868266.0,
+     "cert": 868265.0,
+     "comp_anual": 794267.0,
+     "comp_mensual": 794266.0,
+     "dev": 794266.0,
+     "gir": 794266.0,
+     "avance_pct": 91.5
+    }
+   ]
+  },
+  "2019": {
+   "year": 2019,
+   "actividades_apoyo_estudiante": [
+    {
+     "code": "5005862",
+     "name": "APOYO ACADEMICO",
+     "pia": 648680.0,
+     "pim": 780431.0,
+     "cert": 780130.0,
+     "comp_anual": 780130.0,
+     "comp_mensual": 780130.0,
+     "dev": 779980.0,
+     "gir": 779804.0,
+     "avance_pct": 99.9
+    },
+    {
+     "code": "5005863",
+     "name": "BIENESTAR Y ASISTENCIA SOCIAL",
+     "pia": 9581032.0,
+     "pim": 7722716.0,
+     "cert": 7011833.0,
+     "comp_anual": 5224175.0,
+     "comp_mensual": 5211170.0,
+     "dev": 5210334.0,
+     "gir": 5209693.0,
+     "avance_pct": 67.5
+    },
+    {
+     "code": "5005864",
+     "name": "SERVICIOS EDUCACIONALES COMPLEMENTARIOS",
+     "pia": 211779.0,
+     "pim": 1161491.0,
+     "cert": 1111912.0,
+     "comp_anual": 842000.0,
+     "comp_mensual": 842000.0,
+     "dev": 840241.0,
+     "gir": 818162.0,
+     "avance_pct": 72.3
+    }
+   ],
+   "producto_apoyo_estudiante": {
+    "code": "3000786",
+    "name": "SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
+    "pia": 10441491.0,
+    "pim": 9664638.0,
+    "cert": 8903874.0,
+    "comp_anual": 6846305.0,
+    "comp_mensual": 6833300.0,
+    "dev": 6830555.0,
+    "gir": 6807659.0,
+    "avance_pct": 70.7
+   },
+   "bienestar_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 8276434.0,
+     "pim": 6775569.0,
+     "cert": 6198321.0,
+     "comp_anual": 4410683.0,
+     "comp_mensual": 4397678.0,
+     "dev": 4397678.0,
+     "gir": 4397678.0,
+     "avance_pct": 64.9
+    }
+   ],
+   "bienestar_alimentos_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": -87894.0,
+     "comp_anual": -7573.0,
+     "comp_mensual": 11332.0,
+     "dev": 11332.0,
+     "gir": 11332.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 1110602.0,
+     "comp_anual": 668979.0,
+     "comp_mensual": 400064.0,
+     "dev": 276017.0,
+     "gir": 276017.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 4390022.0,
+     "comp_anual": 245022.0,
+     "comp_mensual": 245022.0,
+     "dev": 312181.0,
+     "gir": 312181.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 149666.0,
+     "comp_anual": 149666.0,
+     "comp_mensual": 127927.0,
+     "dev": 120689.0,
+     "gir": 120689.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 43627.0,
+     "comp_anual": 346627.0,
+     "comp_mensual": 368366.0,
+     "dev": 408935.0,
+     "gir": 408935.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": 154731.0,
+     "comp_anual": 930651.0,
+     "comp_mensual": 542691.0,
+     "dev": 566248.0,
+     "gir": 566248.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": -459985.0,
+     "comp_anual": -184674.0,
+     "comp_mensual": 190281.0,
+     "dev": 185248.0,
+     "gir": 185248.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": -521860.0,
+     "comp_anual": 288061.0,
+     "comp_mensual": 288061.0,
+     "dev": 255218.0,
+     "gir": 255218.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 231789.0,
+     "comp_anual": 137988.0,
+     "comp_mensual": 168902.0,
+     "dev": 145078.0,
+     "gir": 145078.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": 302979.0,
+     "comp_anual": 213604.0,
+     "comp_mensual": 195661.0,
+     "dev": 240825.0,
+     "gir": 240825.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": 630389.0,
+     "comp_anual": -47978.0,
+     "comp_mensual": 190022.0,
+     "dev": 77254.0,
+     "gir": 77254.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": 254257.0,
+     "comp_anual": 1670310.0,
+     "comp_mensual": 1669348.0,
+     "dev": 1798654.0,
+     "gir": 1798654.0
+    }
+   ],
+   "bienestar_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": -77689.0,
+     "comp_anual": 3947.0,
+     "comp_mensual": 22082.0,
+     "dev": 22082.0,
+     "gir": 22082.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 1274558.0,
+     "comp_anual": 728099.0,
+     "comp_mensual": 459984.0,
+     "dev": 330437.0,
+     "gir": 330437.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 4427578.0,
+     "comp_anual": 300333.0,
+     "comp_mensual": 300333.0,
+     "dev": 372992.0,
+     "gir": 372992.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 188927.0,
+     "comp_anual": 174527.0,
+     "comp_mensual": 152392.0,
+     "dev": 133757.0,
+     "gir": 133757.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 506495.0,
+     "comp_anual": 357678.0,
+     "comp_mensual": 379417.0,
+     "dev": 431383.0,
+     "gir": 431383.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": 254192.0,
+     "comp_anual": 1054213.0,
+     "comp_mensual": 665338.0,
+     "dev": 649861.0,
+     "gir": 578259.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": -354985.0,
+     "comp_anual": -68227.0,
+     "comp_mensual": 306698.0,
+     "dev": 302604.0,
+     "gir": 374206.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": -457907.0,
+     "comp_anual": 352965.0,
+     "comp_mensual": 351988.0,
+     "dev": 312004.0,
+     "gir": 311684.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 325310.0,
+     "comp_anual": 187177.0,
+     "comp_mensual": 218245.0,
+     "dev": 233045.0,
+     "gir": 233181.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": -81209.0,
+     "comp_anual": 239774.0,
+     "comp_mensual": 222115.0,
+     "dev": 273606.0,
+     "gir": 273606.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": 646228.0,
+     "comp_anual": 46615.0,
+     "comp_mensual": 285155.0,
+     "dev": 140646.0,
+     "gir": 140831.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": 360333.0,
+     "comp_anual": 1847072.0,
+     "comp_mensual": 1847421.0,
+     "dev": 2007916.0,
+     "gir": 2007275.0
+    }
+   ],
+   "bienestar_generica": [
+    {
+     "code": "5-23",
+     "name": "BIENES Y SERVICIOS",
+     "pia": 9556032.0,
+     "pim": 7701013.0,
+     "cert": 6994303.0,
+     "comp_anual": 5206645.0,
+     "comp_mensual": 5193640.0,
+     "dev": 5192804.0,
+     "gir": 5192163.0,
+     "avance_pct": 67.4
+    },
+    {
+     "code": "5-25",
+     "name": "OTROS GASTOS",
+     "pia": 25000.0,
+     "pim": 13503.0,
+     "cert": 9330.0,
+     "comp_anual": 9330.0,
+     "comp_mensual": 9330.0,
+     "dev": 9330.0,
+     "gir": 9330.0,
+     "avance_pct": 69.1
+    },
+    {
+     "code": "6-26",
+     "name": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 0.0,
+     "pim": 8200.0,
+     "cert": 8200.0,
+     "comp_anual": 8200.0,
+     "comp_mensual": 8200.0,
+     "dev": 8200.0,
+     "gir": 8200.0,
+     "avance_pct": 100.0
+    }
+   ],
+   "pliego_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 10545984.0,
+     "pim": 11081646.0,
+     "cert": 8149179.0,
+     "comp_anual": 6361541.0,
+     "comp_mensual": 6348536.0,
+     "dev": 6348483.0,
+     "gir": 6348483.0,
+     "avance_pct": 57.3
+    },
+    {
+     "code": "2",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+     "pia": 827500.0,
+     "pim": 1168872.0,
+     "cert": 1038338.0,
+     "comp_anual": 869085.0,
+     "comp_mensual": 833389.0,
+     "dev": 833389.0,
+     "gir": 833389.0,
+     "avance_pct": 71.3
+    }
+   ]
+  },
+  "2020": {
+   "year": 2020,
+   "actividades_apoyo_estudiante": [
+    {
+     "code": "5005862",
+     "name": "APOYO ACADEMICO",
+     "pia": 140000.0,
+     "pim": 49398.0,
+     "cert": 49245.0,
+     "comp_anual": 49245.0,
+     "comp_mensual": 49045.0,
+     "dev": 49045.0,
+     "gir": 48745.0,
+     "avance_pct": 99.3
+    },
+    {
+     "code": "5005863",
+     "name": "BIENESTAR Y ASISTENCIA SOCIAL",
+     "pia": 8595805.0,
+     "pim": 7196926.0,
+     "cert": 3075846.0,
+     "comp_anual": 3073357.0,
+     "comp_mensual": 3073357.0,
+     "dev": 3073357.0,
+     "gir": 3073357.0,
+     "avance_pct": 42.7
+    },
+    {
+     "code": "5005864",
+     "name": "SERVICIOS EDUCACIONALES COMPLEMENTARIOS",
+     "pia": 652320.0,
+     "pim": 619283.0,
+     "cert": 369842.0,
+     "comp_anual": 369842.0,
+     "comp_mensual": 369842.0,
+     "dev": 369842.0,
+     "gir": 366413.0,
+     "avance_pct": 59.7
+    }
+   ],
+   "producto_apoyo_estudiante": {
+    "code": "3000786",
+    "name": "SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
+    "pia": 9388125.0,
+    "pim": 7865607.0,
+    "cert": 3494933.0,
+    "comp_anual": 3492444.0,
+    "comp_mensual": 3492244.0,
+    "dev": 3492244.0,
+    "gir": 3488515.0,
+    "avance_pct": 44.4
+   },
+   "bienestar_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 7390055.0,
+     "pim": 6454915.0,
+     "cert": 2696466.0,
+     "comp_anual": 2693977.0,
+     "comp_mensual": 2693977.0,
+     "dev": 2693977.0,
+     "gir": 2693977.0,
+     "avance_pct": 41.7
+    }
+   ],
+   "bienestar_alimentos_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 1520418.0,
+     "comp_anual": 20451.0,
+     "comp_mensual": 20451.0,
+     "dev": 20451.0,
+     "gir": 20451.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 1382496.0,
+     "comp_anual": 1201971.0,
+     "comp_mensual": 1149113.0,
+     "dev": 884262.0,
+     "gir": 884262.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 118478.0,
+     "comp_anual": 114544.0,
+     "comp_mensual": 125512.0,
+     "dev": 405724.0,
+     "gir": 402113.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 7285.0,
+     "comp_anual": 7285.0,
+     "comp_mensual": 7285.0,
+     "dev": 7285.0,
+     "gir": 10896.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 0.0,
+     "comp_anual": 0.0,
+     "comp_mensual": 0.0,
+     "dev": 2489.0,
+     "gir": -15361.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": -17850.0,
+     "comp_anual": -16405.0,
+     "comp_mensual": 1445.0,
+     "dev": -17850.0,
+     "gir": 0.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": -1089014.0,
+     "comp_anual": 242385.0,
+     "comp_mensual": 242385.0,
+     "dev": 243829.0,
+     "gir": 243829.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": 461092.0,
+     "comp_anual": 809086.0,
+     "comp_mensual": 833126.0,
+     "dev": 451925.0,
+     "gir": 451925.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": 393643.0,
+     "comp_anual": 3240.0,
+     "comp_mensual": 3240.0,
+     "dev": 350891.0,
+     "gir": 350891.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": -80082.0,
+     "comp_anual": 311421.0,
+     "comp_mensual": 311421.0,
+     "dev": 344971.0,
+     "gir": 344971.0
+    }
+   ],
+   "bienestar_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 1523515.0,
+     "comp_anual": 24449.0,
+     "comp_mensual": 23798.0,
+     "dev": 24699.0,
+     "gir": 24699.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 1461703.0,
+     "comp_anual": 1271163.0,
+     "comp_mensual": 1218054.0,
+     "dev": 941103.0,
+     "gir": 938403.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 118640.0,
+     "comp_anual": 114706.0,
+     "comp_mensual": 125674.0,
+     "dev": 418237.0,
+     "gir": 417326.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 13757.0,
+     "comp_anual": 13757.0,
+     "comp_mensual": 13757.0,
+     "dev": 7285.0,
+     "gir": 10896.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 0.0,
+     "comp_anual": 910.0,
+     "comp_mensual": 910.0,
+     "dev": 9872.0,
+     "gir": -7978.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": -11118.0,
+     "comp_anual": -7852.0,
+     "comp_mensual": 9998.0,
+     "dev": -15779.0,
+     "gir": 2071.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": -1085070.0,
+     "comp_anual": 246328.0,
+     "comp_mensual": 246328.0,
+     "dev": 254255.0,
+     "gir": 254255.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": 68574.0,
+     "comp_anual": 68705.0,
+     "comp_mensual": 50772.0,
+     "dev": 35721.0,
+     "gir": 34921.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 6677.0,
+     "comp_anual": 8498.0,
+     "comp_mensual": 22047.0,
+     "dev": 14638.0,
+     "gir": 10073.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": 539286.0,
+     "comp_anual": 888643.0,
+     "comp_mensual": 851883.0,
+     "dev": 456792.0,
+     "gir": 461907.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": 539831.0,
+     "comp_anual": -18592.0,
+     "comp_mensual": 43536.0,
+     "dev": 392704.0,
+     "gir": 392704.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": -99949.0,
+     "comp_anual": 462641.0,
+     "comp_mensual": 466598.0,
+     "dev": 533831.0,
+     "gir": 534081.0
+    }
+   ],
+   "bienestar_generica": [
+    {
+     "code": "5-23",
+     "name": "BIENES Y SERVICIOS",
+     "pia": 8584755.0,
+     "pim": 7180041.0,
+     "cert": 3059212.0,
+     "comp_anual": 3056722.0,
+     "comp_mensual": 3056722.0,
+     "dev": 3056722.0,
+     "gir": 3056722.0,
+     "avance_pct": 42.6
+    },
+    {
+     "code": "5-25",
+     "name": "OTROS GASTOS",
+     "pia": 11050.0,
+     "pim": 12085.0,
+     "cert": 11834.0,
+     "comp_anual": 11834.0,
+     "comp_mensual": 11834.0,
+     "dev": 11834.0,
+     "gir": 11834.0,
+     "avance_pct": 97.9
+    },
+    {
+     "code": "6-26",
+     "name": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 4800.0,
+     "pim": 4800.0,
+     "cert": 4800.0,
+     "comp_anual": 4800.0,
+     "comp_mensual": 4800.0,
+     "dev": 4800.0,
+     "gir": 100.0
+    }
+   ],
+   "pliego_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 13094214.0,
+     "pim": 12078420.0,
+     "cert": 3297812.0,
+     "comp_anual": 3295323.0,
+     "comp_mensual": 3295323.0,
+     "dev": 3295323.0,
+     "gir": 3295323.0,
+     "avance_pct": 27.3
+    },
+    {
+     "code": "2",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+     "pia": 980050.0,
+     "pim": 1309407.0,
+     "cert": 639132.0,
+     "comp_anual": 638812.0,
+     "comp_mensual": 638812.0,
+     "dev": 638812.0,
+     "gir": 638812.0,
+     "avance_pct": 48.8
+    }
+   ]
+  },
+  "2021": {
+   "year": 2021,
+   "actividades_apoyo_estudiante": [
+    {
+     "code": "5005862",
+     "name": "APOYO ACADEMICO",
+     "pia": 120000.0,
+     "pim": 6250.0,
+     "cert": 6250.0,
+     "comp_anual": 3550.0,
+     "comp_mensual": 3550.0,
+     "dev": 3550.0,
+     "gir": 3550.0,
+     "avance_pct": 56.8
+    },
+    {
+     "code": "5005863",
+     "name": "BIENESTAR Y ASISTENCIA SOCIAL",
+     "pia": 8769948.0,
+     "pim": 7661331.0,
+     "cert": 2151439.0,
+     "comp_anual": 2151439.0,
+     "comp_mensual": 2151439.0,
+     "dev": 2151439.0,
+     "gir": 2151359.0,
+     "avance_pct": 28.1
+    },
+    {
+     "code": "5005864",
+     "name": "SERVICIOS EDUCACIONALES COMPLEMENTARIOS",
+     "pia": 649117.0,
+     "pim": 629842.0,
+     "cert": 177008.0,
+     "comp_anual": 177008.0,
+     "comp_mensual": 177008.0,
+     "dev": 177008.0,
+     "gir": 177008.0,
+     "avance_pct": 28.1
+    }
+   ],
+   "producto_apoyo_estudiante": {
+    "code": "3000786",
+    "name": "SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
+    "pia": 9539065.0,
+    "pim": 8297423.0,
+    "cert": 2334697.0,
+    "comp_anual": 2331997.0,
+    "comp_mensual": 2331997.0,
+    "dev": 2331997.0,
+    "gir": 2331917.0,
+    "avance_pct": 28.1
+   },
+   "bienestar_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 7479255.0,
+     "pim": 5988511.0,
+     "cert": 1157640.0,
+     "comp_anual": 1157640.0,
+     "comp_mensual": 1157640.0,
+     "dev": 1157640.0,
+     "gir": 1157640.0,
+     "avance_pct": 19.3
+    }
+   ],
+   "bienestar_alimentos_mes": [
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 2067.0,
+     "comp_anual": 2067.0,
+     "comp_mensual": 2067.0,
+     "dev": 2067.0,
+     "gir": 2067.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": 2093612.0,
+     "comp_anual": 1961.0,
+     "comp_mensual": 1961.0,
+     "dev": 1961.0,
+     "gir": 1961.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 174846.0,
+     "comp_anual": 2243502.0,
+     "comp_mensual": 1134800.0,
+     "dev": 2014.0,
+     "gir": 2014.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": 1072151.0,
+     "comp_anual": -66244.0,
+     "comp_mensual": 2491.0,
+     "dev": 1135277.0,
+     "gir": 1135277.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": -1996663.0,
+     "comp_anual": -1037476.0,
+     "comp_mensual": 2491.0,
+     "dev": 2491.0,
+     "gir": 2491.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": -188373.0,
+     "comp_anual": 13830.0,
+     "comp_mensual": 13830.0,
+     "dev": 13830.0,
+     "gir": 13830.0
+    }
+   ],
+   "bienestar_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": -38588.0,
+     "comp_anual": 24344.0,
+     "comp_mensual": 12140.0,
+     "dev": 1200.0,
+     "gir": 1200.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 91438.0,
+     "comp_anual": 87469.0,
+     "comp_mensual": 51537.0,
+     "dev": 31510.0,
+     "gir": 31510.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 442060.0,
+     "comp_anual": 6898.0,
+     "comp_mensual": 11827.0,
+     "dev": 44680.0,
+     "gir": 44680.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 114239.0,
+     "comp_anual": 30980.0,
+     "comp_mensual": 12402.0,
+     "dev": 7773.0,
+     "gir": 7773.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 3400.0,
+     "comp_anual": 3446.0,
+     "comp_mensual": 6874.0,
+     "dev": 2698.0,
+     "gir": 1959.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": 81400.0,
+     "comp_anual": 84332.0,
+     "comp_mensual": 117425.0,
+     "dev": 33020.0,
+     "gir": 33759.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 47742.0,
+     "comp_anual": 37559.0,
+     "comp_mensual": 52475.0,
+     "dev": 109119.0,
+     "gir": 109119.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": 2210892.0,
+     "comp_anual": 53624.0,
+     "comp_mensual": 37870.0,
+     "dev": 42316.0,
+     "gir": 40367.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 173663.0,
+     "comp_anual": 2314846.0,
+     "comp_mensual": 1168169.0,
+     "dev": 29280.0,
+     "gir": 31229.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": 767960.0,
+     "comp_anual": 45404.0,
+     "comp_mensual": 128537.0,
+     "dev": 1243760.0,
+     "gir": 1243760.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": -1507406.0,
+     "comp_anual": -950812.0,
+     "comp_mensual": 84285.0,
+     "dev": 66865.0,
+     "gir": 66865.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": -235363.0,
+     "comp_anual": 413350.0,
+     "comp_mensual": 467898.0,
+     "dev": 539218.0,
+     "gir": 539138.0
+    }
+   ],
+   "bienestar_generica": [
+    {
+     "code": "5-23",
+     "name": "BIENES Y SERVICIOS",
+     "pia": 8763655.0,
+     "pim": 7647797.0,
+     "cert": 2141347.0,
+     "comp_anual": 2141347.0,
+     "comp_mensual": 2141347.0,
+     "dev": 2141347.0,
+     "gir": 2141267.0,
+     "avance_pct": 28.0
+    },
+    {
+     "code": "5-25",
+     "name": "OTROS GASTOS",
+     "pia": 6293.0,
+     "pim": 13534.0,
+     "cert": 10092.0,
+     "comp_anual": 10092.0,
+     "comp_mensual": 10092.0,
+     "dev": 10092.0,
+     "gir": 10092.0,
+     "avance_pct": 74.6
+    }
+   ],
+   "pliego_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 11113455.0,
+     "pim": 11345377.0,
+     "cert": 3233944.0,
+     "comp_anual": 3231265.0,
+     "comp_mensual": 3231265.0,
+     "dev": 3231265.0,
+     "gir": 3231265.0,
+     "avance_pct": 28.5
+    },
+    {
+     "code": "2",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+     "pia": 780050.0,
+     "pim": 1240377.0,
+     "cert": 725353.0,
+     "comp_anual": 725353.0,
+     "comp_mensual": 725261.0,
+     "dev": 725261.0,
+     "gir": 725261.0,
+     "avance_pct": 58.5
+    }
+   ]
+  },
+  "2022": {
+   "year": 2022,
+   "actividades_apoyo_estudiante": [
+    {
+     "code": "5005862",
+     "name": "APOYO ACADEMICO",
+     "pia": 90000.0,
+     "pim": 79089.0,
+     "cert": 75045.0,
+     "comp_anual": 74662.0,
+     "comp_mensual": 74662.0,
+     "dev": 74662.0,
+     "gir": 72198.0,
+     "avance_pct": 94.4
+    },
+    {
+     "code": "5005863",
+     "name": "BIENESTAR Y ASISTENCIA SOCIAL",
+     "pia": 5606033.0,
+     "pim": 4221708.0,
+     "cert": 4137914.0,
+     "comp_anual": 4129904.0,
+     "comp_mensual": 3943915.0,
+     "dev": 3943915.0,
+     "gir": 3943915.0,
+     "avance_pct": 93.4
+    },
+    {
+     "code": "5005864",
+     "name": "SERVICIOS EDUCACIONALES COMPLEMENTARIOS",
+     "pia": 639117.0,
+     "pim": 485595.0,
+     "cert": 464590.0,
+     "comp_anual": 453652.0,
+     "comp_mensual": 432002.0,
+     "dev": 427922.0,
+     "gir": 379646.0,
+     "avance_pct": 88.1
+    }
+   ],
+   "producto_apoyo_estudiante": {
+    "code": "3000786",
+    "name": "SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
+    "pia": 6335150.0,
+    "pim": 4786392.0,
+    "cert": 4677548.0,
+    "comp_anual": 4658218.0,
+    "comp_mensual": 4450579.0,
+    "dev": 4446499.0,
+    "gir": 4395759.0,
+    "avance_pct": 92.9
+   },
+   "bienestar_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 4464200.0,
+     "pim": 2991346.0,
+     "cert": 2945262.0,
+     "comp_anual": 2945252.0,
+     "comp_mensual": 2772193.0,
+     "dev": 2772193.0,
+     "gir": 2772193.0,
+     "avance_pct": 92.7
+    }
+   ],
+   "bienestar_alimentos_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 599414.0,
+     "comp_anual": 627471.0,
+     "comp_mensual": 628953.0,
+     "dev": 625853.0,
+     "gir": 623181.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 1841586.0,
+     "comp_anual": 780899.0,
+     "comp_mensual": 710419.0,
+     "dev": 18490.0,
+     "gir": 21162.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 505198.0,
+     "comp_anual": 549853.0,
+     "comp_mensual": 162372.0,
+     "dev": 854253.0,
+     "gir": 854253.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 2377.0,
+     "comp_anual": 271877.0,
+     "comp_mensual": 158675.0,
+     "dev": 5195.0,
+     "gir": 5195.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 3066.0,
+     "comp_anual": 3066.0,
+     "comp_mensual": 3066.0,
+     "dev": 159694.0,
+     "gir": 159694.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": -510860.0,
+     "comp_anual": 235673.0,
+     "comp_mensual": 58260.0,
+     "dev": 36207.0,
+     "gir": 36207.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 623509.0,
+     "comp_anual": -74226.0,
+     "comp_mensual": 159447.0,
+     "dev": 181500.0,
+     "gir": 166549.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": 85614.0,
+     "comp_anual": 25614.0,
+     "comp_mensual": 38244.0,
+     "dev": 39198.0,
+     "gir": 53195.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 60720.0,
+     "comp_anual": 60720.0,
+     "comp_mensual": 77434.0,
+     "dev": 48361.0,
+     "gir": 48361.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": 92125.0,
+     "comp_anual": -63876.0,
+     "comp_mensual": 54738.0,
+     "dev": 45037.0,
+     "gir": 45037.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": -442358.0,
+     "comp_anual": 352328.0,
+     "comp_mensual": 228096.0,
+     "dev": 222453.0,
+     "gir": 223407.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": 84871.0,
+     "comp_anual": 175853.0,
+     "comp_mensual": 492490.0,
+     "dev": 535953.0,
+     "gir": 535953.0
+    }
+   ],
+   "bienestar_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 812168.0,
+     "comp_anual": 864761.0,
+     "comp_mensual": 749284.0,
+     "dev": 666779.0,
+     "gir": 662174.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 2122910.0,
+     "comp_anual": 788432.0,
+     "comp_mensual": 726464.0,
+     "dev": 115615.0,
+     "gir": 88546.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 528169.0,
+     "comp_anual": 561865.0,
+     "comp_mensual": 179693.0,
+     "dev": 871499.0,
+     "gir": 903174.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 2803.0,
+     "comp_anual": 282948.0,
+     "comp_mensual": 180019.0,
+     "dev": 26538.0,
+     "gir": 26538.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 40914.0,
+     "comp_anual": 149267.0,
+     "comp_mensual": 155372.0,
+     "dev": 286441.0,
+     "gir": 286441.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": -387152.0,
+     "comp_anual": 294186.0,
+     "comp_mensual": 119834.0,
+     "dev": 64465.0,
+     "gir": 64465.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 967108.0,
+     "comp_anual": 19765.0,
+     "comp_mensual": 275322.0,
+     "dev": 232340.0,
+     "gir": 210531.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": 79923.0,
+     "comp_anual": 26768.0,
+     "comp_mensual": 60416.0,
+     "dev": 119183.0,
+     "gir": 140038.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": -6317.0,
+     "comp_anual": 308711.0,
+     "comp_mensual": 361669.0,
+     "dev": 134440.0,
+     "gir": 134440.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": 178291.0,
+     "comp_anual": -18168.0,
+     "comp_mensual": 96445.0,
+     "dev": 288183.0,
+     "gir": 288183.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": -347541.0,
+     "comp_anual": 541504.0,
+     "comp_mensual": 386538.0,
+     "dev": 380815.0,
+     "gir": 381769.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": 146638.0,
+     "comp_anual": 309865.0,
+     "comp_mensual": 652858.0,
+     "dev": 757616.0,
+     "gir": 757616.0
+    }
+   ],
+   "bienestar_generica": [
+    {
+     "code": "5-23",
+     "name": "BIENES Y SERVICIOS",
+     "pia": 5599740.0,
+     "pim": 4208688.0,
+     "cert": 4124894.0,
+     "comp_anual": 4116884.0,
+     "comp_mensual": 3930895.0,
+     "dev": 3930895.0,
+     "gir": 3930895.0,
+     "avance_pct": 93.4
+    },
+    {
+     "code": "5-25",
+     "name": "OTROS GASTOS",
+     "pia": 6293.0,
+     "pim": 6440.0,
+     "cert": 6440.0,
+     "comp_anual": 6440.0,
+     "comp_mensual": 6440.0,
+     "dev": 6440.0,
+     "gir": 6440.0,
+     "avance_pct": 100.0
+    },
+    {
+     "code": "6-26",
+     "name": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 0.0,
+     "pim": 6580.0,
+     "cert": 6580.0,
+     "comp_anual": 6580.0,
+     "comp_mensual": 6580.0,
+     "dev": 6580.0,
+     "gir": 6580.0,
+     "avance_pct": 100.0
+    }
+   ],
+   "pliego_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 7278400.0,
+     "pim": 8443324.0,
+     "cert": 8348952.0,
+     "comp_anual": 8348943.0,
+     "comp_mensual": 8175884.0,
+     "dev": 8175884.0,
+     "gir": 8175884.0,
+     "avance_pct": 96.8
+    },
+    {
+     "code": "2",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+     "pia": 780050.0,
+     "pim": 622675.0,
+     "cert": 615375.0,
+     "comp_anual": 615375.0,
+     "comp_mensual": 615375.0,
+     "dev": 615375.0,
+     "gir": 615375.0,
+     "avance_pct": 98.8
+    }
+   ]
+  },
+  "2023": {
+   "year": 2023,
+   "actividades_apoyo_estudiante": [
+    {
+     "code": "5005862",
+     "name": "APOYO ACADEMICO",
+     "pia": 90000.0,
+     "pim": 1610.0,
+     "cert": 1610.0,
+     "comp_anual": 1610.0,
+     "comp_mensual": 1610.0,
+     "dev": 1610.0,
+     "gir": 1610.0,
+     "avance_pct": 100.0
+    },
+    {
+     "code": "5005863",
+     "name": "BIENESTAR Y ASISTENCIA SOCIAL",
+     "pia": 5316292.0,
+     "pim": 3689585.0,
+     "cert": 3550638.0,
+     "comp_anual": 3550192.0,
+     "comp_mensual": 3525816.0,
+     "dev": 3525816.0,
+     "gir": 3525816.0,
+     "avance_pct": 95.6
+    },
+    {
+     "code": "5005864",
+     "name": "SERVICIOS EDUCACIONALES COMPLEMENTARIOS",
+     "pia": 351117.0,
+     "pim": 223028.0,
+     "cert": 213852.0,
+     "comp_anual": 213352.0,
+     "comp_mensual": 213352.0,
+     "dev": 213352.0,
+     "gir": 204985.0,
+     "avance_pct": 95.7
+    }
+   ],
+   "producto_apoyo_estudiante": {
+    "code": "3000786",
+    "name": "SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
+    "pia": 5757409.0,
+    "pim": 3914223.0,
+    "cert": 3766100.0,
+    "comp_anual": 3765154.0,
+    "comp_mensual": 3740778.0,
+    "dev": 3740778.0,
+    "gir": 3732411.0,
+    "avance_pct": 95.6
+   },
+   "bienestar_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 4329752.0,
+     "pim": 2278057.0,
+     "cert": 2176917.0,
+     "comp_anual": 2176917.0,
+     "comp_mensual": 2176917.0,
+     "dev": 2176917.0,
+     "gir": 2176917.0,
+     "avance_pct": 95.6
+    },
+    {
+     "code": "2",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+     "pia": 0.0,
+     "pim": 1700.0,
+     "cert": 1700.0,
+     "comp_anual": 1700.0,
+     "comp_mensual": 1700.0,
+     "dev": 1700.0,
+     "gir": 1700.0,
+     "avance_pct": 100.0
+    }
+   ],
+   "bienestar_alimentos_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 254159.0,
+     "comp_anual": 3297.0,
+     "comp_mensual": 3297.0,
+     "dev": 3297.0,
+     "gir": 3297.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 1165579.0,
+     "comp_anual": 75616.0,
+     "comp_mensual": 0.0,
+     "dev": 0.0,
+     "gir": 0.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 980402.0,
+     "comp_anual": 2082396.0,
+     "comp_mensual": 109538.0,
+     "dev": 81043.0,
+     "gir": 81043.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 0.0,
+     "comp_anual": -581376.0,
+     "comp_mensual": 23350.0,
+     "dev": 51845.0,
+     "gir": 51845.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 565598.0,
+     "comp_anual": 858829.0,
+     "comp_mensual": 171654.0,
+     "dev": 31181.0,
+     "gir": 31181.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": 369578.0,
+     "comp_anual": 299691.0,
+     "comp_mensual": 209197.0,
+     "dev": 147652.0,
+     "gir": 147652.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 4352.0,
+     "comp_anual": 436705.0,
+     "comp_mensual": 662783.0,
+     "dev": 406219.0,
+     "gir": 406219.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": 0.0,
+     "comp_anual": 65220.0,
+     "comp_mensual": 159410.0,
+     "dev": 617992.0,
+     "gir": 617992.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 0.0,
+     "comp_anual": 0.0,
+     "comp_mensual": 256954.0,
+     "dev": 238724.0,
+     "gir": 238724.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": -679959.0,
+     "comp_anual": -622179.0,
+     "comp_mensual": 135106.0,
+     "dev": 153336.0,
+     "gir": 153336.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": -394107.0,
+     "comp_anual": -428086.0,
+     "comp_mensual": 54560.0,
+     "dev": 46447.0,
+     "gir": 46447.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": -88686.0,
+     "comp_anual": -13195.0,
+     "comp_mensual": 391067.0,
+     "dev": 399181.0,
+     "gir": 399181.0
+    }
+   ],
+   "bienestar_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 311555.0,
+     "comp_anual": 6266.0,
+     "comp_mensual": 16656.0,
+     "dev": 4897.0,
+     "gir": 4897.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 1207399.0,
+     "comp_anual": 152276.0,
+     "comp_mensual": 42984.0,
+     "dev": 12354.0,
+     "gir": 12354.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 1259160.0,
+     "comp_anual": 2176695.0,
+     "comp_mensual": 193989.0,
+     "dev": 130076.0,
+     "gir": 130076.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 24277.0,
+     "comp_anual": -558956.0,
+     "comp_mensual": 55274.0,
+     "dev": 120830.0,
+     "gir": 120830.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 650134.0,
+     "comp_anual": 915422.0,
+     "comp_mensual": 232656.0,
+     "dev": 71896.0,
+     "gir": 71896.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": 911392.0,
+     "comp_anual": 705306.0,
+     "comp_mensual": 374317.0,
+     "dev": 261298.0,
+     "gir": 261298.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 109873.0,
+     "comp_anual": 632286.0,
+     "comp_mensual": 815389.0,
+     "dev": 561597.0,
+     "gir": 542030.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": 24140.0,
+     "comp_anual": 83405.0,
+     "comp_mensual": 231130.0,
+     "dev": 735810.0,
+     "gir": 754649.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 99244.0,
+     "comp_anual": 104744.0,
+     "comp_mensual": 426107.0,
+     "dev": 421479.0,
+     "gir": 408291.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": -619400.0,
+     "comp_anual": -374498.0,
+     "comp_mensual": 453948.0,
+     "dev": 499404.0,
+     "gir": 499404.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": -363772.0,
+     "comp_anual": -337618.0,
+     "comp_mensual": 174359.0,
+     "dev": 154995.0,
+     "gir": 164573.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": -63364.0,
+     "comp_anual": 44866.0,
+     "comp_mensual": 509008.0,
+     "dev": 551180.0,
+     "gir": 555518.0
+    }
+   ],
+   "bienestar_generica": [
+    {
+     "code": "5-23",
+     "name": "BIENES Y SERVICIOS",
+     "pia": 5316292.0,
+     "pim": 3641000.0,
+     "cert": 3503768.0,
+     "comp_anual": 3503322.0,
+     "comp_mensual": 3478946.0,
+     "dev": 3478946.0,
+     "gir": 3478946.0,
+     "avance_pct": 95.5
+    },
+    {
+     "code": "5-25",
+     "name": "OTROS GASTOS",
+     "pia": 0.0,
+     "pim": 6076.0,
+     "cert": 4362.0,
+     "comp_anual": 4362.0,
+     "comp_mensual": 4362.0,
+     "dev": 4362.0,
+     "gir": 4362.0,
+     "avance_pct": 71.8
+    },
+    {
+     "code": "6-26",
+     "name": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 0.0,
+     "pim": 42509.0,
+     "cert": 42508.0,
+     "comp_anual": 42508.0,
+     "comp_mensual": 42508.0,
+     "dev": 42508.0,
+     "gir": 42508.0,
+     "avance_pct": 100.0
+    }
+   ],
+   "pliego_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 9130338.0,
+     "pim": 7182623.0,
+     "cert": 7055422.0,
+     "comp_anual": 7055359.0,
+     "comp_mensual": 7055359.0,
+     "dev": 7055359.0,
+     "gir": 7055359.0,
+     "avance_pct": 98.2
+    },
+    {
+     "code": "2",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+     "pia": 380050.0,
+     "pim": 932753.0,
+     "cert": 849808.0,
+     "comp_anual": 849492.0,
+     "comp_mensual": 849492.0,
+     "dev": 849492.0,
+     "gir": 849492.0,
+     "avance_pct": 91.1
+    }
+   ]
+  },
+  "2024": {
+   "year": 2024,
+   "actividades_apoyo_estudiante": [
+    {
+     "code": "5005862",
+     "name": "APOYO ACADEMICO",
+     "pia": 60000.0,
+     "pim": 0.0,
+     "cert": 0.0,
+     "comp_anual": 0.0,
+     "comp_mensual": 0.0,
+     "dev": 0.0,
+     "gir": 0.0,
+     "avance_pct": 0.0
+    },
+    {
+     "code": "5005863",
+     "name": "BIENESTAR Y ASISTENCIA SOCIAL",
+     "pia": 5763432.0,
+     "pim": 4873135.0,
+     "cert": 4680899.0,
+     "comp_anual": 4679954.0,
+     "comp_mensual": 4677692.0,
+     "dev": 4677692.0,
+     "gir": 4677662.0,
+     "avance_pct": 96.0
+    },
+    {
+     "code": "5005864",
+     "name": "SERVICIOS EDUCACIONALES COMPLEMENTARIOS",
+     "pia": 269531.0,
+     "pim": 527715.0,
+     "cert": 443471.0,
+     "comp_anual": 443471.0,
+     "comp_mensual": 415463.0,
+     "dev": 415463.0,
+     "gir": 415463.0,
+     "avance_pct": 78.7
+    }
+   ],
+   "producto_apoyo_estudiante": {
+    "code": "3000786",
+    "name": "SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
+    "pia": 6092963.0,
+    "pim": 5400850.0,
+    "cert": 5124370.0,
+    "comp_anual": 5123425.0,
+    "comp_mensual": 5093155.0,
+    "dev": 5093155.0,
+    "gir": 5093125.0,
+    "avance_pct": 94.3
+   },
+   "bienestar_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 3500000.0,
+     "pim": 1075194.0,
+     "cert": 2789154.0,
+     "comp_anual": 2788708.0,
+     "comp_mensual": 2788708.0,
+     "dev": 2788708.0,
+     "gir": 2788708.0,
+     "avance_pct": 259.4
+    }
+   ],
+   "bienestar_alimentos_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 36360.0,
+     "comp_anual": 36360.0,
+     "comp_mensual": 36360.0,
+     "dev": 36360.0,
+     "gir": 0.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 2787931.0,
+     "comp_anual": 2436921.0,
+     "comp_mensual": 481004.0,
+     "dev": 380961.0,
+     "gir": 415481.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 80127.0,
+     "comp_anual": 118647.0,
+     "comp_mensual": 179996.0,
+     "dev": 212058.0,
+     "gir": 213898.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 0.0,
+     "comp_anual": 8430.0,
+     "comp_mensual": 53145.0,
+     "dev": 121126.0,
+     "gir": 121126.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 850000.0,
+     "comp_anual": 6780.0,
+     "comp_mensual": 18211.0,
+     "dev": 18211.0,
+     "gir": 18211.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": 25914.0,
+     "comp_anual": 29754.0,
+     "comp_mensual": 238280.0,
+     "dev": 134245.0,
+     "gir": 134245.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 1100.0,
+     "comp_anual": 36320.0,
+     "comp_mensual": 190443.0,
+     "dev": 143490.0,
+     "gir": 143490.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": 300.0,
+     "comp_anual": 34770.0,
+     "comp_mensual": 149371.0,
+     "dev": 157422.0,
+     "gir": 157422.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 5960.0,
+     "comp_anual": 42660.0,
+     "comp_mensual": 189492.0,
+     "dev": 329413.0,
+     "gir": 329413.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": -525282.0,
+     "comp_anual": -289114.0,
+     "comp_mensual": 342453.0,
+     "dev": 215521.0,
+     "gir": 215521.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": 0.0,
+     "comp_anual": 474051.0,
+     "comp_mensual": 420217.0,
+     "dev": 188264.0,
+     "gir": 188264.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": -473256.0,
+     "comp_anual": -146870.0,
+     "comp_mensual": 489736.0,
+     "dev": 851637.0,
+     "gir": 851637.0
+    }
+   ],
+   "bienestar_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 364822.0,
+     "comp_anual": 102008.0,
+     "comp_mensual": 103848.0,
+     "dev": 103848.0,
+     "gir": 67488.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 3096607.0,
+     "comp_anual": 2765593.0,
+     "comp_mensual": 603945.0,
+     "dev": 472386.0,
+     "gir": 506906.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 115855.0,
+     "comp_anual": 162379.0,
+     "comp_mensual": 231029.0,
+     "dev": 259594.0,
+     "gir": 261434.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 602828.0,
+     "comp_anual": 63911.0,
+     "comp_mensual": 117373.0,
+     "dev": 173246.0,
+     "gir": 173246.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 1031085.0,
+     "comp_anual": 32220.0,
+     "comp_mensual": 82475.0,
+     "dev": 119025.0,
+     "gir": 119025.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": -48373.0,
+     "comp_anual": 74758.0,
+     "comp_mensual": 347004.0,
+     "dev": 206458.0,
+     "gir": 206458.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 254192.0,
+     "comp_anual": 231774.0,
+     "comp_mensual": 298385.0,
+     "dev": 269697.0,
+     "gir": 269697.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": 45310.0,
+     "comp_anual": 177954.0,
+     "comp_mensual": 324036.0,
+     "dev": 251554.0,
+     "gir": 243429.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 6617.0,
+     "comp_anual": 85089.0,
+     "comp_mensual": 243254.0,
+     "dev": 447967.0,
+     "gir": 456092.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": -79662.0,
+     "comp_anual": 17991.0,
+     "comp_mensual": 487013.0,
+     "dev": 373169.0,
+     "gir": 373169.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": 102260.0,
+     "comp_anual": 658206.0,
+     "comp_mensual": 637789.0,
+     "dev": 211377.0,
+     "gir": 211377.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": -810643.0,
+     "comp_anual": 308070.0,
+     "comp_mensual": 1201540.0,
+     "dev": 1789370.0,
+     "gir": 1789340.0
+    }
+   ],
+   "bienestar_generica": [
+    {
+     "code": "5-21",
+     "name": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 0.0,
+     "pim": 3600000.0,
+     "cert": 0.0,
+     "comp_anual": 0.0,
+     "comp_mensual": 0.0,
+     "dev": 0.0,
+     "gir": 0.0,
+     "avance_pct": 0.0
+    },
+    {
+     "code": "5-23",
+     "name": "BIENES Y SERVICIOS",
+     "pia": 5763432.0,
+     "pim": 957217.0,
+     "cert": 4369059.0,
+     "comp_anual": 4368113.0,
+     "comp_mensual": 4365851.0,
+     "dev": 4365851.0,
+     "gir": 4365821.0,
+     "avance_pct": 456.1
+    },
+    {
+     "code": "5-25",
+     "name": "OTROS GASTOS",
+     "pia": 0.0,
+     "pim": 274661.0,
+     "cert": 270634.0,
+     "comp_anual": 270634.0,
+     "comp_mensual": 270634.0,
+     "dev": 270634.0,
+     "gir": 270634.0,
+     "avance_pct": 98.5
+    },
+    {
+     "code": "6-26",
+     "name": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 0.0,
+     "pim": 41257.0,
+     "cert": 41207.0,
+     "comp_anual": 41207.0,
+     "comp_mensual": 41207.0,
+     "dev": 41207.0,
+     "gir": 41207.0,
+     "avance_pct": 99.9
+    }
+   ],
+   "pliego_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 9976232.0,
+     "pim": 4231738.0,
+     "cert": 5749406.0,
+     "comp_anual": 5748960.0,
+     "comp_mensual": 5748960.0,
+     "dev": 5748960.0,
+     "gir": 5748960.0,
+     "avance_pct": 135.9
+    },
+    {
+     "code": "2",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+     "pia": 157300.0,
+     "pim": 727268.0,
+     "cert": 727267.0,
+     "comp_anual": 727267.0,
+     "comp_mensual": 727184.0,
+     "dev": 727184.0,
+     "gir": 727184.0,
+     "avance_pct": 100.0
+    }
+   ]
+  },
+  "2025": {
+   "year": 2025,
+   "actividades_apoyo_estudiante": [
+    {
+     "code": "5005863",
+     "name": "BIENESTAR Y ASISTENCIA SOCIAL",
+     "pia": 5729202.0,
+     "pim": 6146274.0,
+     "cert": 5741636.0,
+     "comp_anual": 5694002.0,
+     "comp_mensual": 5652732.0,
+     "dev": 5622908.0,
+     "gir": 5622908.0,
+     "avance_pct": 91.5
+    },
+    {
+     "code": "5005864",
+     "name": "SERVICIOS EDUCACIONALES COMPLEMENTARIOS",
+     "pia": 458230.0,
+     "pim": 101042.0,
+     "cert": 101042.0,
+     "comp_anual": 100264.0,
+     "comp_mensual": 100264.0,
+     "dev": 100264.0,
+     "gir": 100264.0,
+     "avance_pct": 99.2
+    }
+   ],
+   "producto_apoyo_estudiante": {
+    "code": "3000786",
+    "name": "SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
+    "pia": 6187432.0,
+    "pim": 6247316.0,
+    "cert": 5842678.0,
+    "comp_anual": 5794267.0,
+    "comp_mensual": 5752997.0,
+    "dev": 5723173.0,
+    "gir": 5723173.0,
+    "avance_pct": 91.6
+   },
+   "bienestar_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 4478977.0,
+     "pim": 3108653.0,
+     "cert": 2928524.0,
+     "comp_anual": 2914851.0,
+     "comp_mensual": 2914851.0,
+     "dev": 2914851.0,
+     "gir": 2914851.0,
+     "avance_pct": 93.8
+    },
+    {
+     "code": "2",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+     "pia": 1750.0,
+     "pim": 0.0,
+     "cert": 0.0,
+     "comp_anual": 0.0,
+     "comp_mensual": 0.0,
+     "dev": 0.0,
+     "gir": 0.0,
+     "avance_pct": 0.0
+    }
+   ],
+   "bienestar_alimentos_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 37500.0,
+     "comp_anual": 37500.0,
+     "comp_mensual": 37500.0,
+     "dev": 37500.0,
+     "gir": 37500.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 643040.0,
+     "comp_anual": 594800.0,
+     "comp_mensual": 252656.0,
+     "dev": 252656.0,
+     "gir": 252656.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 1891667.0,
+     "comp_anual": 186571.0,
+     "comp_mensual": 14880.0,
+     "dev": 14880.0,
+     "gir": 8040.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 0.0,
+     "comp_anual": 6060.0,
+     "comp_mensual": 177751.0,
+     "dev": 177751.0,
+     "gir": 184591.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 512983.0,
+     "comp_anual": 446743.0,
+     "comp_mensual": 95283.0,
+     "dev": 38970.0,
+     "gir": 38970.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": 458821.0,
+     "comp_anual": 458821.0,
+     "comp_mensual": 385012.0,
+     "dev": 439917.0,
+     "gir": 439917.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 407803.0,
+     "comp_anual": 385423.0,
+     "comp_mensual": 303703.0,
+     "dev": 185233.0,
+     "gir": 185233.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": -825292.0,
+     "comp_anual": 673263.0,
+     "comp_mensual": 416780.0,
+     "dev": 383450.0,
+     "gir": 383450.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": -45903.0,
+     "comp_anual": -9895.0,
+     "comp_mensual": 70684.0,
+     "dev": 223891.0,
+     "gir": 223891.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": -47813.0,
+     "comp_anual": -209140.0,
+     "comp_mensual": 97360.0,
+     "dev": 28975.0,
+     "gir": 23214.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": 119500.0,
+     "comp_anual": 156910.0,
+     "comp_mensual": 382774.0,
+     "dev": 324850.0,
+     "gir": 330611.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": -223783.0,
+     "comp_anual": 187795.0,
+     "comp_mensual": 680468.0,
+     "dev": 806777.0,
+     "gir": 806777.0
+    }
+   ],
+   "bienestar_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 237130.0,
+     "comp_anual": 53170.0,
+     "comp_mensual": 53170.0,
+     "dev": 38500.0,
+     "gir": 38500.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 766844.0,
+     "comp_anual": 703411.0,
+     "comp_mensual": 344819.0,
+     "dev": 352085.0,
+     "gir": 349625.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 2556206.0,
+     "comp_anual": 1048264.0,
+     "comp_mensual": 260908.0,
+     "dev": 236965.0,
+     "gir": 228960.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 523085.0,
+     "comp_anual": 259778.0,
+     "comp_mensual": 397496.0,
+     "dev": 305210.0,
+     "gir": 313731.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 548064.0,
+     "comp_anual": 620023.0,
+     "comp_mensual": 282315.0,
+     "dev": 244989.0,
+     "gir": 244989.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": 1241652.0,
+     "comp_anual": 541330.0,
+     "comp_mensual": 524134.0,
+     "dev": 569364.0,
+     "gir": 569364.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 842504.0,
+     "comp_anual": 477303.0,
+     "comp_mensual": 474471.0,
+     "dev": 314278.0,
+     "gir": 273199.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": -760656.0,
+     "comp_anual": 773354.0,
+     "comp_mensual": 513617.0,
+     "dev": 546276.0,
+     "gir": 587355.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 82838.0,
+     "comp_anual": 133203.0,
+     "comp_mensual": 213073.0,
+     "dev": 397301.0,
+     "gir": 389621.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": -46637.0,
+     "comp_anual": 154596.0,
+     "comp_mensual": 223790.0,
+     "dev": 153618.0,
+     "gir": 146678.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": 112247.0,
+     "comp_anual": 676262.0,
+     "comp_mensual": 927190.0,
+     "dev": 872551.0,
+     "gir": 889116.0
+    },
+    {
+     "mes": 12,
+     "nombre": "Diciembre",
+     "cert": -361641.0,
+     "comp_anual": 253307.0,
+     "comp_mensual": 1437751.0,
+     "dev": 1591771.0,
+     "gir": 1591771.0
+    }
+   ],
+   "bienestar_generica": [
+    {
+     "code": "5-23",
+     "name": "BIENES Y SERVICIOS",
+     "pia": 5729202.0,
+     "pim": 6132867.0,
+     "cert": 5729310.0,
+     "comp_anual": 5681776.0,
+     "comp_mensual": 5640506.0,
+     "dev": 5610682.0,
+     "gir": 5610682.0,
+     "avance_pct": 91.5
+    },
+    {
+     "code": "5-25",
+     "name": "OTROS GASTOS",
+     "pia": 0.0,
+     "pim": 13407.0,
+     "cert": 12326.0,
+     "comp_anual": 12226.0,
+     "comp_mensual": 12226.0,
+     "dev": 12226.0,
+     "gir": 12226.0,
+     "avance_pct": 91.2
+    }
+   ],
+   "pliego_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 9048377.0,
+     "pim": 6295674.0,
+     "cert": 5928921.0,
+     "comp_anual": 5868119.0,
+     "comp_mensual": 5868119.0,
+     "dev": 5866709.0,
+     "gir": 5866709.0,
+     "avance_pct": 93.2
+    },
+    {
+     "code": "2",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+     "pia": 983400.0,
+     "pim": 868015.0,
+     "cert": 847877.0,
+     "comp_anual": 847867.0,
+     "comp_mensual": 847867.0,
+     "dev": 840273.0,
+     "gir": 840273.0,
+     "avance_pct": 96.8
+    }
+   ]
+  },
+  "2026": {
+   "year": 2026,
+   "actividades_apoyo_estudiante": [
+    {
+     "code": "5005863",
+     "name": "BIENESTAR Y ASISTENCIA SOCIAL",
+     "pia": 4612263.0,
+     "pim": 7116383.0,
+     "cert": 6707436.0,
+     "comp_anual": 4781159.0,
+     "comp_mensual": 4086628.0,
+     "dev": 3683935.0,
+     "gir": 3639883.0,
+     "avance_pct": 51.8
+    },
+    {
+     "code": "5005864",
+     "name": "SERVICIOS EDUCACIONALES COMPLEMENTARIOS",
+     "pia": 711916.0,
+     "pim": 1279113.0,
+     "cert": 933350.0,
+     "comp_anual": 576570.0,
+     "comp_mensual": 576570.0,
+     "dev": 245201.0,
+     "gir": 245201.0,
+     "avance_pct": 19.2
+    }
+   ],
+   "producto_apoyo_estudiante": {
+    "code": "3000786",
+    "name": "SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
+    "pia": 5324179.0,
+    "pim": 8395496.0,
+    "cert": 7640787.0,
+    "comp_anual": 5357729.0,
+    "comp_mensual": 4663198.0,
+    "dev": 3929136.0,
+    "gir": 3885083.0,
+    "avance_pct": 46.8
+   },
+   "bienestar_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 3000000.0,
+     "pim": 4427636.0,
+     "cert": 4059405.0,
+     "comp_anual": 2663712.0,
+     "comp_mensual": 2511517.0,
+     "dev": 2261466.0,
+     "gir": 2261466.0,
+     "avance_pct": 51.1
+    },
+    {
+     "code": "2",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+     "pia": 0.0,
+     "pim": 2000.0,
+     "cert": 2000.0,
+     "comp_anual": 2000.0,
+     "comp_mensual": 2000.0,
+     "dev": 2000.0,
+     "gir": 2000.0,
+     "avance_pct": 100.0
+    }
+   ],
+   "bienestar_alimentos_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 410975.0,
+     "comp_anual": 46950.0,
+     "comp_mensual": 46950.0,
+     "dev": 46950.0,
+     "gir": 46950.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 170141.0,
+     "comp_anual": 170141.0,
+     "comp_mensual": 166540.0,
+     "dev": 144603.0,
+     "gir": 144603.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 0.0,
+     "comp_anual": 21480.0,
+     "comp_mensual": 21480.0,
+     "dev": 40147.0,
+     "gir": 40147.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 0.0,
+     "comp_anual": 0.0,
+     "comp_mensual": 0.0,
+     "dev": 3271.0,
+     "gir": 3271.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 81563.0,
+     "comp_anual": 113183.0,
+     "comp_mensual": 113183.0,
+     "dev": 31620.0,
+     "gir": 31620.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": 519390.0,
+     "comp_anual": 495210.0,
+     "comp_mensual": 495210.0,
+     "dev": 275443.0,
+     "gir": 201063.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 2318740.0,
+     "comp_anual": 2338632.0,
+     "comp_mensual": 472180.0,
+     "dev": 773510.0,
+     "gir": 847890.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": -1195442.0,
+     "comp_anual": -1160922.0,
+     "comp_mensual": 252848.0,
+     "dev": 252848.0,
+     "gir": 252848.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 189452.0,
+     "comp_anual": 275936.0,
+     "comp_mensual": 406823.0,
+     "dev": 307242.0,
+     "gir": 307242.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": 1367212.0,
+     "comp_anual": 165728.0,
+     "comp_mensual": 286251.0,
+     "dev": 385833.0,
+     "gir": 385833.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": 197374.0,
+     "comp_anual": 197374.0,
+     "comp_mensual": 250052.0,
+     "dev": 0.0,
+     "gir": 0.0
+    }
+   ],
+   "bienestar_mes": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 430655.0,
+     "comp_anual": 57830.0,
+     "comp_mensual": 57830.0,
+     "dev": 57190.0,
+     "gir": 57190.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 1016544.0,
+     "comp_anual": 1014258.0,
+     "comp_mensual": 288894.0,
+     "dev": 255764.0,
+     "gir": 234719.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 389971.0,
+     "comp_anual": 68925.0,
+     "comp_mensual": 53008.0,
+     "dev": 76204.0,
+     "gir": 94209.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 169709.0,
+     "comp_anual": 21332.0,
+     "comp_mensual": 21332.0,
+     "dev": 11541.0,
+     "gir": 14581.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 123632.0,
+     "comp_anual": 131588.0,
+     "comp_mensual": 178039.0,
+     "dev": 100286.0,
+     "gir": 99252.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": 545267.0,
+     "comp_anual": 526083.0,
+     "comp_mensual": 650114.0,
+     "dev": 411951.0,
+     "gir": 338605.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 2972463.0,
+     "comp_anual": 3509492.0,
+     "comp_mensual": 729463.0,
+     "dev": 927747.0,
+     "gir": 983123.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": -994216.0,
+     "comp_anual": -1440070.0,
+     "comp_mensual": 501374.0,
+     "dev": 510465.0,
+     "gir": 529469.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 309459.0,
+     "comp_anual": 476338.0,
+     "comp_mensual": 761202.0,
+     "dev": 602150.0,
+     "gir": 602150.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": 1550741.0,
+     "comp_anual": 237761.0,
+     "comp_mensual": 473963.0,
+     "dev": 616388.0,
+     "gir": 616388.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": 193212.0,
+     "comp_anual": 177623.0,
+     "comp_mensual": 371410.0,
+     "dev": 114251.0,
+     "gir": 70198.0
+    }
+   ],
+   "bienestar_generica": [
+    {
+     "code": "5-23",
+     "name": "BIENES Y SERVICIOS",
+     "pia": 4612263.0,
+     "pim": 7099901.0,
+     "cert": 6690955.0,
+     "comp_anual": 4764677.0,
+     "comp_mensual": 4076612.0,
+     "dev": 3673919.0,
+     "gir": 3629866.0,
+     "avance_pct": 51.7
+    },
+    {
+     "code": "5-25",
+     "name": "OTROS GASTOS",
+     "pia": 0.0,
+     "pim": 13542.0,
+     "cert": 13542.0,
+     "comp_anual": 13542.0,
+     "comp_mensual": 7077.0,
+     "dev": 7077.0,
+     "gir": 7077.0,
+     "avance_pct": 52.3
+    },
+    {
+     "code": "6-26",
+     "name": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 0.0,
+     "pim": 2940.0,
+     "cert": 2940.0,
+     "comp_anual": 2940.0,
+     "comp_mensual": 2940.0,
+     "dev": 2940.0,
+     "gir": 2940.0,
+     "avance_pct": 100.0
+    }
+   ],
+   "pliego_alimentos_detalle": [
+    {
+     "code": "1",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+     "pia": 6960523.0,
+     "pim": 7836791.0,
+     "cert": 6873295.0,
+     "comp_anual": 4796780.0,
+     "comp_mensual": 4644585.0,
+     "dev": 4394534.0,
+     "gir": 4394534.0,
+     "avance_pct": 56.1
+    },
+    {
+     "code": "2",
+     "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+     "pia": 1008411.0,
+     "pim": 1132348.0,
+     "cert": 881063.0,
+     "comp_anual": 794578.0,
+     "comp_mensual": 689278.0,
+     "dev": 627263.0,
+     "gir": 627263.0,
+     "avance_pct": 55.4
+    }
+   ],
+   "pliego_alimentos_por_actividad": [
+    {
+     "producto": "3000001 ACCIONES COMUNES",
+     "code": "5000276",
+     "name": "GESTION DEL PROGRAMA",
+     "pia": 5000.0,
+     "pim": 98290.0,
+     "cert": 98290.0,
+     "comp_anual": 98290.0,
+     "comp_mensual": 98290.0,
+     "dev": 98290.0,
+     "gir": 98290.0,
+     "avance_pct": 100.0
+    },
+    {
+     "producto": "3000001 ACCIONES COMUNES",
+     "code": "5005854",
+     "name": "ACREDITACION DE CARRERAS PROFESIONALES",
+     "pia": 0.0,
+     "pim": 28000.0,
+     "cert": 17340.0,
+     "comp_anual": 9330.0,
+     "comp_mensual": 9330.0,
+     "dev": 9330.0,
+     "gir": 9330.0,
+     "avance_pct": 33.3
+    },
+    {
+     "producto": "3000784 DOCENTES CON ADECUADAS COMPETENCIAS",
+     "code": "5005857",
+     "name": "EJERCICIO DE LA DOCENCIA UNIVERSITARIA",
+     "pia": 8350.0,
+     "pim": 66525.0,
+     "cert": 58660.0,
+     "comp_anual": 58660.0,
+     "comp_mensual": 58660.0,
+     "dev": 58660.0,
+     "gir": 58660.0,
+     "avance_pct": 88.2
+    },
+    {
+     "producto": "3000786 SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
+     "code": "5005863",
+     "name": "BIENESTAR Y ASISTENCIA SOCIAL",
+     "pia": 3000000.0,
+     "pim": 4427636.0,
+     "cert": 4059405.0,
+     "comp_anual": 2663712.0,
+     "comp_mensual": 2511517.0,
+     "dev": 2261466.0,
+     "gir": 2261466.0,
+     "avance_pct": 51.1
+    },
+    {
+     "producto": "3000786 SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
+     "code": "5005864",
+     "name": "SERVICIOS EDUCACIONALES COMPLEMENTARIOS",
+     "pia": 0.0,
+     "pim": 5927.0,
+     "cert": 5927.0,
+     "comp_anual": 5927.0,
+     "comp_mensual": 5927.0,
+     "dev": 5927.0,
+     "gir": 5927.0,
+     "avance_pct": 100.0
+    },
+    {
+     "producto": "3999999 SIN PRODUCTO",
+     "code": "5000001",
+     "name": "PLANEAMIENTO Y PRESUPUESTO",
+     "pia": 1099.0,
+     "pim": 125661.0,
+     "cert": 125661.0,
+     "comp_anual": 122450.0,
+     "comp_mensual": 122450.0,
+     "dev": 122450.0,
+     "gir": 122450.0,
+     "avance_pct": 97.4
+    },
+    {
+     "producto": "3999999 SIN PRODUCTO",
+     "code": "5000002",
+     "name": "CONDUCCION Y ORIENTACION SUPERIOR",
+     "pia": 1842.0,
+     "pim": 87815.0,
+     "cert": 85378.0,
+     "comp_anual": 75808.0,
+     "comp_mensual": 75808.0,
+     "dev": 75808.0,
+     "gir": 75808.0,
+     "avance_pct": 86.3
+    },
+    {
+     "producto": "3999999 SIN PRODUCTO",
+     "code": "5000003",
+     "name": "GESTION ADMINISTRATIVA",
+     "pia": 3244214.0,
+     "pim": 1554729.0,
+     "cert": 1333212.0,
+     "comp_anual": 1150356.0,
+     "comp_mensual": 1150356.0,
+     "dev": 1150356.0,
+     "gir": 1150356.0,
+     "avance_pct": 74.0
+    },
+    {
+     "producto": "3999999 SIN PRODUCTO",
+     "code": "5000004",
+     "name": "ASESORAMIENTO TECNICO Y JURIDICO",
+     "pia": 0.0,
+     "pim": 97910.0,
+     "cert": 82850.0,
+     "comp_anual": 81740.0,
+     "comp_mensual": 81740.0,
+     "dev": 81740.0,
+     "gir": 81740.0,
+     "avance_pct": 83.5
+    },
+    {
+     "producto": "3999999 SIN PRODUCTO",
+     "code": "5000006",
+     "name": "ACCIONES DE CONTROL Y AUDITORIA",
+     "pia": 0.0,
+     "pim": 20300.0,
+     "cert": 18990.0,
+     "comp_anual": 18990.0,
+     "comp_mensual": 18990.0,
+     "dev": 18990.0,
+     "gir": 18990.0,
+     "avance_pct": 93.5
+    },
+    {
+     "producto": "3999999 SIN PRODUCTO",
+     "code": "5000705",
+     "name": "DESARROLLO Y EVALUACION DE PROGRAMAS DE POST GRADO",
+     "pia": 469.0,
+     "pim": 41625.0,
+     "cert": 31510.0,
+     "comp_anual": 31510.0,
+     "comp_mensual": 31510.0,
+     "dev": 31510.0,
+     "gir": 31510.0,
+     "avance_pct": 75.7
+    },
+    {
+     "producto": "3999999 SIN PRODUCTO",
+     "code": "5000894",
+     "name": "INVESTIGACION CIENTIFICA Y DESARROLLO TECNOLOGICO",
+     "pia": 15677.0,
+     "pim": 130205.0,
+     "cert": 130205.0,
+     "comp_anual": 127205.0,
+     "comp_mensual": 127205.0,
+     "dev": 127205.0,
+     "gir": 127205.0,
+     "avance_pct": 97.7
+    },
+    {
+     "producto": "3999999 SIN PRODUCTO",
+     "code": "5001029",
+     "name": "PRESERVACION DEL PATRIMONIO CULTURAL",
+     "pia": 14879.0,
+     "pim": 29409.0,
+     "cert": 9435.0,
+     "comp_anual": 6370.0,
+     "comp_mensual": 6370.0,
+     "dev": 6370.0,
+     "gir": 6370.0,
+     "avance_pct": 21.7
+    },
+    {
+     "producto": "3999999 SIN PRODUCTO",
+     "code": "5001031",
+     "name": "PRESERVACION Y DIFUSION DE ACERVOS BIBLIOGRAFICOS, DOCUMENTALES Y ARCHIVISTICOS",
+     "pia": 207680.0,
+     "pim": 465680.0,
+     "cert": 182800.0,
+     "comp_anual": 182800.0,
+     "comp_mensual": 182800.0,
+     "dev": 182800.0,
+     "gir": 182800.0,
+     "avance_pct": 39.3
+    },
+    {
+     "producto": "3999999 SIN PRODUCTO",
+     "code": "5001276",
+     "name": "UNIDADES DE ENSEÑANZA Y PRODUCCION",
+     "pia": 461313.0,
+     "pim": 655579.0,
+     "cert": 633632.0,
+     "comp_anual": 163632.0,
+     "comp_mensual": 163632.0,
+     "dev": 163632.0,
+     "gir": 163632.0,
+     "avance_pct": 25.0
+    },
+    {
+     "producto": "3999999 SIN PRODUCTO",
+     "code": "5006387",
+     "name": "PROGRAMA DE INNOVACION, MODERNIZACION TECNOLOGICA Y EMPRENDIMIENTO",
+     "pia": 0.0,
+     "pim": 1500.0,
+     "cert": 0.0,
+     "comp_anual": 0.0,
+     "comp_mensual": 0.0,
+     "dev": 0.0,
+     "gir": 0.0,
+     "avance_pct": 0.0
+    }
+   ],
+   "bienestar_fuente": [
+    {
+     "code": "1",
+     "name": "RECURSOS ORDINARIOS",
+     "pia": 2412263.0,
+     "pim": 2119824.0,
+     "cert": 2079392.0,
+     "comp_anual": 1960883.0,
+     "comp_mensual": 1405309.0,
+     "dev": 1207078.0,
+     "gir": 1163025.0,
+     "avance_pct": 56.9
+    },
+    {
+     "code": "2",
+     "name": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 2200000.0,
+     "pim": 832261.0,
+     "cert": 463749.0,
+     "comp_anual": 341919.0,
+     "comp_mensual": 341919.0,
+     "dev": 341919.0,
+     "gir": 341919.0,
+     "avance_pct": 41.1
+    },
+    {
+     "code": "5",
+     "name": "RECURSOS DETERMINADOS",
+     "pia": 0.0,
+     "pim": 4164298.0,
+     "cert": 4164295.0,
+     "comp_anual": 2478357.0,
+     "comp_mensual": 2339401.0,
+     "dev": 2134939.0,
+     "gir": 2134939.0,
+     "avance_pct": 51.3
+    }
+   ],
+   "bienestar_arbol": [
+    {
+     "code": "5-23",
+     "name": "BIENES Y SERVICIOS",
+     "pia": 4612263.0,
+     "pim": 7099901.0,
+     "cert": 6690955.0,
+     "comp_anual": 4764677.0,
+     "comp_mensual": 4076612.0,
+     "dev": 3673919.0,
+     "gir": 3629866.0,
+     "avance_pct": 51.7,
+     "hijos": [
+      {
+       "code": "1",
+       "name": "COMPRA DE BIENES",
+       "pia": 3679264.0,
+       "pim": 5475420.0,
+       "cert": 5068597.0,
+       "comp_anual": 3653129.0,
+       "comp_mensual": 3113645.0,
+       "dev": 2793122.0,
+       "gir": 2750989.0,
+       "avance_pct": 51.0,
+       "hijos": [
+        {
+         "code": "1",
+         "name": "ALIMENTOS Y BEBIDAS",
+         "pia": 3000000.0,
+         "pim": 4429636.0,
+         "cert": 4061405.0,
+         "comp_anual": 2665712.0,
+         "comp_mensual": 2513517.0,
+         "dev": 2263466.0,
+         "gir": 2263466.0,
+         "avance_pct": 51.1,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "ALIMENTOS Y BEBIDAS",
+           "pia": 3000000.0,
+           "pim": 4429636.0,
+           "cert": 4061405.0,
+           "comp_anual": 2665712.0,
+           "comp_mensual": 2513517.0,
+           "dev": 2263466.0,
+           "gir": 2263466.0,
+           "avance_pct": 51.1,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
+             "pia": 3000000.0,
+             "pim": 4427636.0,
+             "cert": 4059405.0,
+             "comp_anual": 2663712.0,
+             "comp_mensual": 2511517.0,
+             "dev": 2261466.0,
+             "gir": 2261466.0,
+             "avance_pct": 51.1
+            },
+            {
+             "code": "2",
+             "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
+             "pia": 0.0,
+             "pim": 2000.0,
+             "cert": 2000.0,
+             "comp_anual": 2000.0,
+             "comp_mensual": 2000.0,
+             "dev": 2000.0,
+             "gir": 2000.0,
+             "avance_pct": 100.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "2",
+         "name": "VESTUARIOS Y TEXTILES",
+         "pia": 38656.0,
+         "pim": 25453.0,
+         "cert": 2405.0,
+         "comp_anual": 2405.0,
+         "comp_mensual": 2405.0,
+         "dev": 2405.0,
+         "gir": 2405.0,
+         "avance_pct": 9.4,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "VESTUARIO, ZAPATERIA Y ACCESORIOS, TALABARTERIA Y MATERIALES TEXTILES",
+           "pia": 38656.0,
+           "pim": 25453.0,
+           "cert": 2405.0,
+           "comp_anual": 2405.0,
+           "comp_mensual": 2405.0,
+           "dev": 2405.0,
+           "gir": 2405.0,
+           "avance_pct": 9.4,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "VESTUARIO, ACCESORIOS Y PRENDAS DIVERSAS",
+             "pia": 26406.0,
+             "pim": 25453.0,
+             "cert": 2405.0,
+             "comp_anual": 2405.0,
+             "comp_mensual": 2405.0,
+             "dev": 2405.0,
+             "gir": 2405.0,
+             "avance_pct": 9.4
+            },
+            {
+             "code": "3",
+             "name": "CALZADO",
+             "pia": 12250.0,
+             "pim": 0.0,
+             "cert": 0.0,
+             "comp_anual": 0.0,
+             "comp_mensual": 0.0,
+             "dev": 0.0,
+             "gir": 0.0,
+             "avance_pct": 0.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "3",
+         "name": "COMBUSTIBLES, CARBURANTES, LUBRICANTES Y AFINES",
+         "pia": 517655.0,
+         "pim": 688899.0,
+         "cert": 673542.0,
+         "comp_anual": 671942.0,
+         "comp_mensual": 284653.0,
+         "dev": 245625.0,
+         "gir": 203493.0,
+         "avance_pct": 35.7,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "COMBUSTIBLES, CARBURANTES, LUBRICANTES Y AFINES",
+           "pia": 517655.0,
+           "pim": 688899.0,
+           "cert": 673542.0,
+           "comp_anual": 671942.0,
+           "comp_mensual": 284653.0,
+           "dev": 245625.0,
+           "gir": 203493.0,
+           "avance_pct": 35.7,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "COMBUSTIBLES Y CARBURANTES",
+             "pia": 450000.0,
+             "pim": 644524.0,
+             "cert": 629167.0,
+             "comp_anual": 627567.0,
+             "comp_mensual": 245003.0,
+             "dev": 205975.0,
+             "gir": 163843.0,
+             "avance_pct": 32.0
+            },
+            {
+             "code": "2",
+             "name": "GASES",
+             "pia": 30100.0,
+             "pim": 20365.0,
+             "cert": 20365.0,
+             "comp_anual": 20365.0,
+             "comp_mensual": 15640.0,
+             "dev": 15640.0,
+             "gir": 15640.0,
+             "avance_pct": 76.8
+            },
+            {
+             "code": "3",
+             "name": "LUBRICANTES, GRASAS Y AFINES",
+             "pia": 37555.0,
+             "pim": 24010.0,
+             "cert": 24010.0,
+             "comp_anual": 24010.0,
+             "comp_mensual": 24010.0,
+             "dev": 24010.0,
+             "gir": 24010.0,
+             "avance_pct": 100.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "5",
+         "name": "MATERIALES Y  UTILES",
+         "pia": 49265.0,
+         "pim": 95025.0,
+         "cert": 94841.0,
+         "comp_anual": 77273.0,
+         "comp_mensual": 77273.0,
+         "dev": 69885.0,
+         "gir": 69885.0,
+         "avance_pct": 73.5,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "DE OFICINA",
+           "pia": 20344.0,
+           "pim": 15682.0,
+           "cert": 15501.0,
+           "comp_anual": 15441.0,
+           "comp_mensual": 15441.0,
+           "dev": 15441.0,
+           "gir": 15441.0,
+           "avance_pct": 98.5,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "REPUESTOS Y ACCESORIOS",
+             "pia": 0.0,
+             "pim": 1920.0,
+             "cert": 1920.0,
+             "comp_anual": 1920.0,
+             "comp_mensual": 1920.0,
+             "dev": 1920.0,
+             "gir": 1920.0,
+             "avance_pct": 100.0
+            },
+            {
+             "code": "2",
+             "name": "PAPELERIA EN GENERAL, UTILES Y MATERIALES DE OFICINA",
+             "pia": 20344.0,
+             "pim": 13762.0,
+             "cert": 13581.0,
+             "comp_anual": 13521.0,
+             "comp_mensual": 13521.0,
+             "dev": 13521.0,
+             "gir": 13521.0,
+             "avance_pct": 98.3
+            }
+           ]
+          },
+          {
+           "code": "3",
+           "name": "ASEO, LIMPIEZA Y COCINA",
+           "pia": 28752.0,
+           "pim": 71710.0,
+           "cert": 71707.0,
+           "comp_anual": 54199.0,
+           "comp_mensual": 54199.0,
+           "dev": 46810.0,
+           "gir": 46810.0,
+           "avance_pct": 65.3,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "ASEO, LIMPIEZA Y TOCADOR",
+             "pia": 16752.0,
+             "pim": 44401.0,
+             "cert": 44398.0,
+             "comp_anual": 26890.0,
+             "comp_mensual": 26890.0,
+             "dev": 19501.0,
+             "gir": 19501.0,
+             "avance_pct": 43.9
+            },
+            {
+             "code": "2",
+             "name": "DE COCINA, COMEDOR Y CAFETERIA",
+             "pia": 12000.0,
+             "pim": 27309.0,
+             "cert": 27309.0,
+             "comp_anual": 27309.0,
+             "comp_mensual": 27309.0,
+             "dev": 27309.0,
+             "gir": 27309.0,
+             "avance_pct": 100.0
+            }
+           ]
+          },
+          {
+           "code": "4",
+           "name": "ELECTRICIDAD, ILUMINACION Y ELECTRONICA",
+           "pia": 169.0,
+           "pim": 4633.0,
+           "cert": 4633.0,
+           "comp_anual": 4633.0,
+           "comp_mensual": 4633.0,
+           "dev": 4633.0,
+           "gir": 4633.0,
+           "avance_pct": 100.0,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "ELECTRICIDAD, ILUMINACION Y ELECTRONICA",
+             "pia": 169.0,
+             "pim": 4633.0,
+             "cert": 4633.0,
+             "comp_anual": 4633.0,
+             "comp_mensual": 4633.0,
+             "dev": 4633.0,
+             "gir": 4633.0,
+             "avance_pct": 100.0
+            }
+           ]
+          },
+          {
+           "code": "99",
+           "name": "OTROS",
+           "pia": 0.0,
+           "pim": 3000.0,
+           "cert": 3000.0,
+           "comp_anual": 3000.0,
+           "comp_mensual": 3000.0,
+           "dev": 3000.0,
+           "gir": 3000.0,
+           "avance_pct": 100.0,
+           "hijos": [
+            {
+             "code": "99",
+             "name": "OTROS",
+             "pia": 0.0,
+             "pim": 3000.0,
+             "cert": 3000.0,
+             "comp_anual": 3000.0,
+             "comp_mensual": 3000.0,
+             "dev": 3000.0,
+             "gir": 3000.0,
+             "avance_pct": 100.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "6",
+         "name": "REPUESTOS Y ACCESORIOS",
+         "pia": 29696.0,
+         "pim": 40947.0,
+         "cert": 40946.0,
+         "comp_anual": 40946.0,
+         "comp_mensual": 40946.0,
+         "dev": 24034.0,
+         "gir": 24034.0,
+         "avance_pct": 58.7,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "REPUESTOS Y ACCESORIOS",
+           "pia": 29696.0,
+           "pim": 40947.0,
+           "cert": 40946.0,
+           "comp_anual": 40946.0,
+           "comp_mensual": 40946.0,
+           "dev": 24034.0,
+           "gir": 24034.0,
+           "avance_pct": 58.7,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "DE VEHICULOS",
+             "pia": 0.0,
+             "pim": 24034.0,
+             "cert": 24034.0,
+             "comp_anual": 24034.0,
+             "comp_mensual": 24034.0,
+             "dev": 24034.0,
+             "gir": 24034.0,
+             "avance_pct": 100.0
+            },
+            {
+             "code": "4",
+             "name": "DE SEGURIDAD",
+             "pia": 7163.0,
+             "pim": 16913.0,
+             "cert": 16913.0,
+             "comp_anual": 16913.0,
+             "comp_mensual": 16913.0,
+             "dev": 0.0,
+             "gir": 0.0,
+             "avance_pct": 0.0
+            },
+            {
+             "code": "99",
+             "name": "OTROS ACCESORIOS Y REPUESTOS",
+             "pia": 22533.0,
+             "pim": 0.0,
+             "cert": 0.0,
+             "comp_anual": 0.0,
+             "comp_mensual": 0.0,
+             "dev": 0.0,
+             "gir": 0.0,
+             "avance_pct": 0.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "7",
+         "name": "ENSERES",
+         "pia": 4820.0,
+         "pim": 754.0,
+         "cert": 754.0,
+         "comp_anual": 754.0,
+         "comp_mensual": 754.0,
+         "dev": 754.0,
+         "gir": 754.0,
+         "avance_pct": 100.0,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "ENSERES",
+           "pia": 4820.0,
+           "pim": 754.0,
+           "cert": 754.0,
+           "comp_anual": 754.0,
+           "comp_mensual": 754.0,
+           "dev": 754.0,
+           "gir": 754.0,
+           "avance_pct": 100.0,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "ENSERES",
+             "pia": 4820.0,
+             "pim": 754.0,
+             "cert": 754.0,
+             "comp_anual": 754.0,
+             "comp_mensual": 754.0,
+             "dev": 754.0,
+             "gir": 754.0,
+             "avance_pct": 100.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "8",
+         "name": "SUMINISTROS MEDICOS",
+         "pia": 32880.0,
+         "pim": 48379.0,
+         "cert": 48378.0,
+         "comp_anual": 48180.0,
+         "comp_mensual": 48180.0,
+         "dev": 41037.0,
+         "gir": 41037.0,
+         "avance_pct": 84.8,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "PRODUCTOS FARMACEUTICOS",
+           "pia": 15440.0,
+           "pim": 10310.0,
+           "cert": 10310.0,
+           "comp_anual": 10310.0,
+           "comp_mensual": 10310.0,
+           "dev": 4206.0,
+           "gir": 4206.0,
+           "avance_pct": 40.8,
+           "hijos": [
+            {
+             "code": "2",
+             "name": "MEDICAMENTOS",
+             "pia": 9000.0,
+             "pim": 8700.0,
+             "cert": 8700.0,
+             "comp_anual": 8700.0,
+             "comp_mensual": 8700.0,
+             "dev": 3079.0,
+             "gir": 3079.0,
+             "avance_pct": 35.4
+            },
+            {
+             "code": "99",
+             "name": "OTROS PRODUCTOS SIMILARES",
+             "pia": 6440.0,
+             "pim": 1610.0,
+             "cert": 1610.0,
+             "comp_anual": 1610.0,
+             "comp_mensual": 1610.0,
+             "dev": 1127.0,
+             "gir": 1127.0,
+             "avance_pct": 70.0
+            }
+           ]
+          },
+          {
+           "code": "2",
+           "name": "MATERIAL,INSUMOS,INSTRUMENTAL Y ACCESORIOS MEDICOS,QUIRURGICOS, ODONTOLOGICOS Y DE LABORATORIO",
+           "pia": 17440.0,
+           "pim": 38069.0,
+           "cert": 38069.0,
+           "comp_anual": 37871.0,
+           "comp_mensual": 37871.0,
+           "dev": 36832.0,
+           "gir": 36832.0,
+           "avance_pct": 96.8,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "MATERIAL, INSUMOS, INSTRUMENTAL Y ACCESORIOS  MEDICOS, QUIRURGICOS, ODONTOLOGICOS Y DE LABORATORIO",
+             "pia": 17440.0,
+             "pim": 38069.0,
+             "cert": 38069.0,
+             "comp_anual": 37871.0,
+             "comp_mensual": 37871.0,
+             "dev": 36832.0,
+             "gir": 36832.0,
+             "avance_pct": 96.8
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "9",
+         "name": "MATERIALES Y UTILES DE ENSEÑANZA",
+         "pia": 775.0,
+         "pim": 0.0,
+         "cert": 0.0,
+         "comp_anual": 0.0,
+         "comp_mensual": 0.0,
+         "dev": 0.0,
+         "gir": 0.0,
+         "avance_pct": 0.0,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "MATERIALES Y UTILES DE ENSEÑANZA",
+           "pia": 775.0,
+           "pim": 0.0,
+           "cert": 0.0,
+           "comp_anual": 0.0,
+           "comp_mensual": 0.0,
+           "dev": 0.0,
+           "gir": 0.0,
+           "avance_pct": 0.0,
+           "hijos": [
+            {
+             "code": "2",
+             "name": "MATERIAL DIDACTICO, ACCESORIOS Y UTILES DE ENSEÑANZA",
+             "pia": 675.0,
+             "pim": 0.0,
+             "cert": 0.0,
+             "comp_anual": 0.0,
+             "comp_mensual": 0.0,
+             "dev": 0.0,
+             "gir": 0.0,
+             "avance_pct": 0.0
+            },
+            {
+             "code": "99",
+             "name": "OTROS MATERIALES DIVERSOS DE ENSEÑANZA",
+             "pia": 100.0,
+             "pim": 0.0,
+             "cert": 0.0,
+             "comp_anual": 0.0,
+             "comp_mensual": 0.0,
+             "dev": 0.0,
+             "gir": 0.0,
+             "avance_pct": 0.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "11",
+         "name": "SUMINISTROS PARA MANTENIMIENTO Y REPARACION",
+         "pia": 0.0,
+         "pim": 129407.0,
+         "cert": 129407.0,
+         "comp_anual": 129407.0,
+         "comp_mensual": 129407.0,
+         "dev": 129407.0,
+         "gir": 129407.0,
+         "avance_pct": 100.0,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "SUMINISTROS PARA MANTENIMIENTO Y REPARACION",
+           "pia": 0.0,
+           "pim": 129407.0,
+           "cert": 129407.0,
+           "comp_anual": 129407.0,
+           "comp_mensual": 129407.0,
+           "dev": 129407.0,
+           "gir": 129407.0,
+           "avance_pct": 100.0,
+           "hijos": [
+            {
+             "code": "2",
+             "name": "PARA VEHICULOS",
+             "pia": 0.0,
+             "pim": 128201.0,
+             "cert": 128201.0,
+             "comp_anual": 128201.0,
+             "comp_mensual": 128201.0,
+             "dev": 128201.0,
+             "gir": 128201.0,
+             "avance_pct": 100.0
+            },
+            {
+             "code": "4",
+             "name": "PARA MAQUINARIAS Y EQUIPOS",
+             "pia": 0.0,
+             "pim": 533.0,
+             "cert": 533.0,
+             "comp_anual": 533.0,
+             "comp_mensual": 533.0,
+             "dev": 533.0,
+             "gir": 533.0,
+             "avance_pct": 100.0
+            },
+            {
+             "code": "5",
+             "name": "OTROS MATERIALES DE MANTENIMIENTO",
+             "pia": 0.0,
+             "pim": 432.0,
+             "cert": 432.0,
+             "comp_anual": 432.0,
+             "comp_mensual": 432.0,
+             "dev": 432.0,
+             "gir": 432.0,
+             "avance_pct": 100.0
+            },
+            {
+             "code": "6",
+             "name": "MATERIALES DE  ACONDICIONAMIENTO",
+             "pia": 0.0,
+             "pim": 241.0,
+             "cert": 241.0,
+             "comp_anual": 241.0,
+             "comp_mensual": 241.0,
+             "dev": 241.0,
+             "gir": 241.0,
+             "avance_pct": 100.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "99",
+         "name": "COMPRA DE OTROS BIENES",
+         "pia": 5517.0,
+         "pim": 16920.0,
+         "cert": 16919.0,
+         "comp_anual": 16510.0,
+         "comp_mensual": 16510.0,
+         "dev": 16510.0,
+         "gir": 16510.0,
+         "avance_pct": 97.6,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "COMPRA DE OTROS BIENES",
+           "pia": 5517.0,
+           "pim": 16920.0,
+           "cert": 16919.0,
+           "comp_anual": 16510.0,
+           "comp_mensual": 16510.0,
+           "dev": 16510.0,
+           "gir": 16510.0,
+           "avance_pct": 97.6,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "HERRAMIENTAS",
+             "pia": 0.0,
+             "pim": 3299.0,
+             "cert": 3299.0,
+             "comp_anual": 3299.0,
+             "comp_mensual": 3299.0,
+             "dev": 3299.0,
+             "gir": 3299.0,
+             "avance_pct": 100.0
+            },
+            {
+             "code": "2",
+             "name": "PRODUCTOS QUIMICOS",
+             "pia": 0.0,
+             "pim": 4940.0,
+             "cert": 4940.0,
+             "comp_anual": 4940.0,
+             "comp_mensual": 4940.0,
+             "dev": 4940.0,
+             "gir": 4940.0,
+             "avance_pct": 100.0
+            },
+            {
+             "code": "99",
+             "name": "OTROS BIENES",
+             "pia": 5517.0,
+             "pim": 8681.0,
+             "cert": 8680.0,
+             "comp_anual": 8271.0,
+             "comp_mensual": 8271.0,
+             "dev": 8271.0,
+             "gir": 8271.0,
+             "avance_pct": 95.3
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "2",
+       "name": "CONTRATACION DE SERVICIOS",
+       "pia": 932999.0,
+       "pim": 1624481.0,
+       "cert": 1622358.0,
+       "comp_anual": 1111548.0,
+       "comp_mensual": 962966.0,
+       "dev": 880797.0,
+       "gir": 878877.0,
+       "avance_pct": 54.2,
+       "hijos": [
+        {
+         "code": "1",
+         "name": "VIAJES",
+         "pia": 3300.0,
+         "pim": 90120.0,
+         "cert": 88600.0,
+         "comp_anual": 79000.0,
+         "comp_mensual": 78520.0,
+         "dev": 66920.0,
+         "gir": 65000.0,
+         "avance_pct": 74.3,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "VIAJES INTERNACIONALES",
+           "pia": 2300.0,
+           "pim": 0.0,
+           "cert": 0.0,
+           "comp_anual": 0.0,
+           "comp_mensual": 0.0,
+           "dev": 0.0,
+           "gir": 0.0,
+           "avance_pct": 0.0,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "PASAJES Y GASTOS DE TRANSPORTE",
+             "pia": 2300.0,
+             "pim": 0.0,
+             "cert": 0.0,
+             "comp_anual": 0.0,
+             "comp_mensual": 0.0,
+             "dev": 0.0,
+             "gir": 0.0,
+             "avance_pct": 0.0
+            }
+           ]
+          },
+          {
+           "code": "2",
+           "name": "VIAJES DOMESTICOS",
+           "pia": 1000.0,
+           "pim": 90120.0,
+           "cert": 88600.0,
+           "comp_anual": 79000.0,
+           "comp_mensual": 78520.0,
+           "dev": 66920.0,
+           "gir": 65000.0,
+           "avance_pct": 74.3,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "PASAJES Y GASTOS DE TRANSPORTE",
+             "pia": 0.0,
+             "pim": 11600.0,
+             "cert": 11600.0,
+             "comp_anual": 11600.0,
+             "comp_mensual": 11600.0,
+             "dev": 0.0,
+             "gir": 0.0,
+             "avance_pct": 0.0
+            },
+            {
+             "code": "2",
+             "name": "VIATICOS Y ASIGNACIONES POR COMISION DE SERVICIO",
+             "pia": 1000.0,
+             "pim": 78320.0,
+             "cert": 76800.0,
+             "comp_anual": 67200.0,
+             "comp_mensual": 66720.0,
+             "dev": 66720.0,
+             "gir": 64800.0,
+             "avance_pct": 85.2
+            },
+            {
+             "code": "99",
+             "name": "OTROS GASTOS",
+             "pia": 0.0,
+             "pim": 200.0,
+             "cert": 200.0,
+             "comp_anual": 200.0,
+             "comp_mensual": 200.0,
+             "dev": 200.0,
+             "gir": 200.0,
+             "avance_pct": 100.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "3",
+         "name": "SERVICIOS DE LIMPIEZA, SEGURIDAD Y VIGILANCIA",
+         "pia": 1000.0,
+         "pim": 0.0,
+         "cert": 0.0,
+         "comp_anual": 0.0,
+         "comp_mensual": 0.0,
+         "dev": 0.0,
+         "gir": 0.0,
+         "avance_pct": 0.0,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "SERVICIOS DE LIMPIEZA, SEGURIDAD Y VIGILANCIA",
+           "pia": 1000.0,
+           "pim": 0.0,
+           "cert": 0.0,
+           "comp_anual": 0.0,
+           "comp_mensual": 0.0,
+           "dev": 0.0,
+           "gir": 0.0,
+           "avance_pct": 0.0,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "SERVICIOS DE LIMPIEZA E HIGIENE",
+             "pia": 1000.0,
+             "pim": 0.0,
+             "cert": 0.0,
+             "comp_anual": 0.0,
+             "comp_mensual": 0.0,
+             "dev": 0.0,
+             "gir": 0.0,
+             "avance_pct": 0.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "4",
+         "name": "SERVICIO DE MANTENIMIENTO, ACONDICIONAMIENTO Y  REPARACIONES",
+         "pia": 0.0,
+         "pim": 1750.0,
+         "cert": 1649.0,
+         "comp_anual": 1500.0,
+         "comp_mensual": 1500.0,
+         "dev": 1500.0,
+         "gir": 1500.0,
+         "avance_pct": 85.7,
+         "hijos": [
+          {
+           "code": "5",
+           "name": "DE VEHICULOS",
+           "pia": 0.0,
+           "pim": 1750.0,
+           "cert": 1649.0,
+           "comp_anual": 1500.0,
+           "comp_mensual": 1500.0,
+           "dev": 1500.0,
+           "gir": 1500.0,
+           "avance_pct": 85.7,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "DE VEHICULOS",
+             "pia": 0.0,
+             "pim": 1750.0,
+             "cert": 1649.0,
+             "comp_anual": 1500.0,
+             "comp_mensual": 1500.0,
+             "dev": 1500.0,
+             "gir": 1500.0,
+             "avance_pct": 85.7
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "6",
+         "name": "SERVICIOS ADMINISTRATIVOS, FINANCIEROS Y DE SEGUROS",
+         "pia": 15000.0,
+         "pim": 37017.0,
+         "cert": 37016.0,
+         "comp_anual": 37016.0,
+         "comp_mensual": 37016.0,
+         "dev": 37016.0,
+         "gir": 37016.0,
+         "avance_pct": 100.0,
+         "hijos": [
+          {
+           "code": "3",
+           "name": "SEGUROS",
+           "pia": 15000.0,
+           "pim": 37017.0,
+           "cert": 37016.0,
+           "comp_anual": 37016.0,
+           "comp_mensual": 37016.0,
+           "dev": 37016.0,
+           "gir": 37016.0,
+           "avance_pct": 100.0,
+           "hijos": [
+            {
+             "code": "2",
+             "name": "SEGURO DE VEHICULOS",
+             "pia": 0.0,
+             "pim": 37017.0,
+             "cert": 37016.0,
+             "comp_anual": 37016.0,
+             "comp_mensual": 37016.0,
+             "dev": 37016.0,
+             "gir": 37016.0,
+             "avance_pct": 100.0
+            },
+            {
+             "code": "3",
+             "name": "SEGURO OBLIGATORIO ACCIDENTES DE TRANSITO (SOAT)",
+             "pia": 15000.0,
+             "pim": 0.0,
+             "cert": 0.0,
+             "comp_anual": 0.0,
+             "comp_mensual": 0.0,
+             "dev": 0.0,
+             "gir": 0.0,
+             "avance_pct": 0.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "7",
+         "name": "SERVICIOS PROFESIONALES Y TECNICOS",
+         "pia": 913699.0,
+         "pim": 1362794.0,
+         "cert": 1362293.0,
+         "comp_anual": 861232.0,
+         "comp_mensual": 723930.0,
+         "dev": 703361.0,
+         "gir": 703361.0,
+         "avance_pct": 51.6,
+         "hijos": [
+          {
+           "code": "11",
+           "name": "OTROS SERVICIOS",
+           "pia": 801700.0,
+           "pim": 1212718.0,
+           "cert": 1212718.0,
+           "comp_anual": 801457.0,
+           "comp_mensual": 672405.0,
+           "dev": 665318.0,
+           "gir": 665318.0,
+           "avance_pct": 54.9,
+           "hijos": [
+            {
+             "code": "5",
+             "name": "SERVICIOS DE ALIMENTACION DE CONSUMO HUMANO",
+             "pia": 800000.0,
+             "pim": 1212718.0,
+             "cert": 1212718.0,
+             "comp_anual": 801457.0,
+             "comp_mensual": 672405.0,
+             "dev": 665318.0,
+             "gir": 665318.0,
+             "avance_pct": 54.9
+            },
+            {
+             "code": "6",
+             "name": "SERVICIO DE IMPRESIONES, ENCUADERNACION Y EMPASTADO",
+             "pia": 1700.0,
+             "pim": 0.0,
+             "cert": 0.0,
+             "comp_anual": 0.0,
+             "comp_mensual": 0.0,
+             "dev": 0.0,
+             "gir": 0.0,
+             "avance_pct": 0.0
+            }
+           ]
+          },
+          {
+           "code": "13",
+           "name": "SERVICIOS TÉCNICOS Y PROFESIONALES DESARROLLADOS POR PERSONAS JURÍDICAS",
+           "pia": 0.0,
+           "pim": 11825.0,
+           "cert": 11825.0,
+           "comp_anual": 11825.0,
+           "comp_mensual": 11825.0,
+           "dev": 11825.0,
+           "gir": 11825.0,
+           "avance_pct": 100.0,
+           "hijos": [
+            {
+             "code": "98",
+             "name": "OTROS SERVICIOS TÉCNICOS Y PROFESIONALES DESARROLLADOS POR PERSONAS JURÍDICAS",
+             "pia": 0.0,
+             "pim": 11825.0,
+             "cert": 11825.0,
+             "comp_anual": 11825.0,
+             "comp_mensual": 11825.0,
+             "dev": 11825.0,
+             "gir": 11825.0,
+             "avance_pct": 100.0
+            }
+           ]
+          },
+          {
+           "code": "14",
+           "name": "SERVICIOS TÉCNICOS Y PROFESIONALES DESARROLLADOS POR PERSONAS NATURALES",
+           "pia": 111999.0,
+           "pim": 138251.0,
+           "cert": 137750.0,
+           "comp_anual": 47950.0,
+           "comp_mensual": 39700.0,
+           "dev": 26218.0,
+           "gir": 26218.0,
+           "avance_pct": 19.0,
+           "hijos": [
+            {
+             "code": "98",
+             "name": "OTROS SERVICIOS TÉCNICOS Y PROFESIONALES DESARROLLADOS POR PERSONAS NATURALES",
+             "pia": 111999.0,
+             "pim": 138251.0,
+             "cert": 137750.0,
+             "comp_anual": 47950.0,
+             "comp_mensual": 39700.0,
+             "dev": 26218.0,
+             "gir": 26218.0,
+             "avance_pct": 19.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "9",
+         "name": "LOCACIÓN DE SERVICIOS REALIZADOS POR PERSONA NATURAL",
+         "pia": 0.0,
+         "pim": 132800.0,
+         "cert": 132800.0,
+         "comp_anual": 132800.0,
+         "comp_mensual": 122000.0,
+         "dev": 72000.0,
+         "gir": 72000.0,
+         "avance_pct": 54.2,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "LOCACIÓN DE SERVICIOS REALIZADOS POR PERSONA NATURAL",
+           "pia": 0.0,
+           "pim": 132800.0,
+           "cert": 132800.0,
+           "comp_anual": 132800.0,
+           "comp_mensual": 122000.0,
+           "dev": 72000.0,
+           "gir": 72000.0,
+           "avance_pct": 54.2,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "LOCACIÓN DE SERVICIOS REALIZADOS POR PERSONA NATURAL",
+             "pia": 0.0,
+             "pim": 132800.0,
+             "cert": 132800.0,
+             "comp_anual": 132800.0,
+             "comp_mensual": 122000.0,
+             "dev": 72000.0,
+             "gir": 72000.0,
+             "avance_pct": 54.2
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "5-25",
+     "name": "OTROS GASTOS",
+     "pia": 0.0,
+     "pim": 13542.0,
+     "cert": 13542.0,
+     "comp_anual": 13542.0,
+     "comp_mensual": 7077.0,
+     "dev": 7077.0,
+     "gir": 7077.0,
+     "avance_pct": 52.3,
+     "hijos": [
+      {
+       "code": "3",
+       "name": "SUBVENCIONES A PERSONAS NATURALES",
+       "pia": 0.0,
+       "pim": 12182.0,
+       "cert": 12182.0,
+       "comp_anual": 12182.0,
+       "comp_mensual": 5717.0,
+       "dev": 5717.0,
+       "gir": 5717.0,
+       "avance_pct": 46.9,
+       "hijos": [
+        {
+         "code": "1",
+         "name": "SUBVENCIONES FINANCIERAS",
+         "pia": 0.0,
+         "pim": 12182.0,
+         "cert": 12182.0,
+         "comp_anual": 12182.0,
+         "comp_mensual": 5717.0,
+         "dev": 5717.0,
+         "gir": 5717.0,
+         "avance_pct": 46.9,
+         "hijos": [
+          {
+           "code": "1",
+           "name": "SUBVENCIONES FINANCIERAS",
+           "pia": 0.0,
+           "pim": 12182.0,
+           "cert": 12182.0,
+           "comp_anual": 12182.0,
+           "comp_mensual": 5717.0,
+           "dev": 5717.0,
+           "gir": 5717.0,
+           "avance_pct": 46.9,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "A ESTUDIANTES",
+             "pia": 0.0,
+             "pim": 12182.0,
+             "cert": 12182.0,
+             "comp_anual": 12182.0,
+             "comp_mensual": 5717.0,
+             "dev": 5717.0,
+             "gir": 5717.0,
+             "avance_pct": 46.9
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "4",
+       "name": "PAGO DE IMPUESTOS,  DERECHOS ADMINISTRATIVOS Y MULTAS GUBERNAMENTALES",
+       "pia": 0.0,
+       "pim": 1360.0,
+       "cert": 1360.0,
+       "comp_anual": 1360.0,
+       "comp_mensual": 1360.0,
+       "dev": 1360.0,
+       "gir": 1360.0,
+       "avance_pct": 100.0,
+       "hijos": [
+        {
+         "code": "1",
+         "name": "AL GOBIERNO NACIONAL",
+         "pia": 0.0,
+         "pim": 130.0,
+         "cert": 130.0,
+         "comp_anual": 130.0,
+         "comp_mensual": 130.0,
+         "dev": 130.0,
+         "gir": 130.0,
+         "avance_pct": 100.0,
+         "hijos": [
+          {
+           "code": "2",
+           "name": "DERECHOS ADMINISTRATIVOS",
+           "pia": 0.0,
+           "pim": 130.0,
+           "cert": 130.0,
+           "comp_anual": 130.0,
+           "comp_mensual": 130.0,
+           "dev": 130.0,
+           "gir": 130.0,
+           "avance_pct": 100.0,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "DERECHOS ADMINISTRATIVOS",
+             "pia": 0.0,
+             "pim": 130.0,
+             "cert": 130.0,
+             "comp_anual": 130.0,
+             "comp_mensual": 130.0,
+             "dev": 130.0,
+             "gir": 130.0,
+             "avance_pct": 100.0
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "code": "3",
+         "name": "AL GOBIERNO LOCAL",
+         "pia": 0.0,
+         "pim": 1230.0,
+         "cert": 1230.0,
+         "comp_anual": 1230.0,
+         "comp_mensual": 1230.0,
+         "dev": 1230.0,
+         "gir": 1230.0,
+         "avance_pct": 100.0,
+         "hijos": [
+          {
+           "code": "2",
+           "name": "DERECHOS ADMINISTRATIVOS",
+           "pia": 0.0,
+           "pim": 1230.0,
+           "cert": 1230.0,
+           "comp_anual": 1230.0,
+           "comp_mensual": 1230.0,
+           "dev": 1230.0,
+           "gir": 1230.0,
+           "avance_pct": 100.0,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "DERECHOS ADMINISTRATIVOS",
+             "pia": 0.0,
+             "pim": 1230.0,
+             "cert": 1230.0,
+             "comp_anual": 1230.0,
+             "comp_mensual": 1230.0,
+             "dev": 1230.0,
+             "gir": 1230.0,
+             "avance_pct": 100.0
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "6-26",
+     "name": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 0.0,
+     "pim": 2940.0,
+     "cert": 2940.0,
+     "comp_anual": 2940.0,
+     "comp_mensual": 2940.0,
+     "dev": 2940.0,
+     "gir": 2940.0,
+     "avance_pct": 100.0,
+     "hijos": [
+      {
+       "code": "3",
+       "name": "ADQUISICION DE VEHICULOS, MAQUINARIAS Y OTROS",
+       "pia": 0.0,
+       "pim": 2940.0,
+       "cert": 2940.0,
+       "comp_anual": 2940.0,
+       "comp_mensual": 2940.0,
+       "dev": 2940.0,
+       "gir": 2940.0,
+       "avance_pct": 100.0,
+       "hijos": [
+        {
+         "code": "2",
+         "name": "ADQUISICION DE MAQUINARIAS, EQUIPO Y MOBILIARIO",
+         "pia": 0.0,
+         "pim": 2940.0,
+         "cert": 2940.0,
+         "comp_anual": 2940.0,
+         "comp_mensual": 2940.0,
+         "dev": 2940.0,
+         "gir": 2940.0,
+         "avance_pct": 100.0,
+         "hijos": [
+          {
+           "code": "2",
+           "name": "PARA INSTALACIONES EDUCATIVAS",
+           "pia": 0.0,
+           "pim": 2940.0,
+           "cert": 2940.0,
+           "comp_anual": 2940.0,
+           "comp_mensual": 2940.0,
+           "dev": 2940.0,
+           "gir": 2940.0,
+           "avance_pct": 100.0,
+           "hijos": [
+            {
+             "code": "1",
+             "name": "MAQUINAS Y EQUIPOS",
+             "pia": 0.0,
+             "pim": 2940.0,
+             "cert": 2940.0,
+             "comp_anual": 2940.0,
+             "comp_mensual": 2940.0,
+             "dev": 2940.0,
+             "gir": 2940.0,
+             "avance_pct": 100.0
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "pliego_mes_alimentos": [
+    {
+     "mes": 1,
+     "nombre": "Enero",
+     "cert": 2102270.0,
+     "comp_anual": 245760.0,
+     "comp_mensual": 245760.0,
+     "dev": 245760.0,
+     "gir": 245760.0
+    },
+    {
+     "mes": 2,
+     "nombre": "Febrero",
+     "cert": 171005.0,
+     "comp_anual": 171005.0,
+     "comp_mensual": 167404.0,
+     "dev": 145467.0,
+     "gir": 145467.0
+    },
+    {
+     "mes": 3,
+     "nombre": "Marzo",
+     "cert": 0.0,
+     "comp_anual": 391600.0,
+     "comp_mensual": 391600.0,
+     "dev": 410267.0,
+     "gir": 410267.0
+    },
+    {
+     "mes": 4,
+     "nombre": "Abril",
+     "cert": 481399.0,
+     "comp_anual": 11399.0,
+     "comp_mensual": 9030.0,
+     "dev": 12301.0,
+     "gir": 12301.0
+    },
+    {
+     "mes": 5,
+     "nombre": "Mayo",
+     "cert": 113544.0,
+     "comp_anual": 486752.0,
+     "comp_mensual": 489121.0,
+     "dev": 407558.0,
+     "gir": 407558.0
+    },
+    {
+     "mes": 6,
+     "nombre": "Junio",
+     "cert": 519749.0,
+     "comp_anual": 719621.0,
+     "comp_mensual": 719621.0,
+     "dev": 499855.0,
+     "gir": 201915.0
+    },
+    {
+     "mes": 7,
+     "nombre": "Julio",
+     "cert": 2333772.0,
+     "comp_anual": 2562542.0,
+     "comp_mensual": 696090.0,
+     "dev": 997420.0,
+     "gir": 1295360.0
+    },
+    {
+     "mes": 8,
+     "nombre": "Agosto",
+     "cert": -1146650.0,
+     "comp_anual": -934823.0,
+     "comp_mensual": 478947.0,
+     "dev": 470788.0,
+     "gir": 470788.0
+    },
+    {
+     "mes": 9,
+     "nombre": "Setiembre",
+     "cert": 596104.0,
+     "comp_anual": 534132.0,
+     "comp_mensual": 665018.0,
+     "dev": 573596.0,
+     "gir": 573596.0
+    },
+    {
+     "mes": 10,
+     "nombre": "Octubre",
+     "cert": 1504388.0,
+     "comp_anual": 411078.0,
+     "comp_mensual": 531601.0,
+     "dev": 631183.0,
+     "gir": 631183.0
+    },
+    {
+     "mes": 11,
+     "nombre": "Noviembre",
+     "cert": 197714.0,
+     "comp_anual": 197714.0,
+     "comp_mensual": 250392.0,
+     "dev": 340.0,
+     "gir": 340.0
+    }
+   ]
+  }
+ },
+ "proyeccion_2026": {
+  "alimentos_bienestar": {
+   "pim": 4427636.0,
+   "certificado": 4059405.0,
+   "compromiso_anual": 2663712.0,
+   "devengado": 2261466.0,
+   "avance_pct": 51.1,
+   "devengado_ene_oct": 2261467.0,
+   "promedio_mensual_ene_oct": 226146.7,
+   "promedio_mensual_meses_con_gasto": 226146.7,
+   "saldo_pim_menos_devengado": 2166170.0,
+   "saldo_certificado_por_devengar": 1797939.0,
+   "compromisos_por_devengar": 402246.0,
+   "pim_sin_certificar": 368231.0,
+   "necesidad_estimada_16nov_31dic": 339220.05,
+   "meses_cubiertos_por_saldo_pim": 9.6,
+   "alcanza_a_diciembre_en_papel": true,
+   "patron_historico_nov_dic": [
+    {
+     "year": 2018,
+     "dev_anual": 4168155.0,
+     "dev_nov_dic": 2090224.0,
+     "pct_nov_dic": 50.1
+    },
+    {
+     "year": 2019,
+     "dev_anual": 4397679.0,
+     "dev_nov_dic": 1875908.0,
+     "pct_nov_dic": 42.7
+    },
+    {
+     "year": 2020,
+     "dev_anual": 2693977.0,
+     "dev_nov_dic": 695862.0,
+     "pct_nov_dic": 25.8
+    },
+    {
+     "year": 2021,
+     "dev_anual": 1157640.0,
+     "dev_nov_dic": 16321.0,
+     "pct_nov_dic": 1.4
+    },
+    {
+     "year": 2022,
+     "dev_anual": 2772194.0,
+     "dev_nov_dic": 758406.0,
+     "pct_nov_dic": 27.4
+    },
+    {
+     "year": 2023,
+     "dev_anual": 2176917.0,
+     "dev_nov_dic": 445628.0,
+     "pct_nov_dic": 20.5
+    },
+    {
+     "year": 2024,
+     "dev_anual": 2788708.0,
+     "dev_nov_dic": 1039901.0,
+     "pct_nov_dic": 37.3
+    },
+    {
+     "year": 2025,
+     "dev_anual": 2914850.0,
+     "dev_nov_dic": 1131627.0,
+     "pct_nov_dic": 38.8
+    }
+   ]
+  },
+  "bienestar_total": {
+   "pim": 7116383.0,
+   "certificado": 6707436.0,
+   "compromiso_anual": 4781159.0,
+   "devengado": 3683935.0,
+   "avance_pct": 51.8,
+   "devengado_ene_oct": 3569686.0,
+   "promedio_mensual_ene_oct": 356968.6,
+   "promedio_mensual_meses_con_gasto": 356968.6,
+   "saldo_pim_menos_devengado": 3432448.0,
+   "saldo_certificado_por_devengar": 3023501.0,
+   "compromisos_por_devengar": 1097224.0,
+   "pim_sin_certificar": 408947.0,
+   "necesidad_estimada_16nov_31dic": 535452.9,
+   "meses_cubiertos_por_saldo_pim": 9.6,
+   "alcanza_a_diciembre_en_papel": true,
+   "patron_historico_nov_dic": [
+    {
+     "year": 2018,
+     "dev_anual": 5050900.0,
+     "dev_nov_dic": 2350087.0,
+     "pct_nov_dic": 46.5
+    },
+    {
+     "year": 2019,
+     "dev_anual": 5210333.0,
+     "dev_nov_dic": 2148562.0,
+     "pct_nov_dic": 41.2
+    },
+    {
+     "year": 2020,
+     "dev_anual": 3073358.0,
+     "dev_nov_dic": 926535.0,
+     "pct_nov_dic": 30.1
+    },
+    {
+     "year": 2021,
+     "dev_anual": 2151439.0,
+     "dev_nov_dic": 606083.0,
+     "pct_nov_dic": 28.2
+    },
+    {
+     "year": 2022,
+     "dev_anual": 3943914.0,
+     "dev_nov_dic": 1138431.0,
+     "pct_nov_dic": 28.9
+    },
+    {
+     "year": 2023,
+     "dev_anual": 3525816.0,
+     "dev_nov_dic": 706175.0,
+     "pct_nov_dic": 20.0
+    },
+    {
+     "year": 2024,
+     "dev_anual": 4677691.0,
+     "dev_nov_dic": 2000747.0,
+     "pct_nov_dic": 42.8
+    },
+    {
+     "year": 2025,
+     "dev_anual": 5622908.0,
+     "dev_nov_dic": 2464322.0,
+     "pct_nov_dic": 43.8
+    }
+   ]
+  }
+ },
+ "noticias": []
+}

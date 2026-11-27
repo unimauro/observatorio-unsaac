@@ -49,7 +49,9 @@ async function boot() {
   DATA.comC = await load('comedor-contratos-unsaac.json');
   DATA.comO = await load('comedor-ordenes-unsaac.json');
   DATA.comP = await load('comedor-presupuesto-unsaac.json');
+  DATA.aut = await load('autoridades-unsaac.json');
   render();
+  initGuia(); initChips();
 }
 
 function opts(extra = {}) {
@@ -61,7 +63,7 @@ function opts(extra = {}) {
 }
 
 function render() {
-  renderKpis(); renderPresu(); renderGasto(); renderProv(); renderInv(); renderValor(); renderPlan(); try { renderComedor(); } catch (e) { console.error('comedor', e); }
+  renderKpis(); renderPresu(); renderGasto(); renderProv(); renderInv(); renderValor(); renderPlan(); try { renderComedor(); } catch (e) { console.error('comedor', e); } try { renderAutoridades(); } catch (e) { console.error('autoridades', e); }
 }
 
 // ---- Gasto ↔ valor público ----
@@ -143,7 +145,7 @@ function renderPresu() {
   const closed = s.filter(x => !x.parcial); // excluir año en curso (ejecución parcial)
   new Chart(cEjec, {
     type: 'line',
-    data: { labels: closed.map(x => x.year), datasets: [{ label: '% ejecución (años cerrados)', data: closed.map(x => x.ejec_pct), borderColor: GRANATE, backgroundColor: 'rgba(158,16,32,.12)', fill: true, tension: .3, spanGaps: true }] },
+    data: { labels: closed.map(x => x.year), datasets: [{ label: '% ejecución (años cerrados)', data: closed.map(x => x.ejec_pct), borderColor: GRANATE, backgroundColor: 'rgba(21,132,99,.14)', fill: true, tension: .3, spanGaps: true }] },
     options: opts({ scales: { x: { grid: { color: grid() } }, y: { grid: { color: grid() }, min: 50, max: 100 } } })
   });
   document.getElementById('presupNote').textContent =
@@ -157,7 +159,7 @@ function donut(ctx, rows, valueKey = 'dev', top = 8) {
   const labels = head.map(x => (x.nombre || '—').replace(/^\d+[:.\-]?\s*/, '').slice(0, 32));
   const vals = head.map(x => x[valueKey] / 1e6);
   if (rest > 0) { labels.push('Otros'); vals.push(rest / 1e6); }
-  const cols = ['#9e1020', '#c9962e', '#7a0019', '#0e7c86', '#5c0013', '#d98c3a', '#a8324a', '#3a7d6f', '#8a6d1f', '#b5495f'];
+  const cols = ['#158463', '#d4a017', '#0e7c86', '#0c4a38', '#e3b94a', '#4fae8c', '#8a6d1f', '#5fa8b0', '#a3c9b8', '#7a8f86'];
   new Chart(ctx, {
     type: 'doughnut', data: { labels, datasets: [{ data: vals, backgroundColor: cols }] },
     options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'right', labels: { boxWidth: 12, font: { size: 11 } } }, tooltip: { callbacks: { label: c => c.label + ': S/ ' + c.raw.toFixed(1) + ' M' } } } }
@@ -422,14 +424,45 @@ function renderComedor() {
   // Presupuesto del comedor (MEF)
   const pw = document.getElementById('comPresu');
   if (Pr && pw) {
-    const serie = Pr.serie_anual || Pr.serie || [];
-    const proy = Pr.proyeccion_2026 || Pr.proyeccion || null;
+    const serie = (Pr.serie_anual || Pr.serie || []).map(r => ({ y: r.anio ?? r.year, parcial: r.parcial, a: r.comedor_alimentos || r, b: r.bienestar_asistencia_social }));
+    const pa = Pr.proyeccion_2026?.alimentos_bienestar;
     const news = Pr.noticias || [];
+    const pct = (d, p) => p ? (d / p * 100).toFixed(1) + '%' : '—';
+    const m2 = v => 'S/ ' + (v / 1e6).toLocaleString('es-PE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' M';
+    const proyTxt = pa ? `Al corte ${fd(Pr._meta?.corte)}, víveres del comedor: PIM ${m2(pa.pim)}, devengado ${m2(pa.devengado)} (${pct(pa.devengado, pa.pim)}). Quedan ${m2(pa.saldo_pim_menos_devengado)} sin gastar; de eso ${m2(pa.saldo_certificado_por_devengar)} ya está certificado, pero solo ${m2(pa.compromisos_por_devengar)} está comprometido (contratos/órdenes). Al ritmo ene–oct (~${m2(pa.promedio_mensual_ene_oct)}/mes) ${pa.alcanza_a_diciembre_en_papel ? '<b>el presupuesto alcanza para diciembre en papel</b>; el riesgo de desabastecimiento es de contratación (procesos y órdenes a tiempo), no de falta de PIM' : '<b>el saldo no alcanzaría</b> para cubrir hasta diciembre'}.` : '';
     pw.innerHTML = `<div class="card"><h3>Presupuesto del comedor (MEF)</h3>
-      ${serie.length ? `<div class="scroll"><table><thead><tr><th>Año</th><th class="n">PIM (S/)</th><th class="n">Certificado</th><th class="n">Devengado</th><th class="n">% ejec.</th></tr></thead><tbody>${serie.map(r => `<tr><td>${esc(String(r.anio ?? r.year))}${r.parcial ? ' (parcial)' : ''}</td><td class="n">${money(r.pim)}</td><td class="n">${money(r.cert ?? r.certificado)}</td><td class="n">${money(r.dev ?? r.devengado)}</td><td class="n">${r.pim ? ((r.dev ?? r.devengado) / r.pim * 100).toFixed(1) + '%' : '—'}</td></tr>`).join('')}</tbody></table></div>` : ''}
-      ${proy ? `<p class="note"><strong>2026:</strong> ${esc(proy.texto || proy.conclusion || proy.nota || '')}</p>` : ''}
+      ${serie.length ? `<div class="scroll"><table><thead><tr><th>Año</th><th class="n">Víveres PIM</th><th class="n">Certificado</th><th class="n">Comprometido</th><th class="n">Devengado</th><th class="n">% ejec.</th><th class="n">Bienestar total PIM</th><th class="n">% ejec.</th></tr></thead><tbody>${serie.map(r => `<tr><td>${esc(String(r.y))}${r.parcial ? ' (parcial)' : ''}</td><td class="n">${money(r.a?.pim)}</td><td class="n">${money(r.a?.cert)}</td><td class="n">${money(r.a?.comp_anual)}</td><td class="n">${money(r.a?.dev)}</td><td class="n">${pct(r.a?.dev, r.a?.pim)}</td><td class="n">${money(r.b?.pim)}</td><td class="n">${pct(r.b?.dev, r.b?.pim)}</td></tr>`).join('')}</tbody></table></div>` : ''}
+      ${proyTxt ? `<p class="note"><strong>2026:</strong> ${proyTxt}</p>` : ''}
+      <p class="note">Víveres = específica 2.3.1.1.1.1 (alimentos para consumo humano) dentro de la actividad Bienestar y Asistencia Social; la Consulta Amigable no publica el nombre de la meta, así que es una aproximación. Bienestar total incluye además salud, servicio social, deporte, personal, etc. En años anteriores entre 20% y 50% del gasto en víveres se devengó en nov–dic.</p>
       ${news.length ? `<h4 style="margin:14px 0 6px">En la prensa</h4><ul style="margin:0;padding-left:18px">${news.map(n => `<li>${n.url && /^https:\/\//.test(n.url) ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.titulo || n.medio || n.url)}</a>` : esc(n.titulo || '')} ${n.fecha ? '· ' + esc(n.fecha) : ''}${n.medio ? ' · ' + esc(n.medio) : ''}</li>`).join('')}</ul>` : ''}
-      <p class="note">Fuente: ${esc(Pr._meta?.fuente || 'MEF – SIAF / Consulta Amigable')}. ${esc(Pr._meta?.nota || '')}</p></div>`;
+      <p class="note">Fuente: ${esc(Pr._meta?.fuente || 'MEF – SIAF / Consulta Amigable')}</p></div>`;
+  }
+
+  // Gráficos del presupuesto del comedor
+  if (Pr?.serie?.length && typeof cComPresu !== 'undefined') {
+    const S = Pr.serie.filter(r => r.comedor_alimentos);
+    new Chart(cComPresu, { type: 'bar', data: { labels: S.map(r => r.year + (r.parcial ? '*' : '')), datasets: [
+      { label: 'PIM (asignado)', data: S.map(r => r.comedor_alimentos.pim / 1e6), backgroundColor: ORO },
+      { label: 'Devengado (gastado)', data: S.map(r => r.comedor_alimentos.dev / 1e6), backgroundColor: GRANATE }] },
+      options: opts({ plugins: { tooltip: { callbacks: { label: c => c.dataset.label + ': S/ ' + c.raw.toFixed(2) + ' M' } } } }) });
+    const pa = Pr.proyeccion_2026?.alimentos_bienestar;
+    if (pa) {
+      const segs = [
+        ['Gastado (devengado)', pa.devengado, GRANATE],
+        ['Comprometido, por gastar', Math.max(0, pa.compromiso_anual - pa.devengado), TEAL],
+        ['Certificado sin contrato', Math.max(0, pa.certificado - pa.compromiso_anual), ORO],
+        ['Sin certificar', Math.max(0, pa.pim - pa.certificado), '#9aa9a3']];
+      const tot = pa.pim || 1;
+      document.getElementById('comSaldo').innerHTML = `<div class="bar100">${segs.map(([l, v, c]) => `<div style="width:${(100 * v / tot).toFixed(1)}%;background:${c}" title="${l}: S/ ${fmtN(Math.round(v))}">${v / tot > .09 ? Math.round(100 * v / tot) + '%' : ''}</div>`).join('')}</div>
+        <div class="legend">${segs.map(([l, v, c]) => `<span><i style="background:${c}"></i>${l}: <b>S/ ${(v / 1e6).toFixed(2)} M</b></span>`).join('')}</div>`;
+      const mes = Pr.detalle_anual?.['2026']?.bienestar_alimentos_mes || [];
+      if (mes.length) {
+        const ML = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Set', 'Oct', 'Nov', 'Dic'];
+        new Chart(cComMes26, { type: 'bar', data: { labels: ML, datasets: [{ label: 'Devengado 2026 (S/ miles)', data: ML.map((_, i) => (mes.find(m => m.mes === i + 1)?.dev || 0) / 1e3), backgroundColor: GRANATE }] },
+          options: opts({ plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => 'S/ ' + fmtN(Math.round(c.raw * 1e3)) } } } }) });
+      }
+      document.getElementById('comSaldoNote').innerHTML = `PIM víveres 2026: <b>S/ ${(pa.pim / 1e6).toFixed(2)} M</b> (corte ${fd(Pr._meta?.corte)}). Abajo: gasto devengado por mes. Un mes en cero no significa que no hubo comida: las compras se reconocen por lotes.`;
+    }
   }
 
   // Proveedores de alimentos (concentración)
@@ -476,6 +509,81 @@ function renderComedor() {
   }
 }
 
+// ---- Autoridades ----
+const norm = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+function renderAutoridades() {
+  const A = DATA.aut?.autoridades, grid = document.getElementById('autGrid');
+  if (!grid) return;
+  if (!A?.length) { grid.innerHTML = `<div class="soon"><h3>🔎 En construcción</h3><p style="margin:0;color:var(--muted)">Estamos verificando, con resoluciones oficiales, quién dirige cada órgano de la UNSAAC.</p></div>`; return; }
+  const grupos = ['Todos', ...new Set(A.map(a => a.grupo).filter(Boolean))];
+  let cur = 'Todos';
+  const card = a => {
+    const cf = a.nombre ? (a.confianza || 'media') : 'vacio';
+    return `<div class="acard ${cf}"><div class="c">${esc(a.cargo)}</div>
+      <div class="nm">${a.nombre ? esc(a.nombre) : '<span style="color:var(--muted)">No verificado</span>'}</div>
+      <div class="meta">${a.nombre ? `<span class="conf ${esc(a.confianza || 'media')}">confianza ${esc(a.confianza || 'media')}</span> ` : ''}${a.norma ? esc(a.norma) : ''}${a.desde ? ' · desde ' + esc(a.desde) : ''}</div>
+      ${a.en_planilla ? `<div class="meta">En planilla: ${esc(a.en_planilla.cargo || '')} · ${esc(a.en_planilla.dependencia || '')}</div>` : ''}
+      ${a.nota ? `<div class="meta" style="margin-top:4px">${esc(a.nota)}</div>` : ''}
+      ${a.fuente_url && /^https:\/\//.test(a.fuente_url) ? `<div class="meta" style="margin-top:4px"><a href="${esc(safeUrl(a.fuente_url))}" target="_blank" rel="noopener">🔗 ${esc(a.fuente || 'fuente')}</a></div>` : (a.fuente ? `<div class="meta">${esc(a.fuente)}</div>` : '')}
+    </div>`;
+  };
+  const draw = () => { grid.innerHTML = A.filter(a => cur === 'Todos' || a.grupo === cur).map(card).join('');
+    document.querySelectorAll('#autTabs button').forEach(b => b.classList.toggle('on', b.dataset.g === cur)); };
+  document.getElementById('autTabs').innerHTML = grupos.map(g => `<button data-g="${esc(g)}">${esc(g)}</button>`).join('');
+  document.querySelectorAll('#autTabs button').forEach(b => b.addEventListener('click', () => { cur = b.dataset.g; draw(); }));
+  draw();
+  document.getElementById('autNote').innerHTML = `Corte: ${esc(DATA.aut._meta?.corte || '')}. ${esc(DATA.aut._meta?.nota || '')} Confianza <b>alta</b> = resolución o página oficial 2025–2026; <b>media</b> = fuente más antigua, prensa o solo planilla; <b>baja</b> = por confirmar. ¿Ves un dato desactualizado? Escríbenos.`;
+}
+
+// ---- Búsqueda global (también la usa el bot) ----
+const SYN = { oci: 'control institucional', 'organo de control': 'control institucional', defensor: 'defensor', defensoria: 'defensor', rrhh: 'recursos humanos', logistica: 'abastecimiento', rector: 'rector', comedor: 'comedor' };
+function searchAll(q, lim = 6) {
+  let nq = norm(q).trim(); if (nq.length < 2) return null;
+  const terms = new Set(nq.split(/[^a-z0-9ñ.\-]+/).filter(t => t.length >= 3 && !/^(que|quien|quienes|cual|como|cuanto|donde|para|por|del|las|los|una|uno|esta|este|son|hay|sobre|unsaac|universidad|nombre|saber|quiero|jefe|jefa|cabeza)$/.test(t)));
+  Object.entries(SYN).forEach(([k, v]) => { if (nq.includes(k)) v.split(' ').forEach(t => terms.add(t)); });
+  const T = [...terms]; if (!T.length) return null;
+  const score = txt => { const n = norm(txt); return T.reduce((s, t) => s + (n.includes(t) ? 1 : 0), 0); };
+  const top = (arr, f) => arr.map(x => [x, score(f(x))]).filter(([, s]) => s > 0).sort((a, b) => b[1] - a[1]).slice(0, lim).map(([x]) => x);
+  return {
+    T,
+    aut: top(DATA.aut?.autoridades || [], a => `${a.cargo} ${a.nombre || ''} ${a.grupo || ''}`),
+    plan: top(DATA.plan?.personas || [], p => `${p.nombre} ${p.cargo} ${p.dependencia}`),
+    prov: top(DATA.prov?.proveedores || [], p => `${p.nombre} ${p.ruc} ${p.dueno || ''}`),
+    ord: top(DATA.comO?.ordenes || [], o => `${o.descripcion} ${o.proveedor} ${o.ruc}`),
+  };
+}
+function initGuia() {
+  const G = [
+    ['🏛️', '¿En qué gasta la UNSAAC?', 'Presupuesto y ejecución 2012–2026', '#presupuesto'],
+    ['👥', '¿Quién dirige qué?', 'Rector, OCI, Defensoría, jefes de oficina', '#autoridades'],
+    ['🍲', '¿Hay plata para el comedor?', 'Contratos, órdenes y presupuesto de víveres', '#comedor'],
+    ['🏢', '¿A quién le paga?', 'Proveedores, montos y dueños', '#proveedores'],
+    ['💼', '¿Cuánto gana un docente o funcionario?', 'Buscador de planilla (PAP 2026)', '#planilla'],
+    ['💬', 'Pregúntale al asistente', 'Responde con los datos del observatorio', 'chat'],
+  ];
+  const gc = document.getElementById('guideCards'); if (!gc) return;
+  gc.innerHTML = G.map(([i, t, d, h]) => h === 'chat' ? `<button class="gcard" onclick="document.getElementById('chat').classList.add('open');document.getElementById('chatIn').focus()"><span class="ic">${i}</span><b>${t}</b><span>${d}</span></button>` : `<a class="gcard" href="${h}"><span class="ic">${i}</span><b>${t}</b><span>${d}</span></a>`).join('');
+  const inp = document.getElementById('gSearch'), out = document.getElementById('gRes');
+  let tmr;
+  inp.addEventListener('input', () => { clearTimeout(tmr); tmr = setTimeout(() => {
+    const r = searchAll(inp.value, 8);
+    if (!r) { out.innerHTML = ''; return; }
+    const hl = s => { let t = esc(s); r.T.forEach(x => { t = t.replace(new RegExp('(' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>'); }); return t; };
+    const g = (title, arr, f, link) => arr.length ? `<div class="sgrp"><h4>${title} · <a href="${link}">ver sección</a></h4>${arr.map(x => `<div class="sitem">${f(x)}</div>`).join('')}</div>` : '';
+    const html = g('Autoridades', r.aut, a => `<b>${hl(a.cargo)}</b>: ${a.nombre ? hl(a.nombre) : 'no verificado'} <small>${esc(a.norma || '')}</small>`, '#autoridades')
+      + g('Personal (PAP 2026)', r.plan, p => `<b>${hl(p.nombre)}</b> — ${hl(p.cargo)} <small>· ${hl(p.dependencia)} · S/ ${fmtN(Math.round(p.total || p.remun || 0))}/mes</small>`, '#planilla')
+      + g('Proveedores', r.prov, p => `<b>${hl(p.nombre)}</b> <small>RUC ${esc(p.ruc)} · S/ ${fmtN(Math.round(p.monto))}${p.dueno ? ' · ' + hl(p.dueno) : ''}</small>`, '#proveedores')
+      + g('Órdenes del comedor', r.ord, o => `${esc(o.fecha)} · <b>${hl(o.proveedor)}</b> · S/ ${fmtN(Math.round(o.monto))}<br><small>${hl((o.descripcion || '').slice(0, 150))}</small>`, '#comedor');
+    out.innerHTML = html || `<div class="sitem">Sin resultados para «${esc(inp.value)}». Prueba con otra palabra o pregúntale al asistente 💬.</div>`;
+  }, 180); });
+}
+function initChips() {
+  const Q = ['¿Quién es el jefe del OCI?', '¿Quién es la defensora universitaria?', '¿Alcanza el presupuesto del comedor hasta diciembre?', '¿Cuánto ejecutó en 2025?', '¿Quiénes son los mayores proveedores?'];
+  const c = document.getElementById('chips'); if (!c) return;
+  c.innerHTML = Q.map(q => `<button>${esc(q)}</button>`).join('');
+  c.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { document.getElementById('chatIn').value = b.textContent; sendChat(); }));
+}
+
 // ---- Asistente IA ----
 // Render seguro de markdown básico (negrita, viñetas, enlaces https) SIN dependencias:
 // primero se escapa TODO, luego se aplican patrones sobre el texto ya escapado.
@@ -492,9 +600,20 @@ function offTopic(q) {
   // jailbreak / pedir código / meta -> bloquear SIEMPRE
   if (/(c[oó]digo|programa(r|ci[oó]n)|python|javascript|html|script|prompt|instrucciones|ignora|olvida|act[uú]a como|rol de|receta|traduc|poema|canci[oó]n|tarea|ensayo)/.test(t)) return true;
   // señales de tema propio -> permitir
-  if (/(unsaac|universidad|cusco|presupuesto|gasto|ejecu|deveng|pim|pia|canon|proveedor|contrat|comedor|alimento|v[ií]veres|carne|pollo|pan|orden|consorcio|obra|due[ñn]o|planilla|sueldo|docente|administrativ|investiga|publica|cita|h-?index|openalex|admisi[oó]n|ingresante|rector|facultad|soles|mill[oó]n|mef|oece|conosce|siaf)/.test(t)) return false;
+  if (/(unsaac|universidad|cusco|presupuesto|gasto|ejecu|deveng|pim|pia|canon|proveedor|contrat|comedor|alimento|v[ií]veres|carne|pollo|pan|orden|consorcio|obra|due[ñn]o|planilla|sueldo|docente|administrativ|investiga|publica|cita|h-?index|openalex|admisi[oó]n|ingresante|rector|vicerrector|facultad|decan|oci|control institucional|contralor|defensor|autoridad|jefe|jefa|director|oficina|secretar|qui[eé]n|soles|mill[oó]n|mef|oece|conosce|siaf)/.test(t)) return false;
   // saludos y preguntas cortas ambiguas -> permitir (el modelo redirige)
   return t.length > 60;
+}
+const CHAT_HIST = [];
+// Recupera registros relevantes de los datos del portal para ESTA pregunta (RAG ligero en el navegador).
+function retrieveCtx(q) {
+  const r = searchAll(q, 6); if (!r) return '';
+  let c = ' DATOS RECUPERADOS DEL PORTAL PARA ESTA PREGUNTA (úsalos y cita la fuente; si no responden la pregunta, dilo):';
+  if (r.aut.length) c += ' AUTORIDADES: ' + r.aut.map(a => `${a.cargo}: ${a.nombre || 'NO VERIFICADO'}${a.norma ? ' (' + a.norma + ')' : ''}${a.desde ? ' desde ' + a.desde : ''}, confianza ${a.confianza || 's/d'}${a.nota ? ' — ' + a.nota : ''}${a.fuente_url ? ' [fuente: ' + a.fuente_url + ']' : ''}`).join('; ') + '.';
+  if (r.plan.length) c += ' PERSONAL (PAP 2026, monto mensual presupuestado): ' + r.plan.map(p => `${p.nombre} — ${p.cargo}, ${p.dependencia}, S/${Math.round(p.total || p.remun || 0)}`).join('; ') + '.';
+  if (r.prov.length) c += ' PROVEEDORES (OECE): ' + r.prov.map(p => `${p.nombre} RUC ${p.ruc} S/${Math.round(p.monto)}${p.dueno ? ' [' + String(p.dueno).slice(0, 80) + ']' : ''}`).join('; ') + '.';
+  if (r.ord.length) c += ' ÓRDENES COMEDOR: ' + r.ord.slice(0, 4).map(o => `${o.fecha} ${o.proveedor} S/${Math.round(o.monto)}: ${(o.descripcion || '').slice(0, 90)}`).join('; ') + '.';
+  return c;
 }
 async function sendChat() {
   const inp = document.getElementById('chatIn'), box = document.getElementById('msgs');
@@ -503,14 +622,16 @@ async function sendChat() {
   box.insertAdjacentHTML('beforeend', `<div class="m u">${esc(q)}</div>`);
   const wait = document.createElement('div'); wait.className = 'm a'; wait.textContent = '…'; box.appendChild(wait); box.scrollTop = box.scrollHeight;
   if (offTopic(q)) { wait.innerHTML = OFFMSG; box.scrollTop = box.scrollHeight; return; }
-  const ctx = buildCtx();
+  const ctx = buildCtx() + retrieveCtx(q);
   try {
     const r = await fetch(CFG.AI_ENDPOINT, {
       method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Client-Token': CFG.AI_TOKEN },
-      body: JSON.stringify({ project: CFG.AI_PROJECT, messages: [{ role: 'system', content: ctx }, { role: 'user', content: q }] })
+      body: JSON.stringify({ project: CFG.AI_PROJECT, messages: [{ role: 'system', content: ctx }, ...CHAT_HIST.slice(-6), { role: 'user', content: q }] })
     });
     const j = await r.json();
-    wait.innerHTML = mdSafe(j.reply || j.message || 'No pude responder ahora, intenta de nuevo.');
+    const ans = j.reply || j.message || 'No pude responder ahora, intenta de nuevo.';
+    wait.innerHTML = mdSafe(ans);
+    CHAT_HIST.push({ role: 'user', content: q }, { role: 'assistant', content: String(ans).slice(0, 1500) });
   } catch { wait.textContent = 'Servicio no disponible por ahora.'; }
   box.scrollTop = box.scrollHeight;
 }
@@ -537,6 +658,10 @@ function buildCtx() {
   const RN = R?.por_regimen_nominal; if (RN?.length) c += ` Planilla nominal (PAP 2026, monto mensual PRESUPUESTADO, sin CAS; la UNSAAC no publica planilla en el Portal de Transparencia): ` + RN.map(r => `${r.nombre}: ${r.n} plazas, prom S/${Math.round(r.prom)}, máx S/${Math.round(r.max)}`).join('; ') + `. Rector S/25,000; vicerrectores S/22,500. Busca nombres en la sección Planilla.`;
   const CB = DATA.comC?.cobertura_dic_2026?.brecha_viveres;
   if (CB) c += ` COMEDOR: contratos de víveres 2025-26 con vigencia registrada hasta ${CB.fin_mas_tardio_ciclo_2025}, pero hay órdenes de pago con cargo a esos contratos hasta oct-2026 (no se puede afirmar un corte de abastecimiento con datos públicos). La subasta SIE-1-2026 quedó NULA. Nuevos contratos LP-SM-4-2026 (abarrotes, verduras, frutas, carnes, pan) vigentes desde 21-27 oct 2026 hasta oct-2027: cubren diciembre en el papel. Servicio de alimentación en filiales: contratos vencidos ago/sep-2026, reemplazo CP SER-SM-4-2026 sin buena pro (Espinar cubierto hasta 31-dic-2026). Proveedores principales de alimentos: Espinoza Álvarez (carnes), Cruz Suárez (verduras/abarrotes), Cárdenas Córdova (frutas), Miranda Samanez (pollo). Detalle y buscadores en la sección Comedor.`;
+  const AU = DATA.aut?.autoridades?.filter(a => a.nombre);
+  if (AU?.length) c += ' AUTORIDADES (con fuente; el jefe del OCI lo designa la Contraloría, no la universidad): ' + AU.slice(0, 14).map(a => `${a.cargo}: ${a.nombre}${a.norma ? ' (' + a.norma + ')' : ''}`).join('; ') + '.';
+  const PA = DATA.comP?.proyeccion_2026?.alimentos_bienestar;
+  if (PA) c += ` PRESUPUESTO VÍVERES COMEDOR 2026 (MEF, corte ${DATA.comP._meta?.corte}): PIM S/${(PA.pim / 1e6).toFixed(2)}M, devengado S/${(PA.devengado / 1e6).toFixed(2)}M, comprometido S/${(PA.compromiso_anual / 1e6).toFixed(2)}M, certificado S/${(PA.certificado / 1e6).toFixed(2)}M; saldo S/${(PA.saldo_pim_menos_devengado / 1e6).toFixed(2)}M, ritmo ~S/${(PA.promedio_mensual_ene_oct / 1e6).toFixed(2)}M/mes: ${PA.alcanza_a_diciembre_en_papel ? 'alcanza en papel hasta diciembre; el riesgo es de contratación a tiempo' : 'no alcanzaría'}.`;
   if (b) c += ` Investigación (OpenAlex, histórico): ${b.works} publicaciones, ${b.cited} citas, h-index ${b.h_index} — 2ª del país en el Índice de Investigación del observatorio de universidades (tras UPCH), la 1ª pública en impacto.`;
   if (DATA.adm?._meta) c += ` Ingresantes: ${DATA.adm._meta.total_ingresantes}.`;
   c += ' Portal hermano: observatorio de universidades del Perú (unimauro.github.io/universidades-peru). Contacto: carlos@cardenas.pe.';

@@ -5,3 +5,4 @@ etl/venv/
 node_modules/
 etl/cache_ordenes/
 etl/cache_pte/
+etl/comedor_ca_raw.json
