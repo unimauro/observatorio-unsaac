@@ -3,8 +3,8 @@
   "titulo": "Presupuesto del comedor universitario y bienestar estudiantil — UNSAAC (pliego 511)",
   "fuente": "Consulta Amigable MEF (apps5.mineco.gob.pe/transparencia/Navegador/), modo Actividades y Proyectos; Gobierno Nacional > Sector 10 Educación > Pliego 511 U.N. de San Antonio Abad del Cusco.",
   "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/default.aspx",
-  "corte": "2026-11-16",
-  "extraido": "2026-11-16",
+  "corte": "2026-11-27",
+  "extraido": "2026-11-27",
   "unidad": "S/ corrientes",
   "definiciones": {
    "comedor_alimentos": "Específica 2.3.1.1.1.1 'Alimentos y bebidas para consumo humano' dentro de la actividad 5005863 BIENESTAR Y ASISTENCIA SOCIAL (producto 3000786 SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE, PP 0066). Es la mejor aproximación pública a los víveres del comedor.",
@@ -15,7 +15,7 @@
    "La Consulta Amigable no muestra el nombre de la META presupuestal; 'comedor' se infiere por actividad (Bienestar) + específica (alimentos consumo humano). Gastos del comedor en otras específicas (gas, menaje, personal CAS, servicios de terceros) quedan dentro de 'bienestar_asistencia_social' pero mezclados con otros servicios de bienestar.",
    "Hay alimentos para consumo humano también en otras actividades (Gestión Administrativa, Unidades de Enseñanza y Producción, etc.) que NO se cuentan como comedor (pueden ser refrigerios, eventos, centros de producción).",
    "Devengado = gasto reconocido contablemente, no raciones servidas. Las compras de víveres pueden ser por lotes; un mes sin devengado no implica que no se haya servido comida, ni viceversa.",
-   "2026 es parcial (corte 16-nov-2026). Noviembre está incompleto. La proyección es aritmética simple (promedio ene-oct), no considera calendario académico, vacaciones, ni contratos ya comprometidos con entregas programadas.",
+   "2026 es parcial (corte 2026-11-27). Noviembre está incompleto. La proyección es aritmética simple (promedio ene-oct), no considera calendario académico, vacaciones, ni contratos ya comprometidos con entregas programadas.",
    "La API SQL de Datos Abiertos MEF devolvió 404 el 16-nov-2026; no se pudieron obtener nombres de meta ni detalle por META_NOMBRE. Reintentar para confirmar la meta del comedor."
   ]
  },
@@ -312,35 +312,35 @@
    "year": 2026,
    "comedor_alimentos": {
     "pia": 3000000.0,
-    "pim": 4427636.0,
-    "cert": 4059405.0,
-    "comp_anual": 2663712.0,
-    "dev": 2261466.0,
-    "gir": 2261466.0,
-    "avance_pct": 51.1
+    "pim": 4435418.0,
+    "cert": 4067188.0,
+    "comp_anual": 2671495.0,
+    "dev": 2515816.0,
+    "gir": 2511928.0,
+    "avance_pct": 56.7
    },
    "bienestar_asistencia_social": {
     "pia": 4612263.0,
-    "pim": 7116383.0,
-    "cert": 6707436.0,
-    "comp_anual": 4781159.0,
-    "dev": 3683935.0,
-    "gir": 3639883.0,
-    "avance_pct": 51.8
+    "pim": 7006509.0,
+    "cert": 6592298.0,
+    "comp_anual": 4819508.0,
+    "dev": 3981383.0,
+    "gir": 3975735.0,
+    "avance_pct": 56.8
    },
    "producto_apoyo_estudiante": {
     "pia": 5324179.0,
-    "pim": 8395496.0,
-    "cert": 7640787.0,
-    "dev": 3929136.0,
-    "avance_pct": 46.8
+    "pim": 8284326.0,
+    "cert": 7523985.0,
+    "dev": 4212084.0,
+    "avance_pct": 50.8
    },
    "alimentos_consumo_humano_todo_pliego": {
     "pia": 6960523.0,
-    "pim": 7836791.0,
-    "cert": 6873295.0,
-    "dev": 4394534.0,
-    "avance_pct": 56.1
+    "pim": 7817241.0,
+    "cert": 6862722.0,
+    "dev": 4648884.0,
+    "avance_pct": 59.5
    },
    "parcial": true
   }
@@ -3088,51 +3088,51 @@
      "code": "5005863",
      "name": "BIENESTAR Y ASISTENCIA SOCIAL",
      "pia": 4612263.0,
-     "pim": 7116383.0,
-     "cert": 6707436.0,
-     "comp_anual": 4781159.0,
-     "comp_mensual": 4086628.0,
-     "dev": 3683935.0,
-     "gir": 3639883.0,
-     "avance_pct": 51.8
+     "pim": 7006509.0,
+     "cert": 6592298.0,
+     "comp_anual": 4819508.0,
+     "comp_mensual": 4146427.0,
+     "dev": 3981383.0,
+     "gir": 3975735.0,
+     "avance_pct": 56.8
     },
     {
      "code": "5005864",
      "name": "SERVICIOS EDUCACIONALES COMPLEMENTARIOS",
      "pia": 711916.0,
-     "pim": 1279113.0,
-     "cert": 933350.0,
-     "comp_anual": 576570.0,
-     "comp_mensual": 576570.0,
-     "dev": 245201.0,
-     "gir": 245201.0,
-     "avance_pct": 19.2
+     "pim": 1277817.0,
+     "cert": 931687.0,
+     "comp_anual": 769026.0,
+     "comp_mensual": 769026.0,
+     "dev": 230701.0,
+     "gir": 230701.0,
+     "avance_pct": 18.1
     }
    ],
    "producto_apoyo_estudiante": {
     "code": "3000786",
     "name": "SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
     "pia": 5324179.0,
-    "pim": 8395496.0,
-    "cert": 7640787.0,
-    "comp_anual": 5357729.0,
-    "comp_mensual": 4663198.0,
-    "dev": 3929136.0,
-    "gir": 3885083.0,
-    "avance_pct": 46.8
+    "pim": 8284326.0,
+    "cert": 7523985.0,
+    "comp_anual": 5588534.0,
+    "comp_mensual": 4915453.0,
+    "dev": 4212084.0,
+    "gir": 4206436.0,
+    "avance_pct": 50.8
    },
    "bienestar_alimentos_detalle": [
     {
      "code": "1",
      "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
      "pia": 3000000.0,
-     "pim": 4427636.0,
-     "cert": 4059405.0,
-     "comp_anual": 2663712.0,
-     "comp_mensual": 2511517.0,
-     "dev": 2261466.0,
-     "gir": 2261466.0,
-     "avance_pct": 51.1
+     "pim": 4435418.0,
+     "cert": 4067188.0,
+     "comp_anual": 2671495.0,
+     "comp_mensual": 2530679.0,
+     "dev": 2515816.0,
+     "gir": 2511928.0,
+     "avance_pct": 56.7
     },
     {
      "code": "2",
@@ -3241,11 +3241,11 @@
     {
      "mes": 11,
      "nombre": "Noviembre",
-     "cert": 197374.0,
-     "comp_anual": 197374.0,
-     "comp_mensual": 250052.0,
-     "dev": 0.0,
-     "gir": 0.0
+     "cert": 205158.0,
+     "comp_anual": 205158.0,
+     "comp_mensual": 269213.0,
+     "dev": 254350.0,
+     "gir": 250462.0
     }
    ],
    "bienestar_mes": [
@@ -3335,18 +3335,18 @@
      "nombre": "Octubre",
      "cert": 1550741.0,
      "comp_anual": 237761.0,
-     "comp_mensual": 473963.0,
+     "comp_mensual": 454842.0,
      "dev": 616388.0,
      "gir": 616388.0
     },
     {
      "mes": 11,
      "nombre": "Noviembre",
-     "cert": 193212.0,
-     "comp_anual": 177623.0,
-     "comp_mensual": 371410.0,
-     "dev": 114251.0,
-     "gir": 70198.0
+     "cert": 78074.0,
+     "comp_anual": 215972.0,
+     "comp_mensual": 450329.0,
+     "dev": 411699.0,
+     "gir": 406051.0
     }
    ],
    "bienestar_generica": [
@@ -3354,25 +3354,25 @@
      "code": "5-23",
      "name": "BIENES Y SERVICIOS",
      "pia": 4612263.0,
-     "pim": 7099901.0,
-     "cert": 6690955.0,
-     "comp_anual": 4764677.0,
-     "comp_mensual": 4076612.0,
-     "dev": 3673919.0,
-     "gir": 3629866.0,
-     "avance_pct": 51.7
+     "pim": 6988027.0,
+     "cert": 6573817.0,
+     "comp_anual": 4809492.0,
+     "comp_mensual": 4136411.0,
+     "dev": 3971367.0,
+     "gir": 3965719.0,
+     "avance_pct": 56.8
     },
     {
      "code": "5-25",
      "name": "OTROS GASTOS",
      "pia": 0.0,
-     "pim": 13542.0,
-     "cert": 13542.0,
-     "comp_anual": 13542.0,
+     "pim": 15542.0,
+     "cert": 15542.0,
+     "comp_anual": 7077.0,
      "comp_mensual": 7077.0,
      "dev": 7077.0,
      "gir": 7077.0,
-     "avance_pct": 52.3
+     "avance_pct": 45.5
     },
     {
      "code": "6-26",
@@ -3392,25 +3392,25 @@
      "code": "1",
      "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
      "pia": 6960523.0,
-     "pim": 7836791.0,
-     "cert": 6873295.0,
-     "comp_anual": 4796780.0,
-     "comp_mensual": 4644585.0,
-     "dev": 4394534.0,
-     "gir": 4394534.0,
-     "avance_pct": 56.1
+     "pim": 7817241.0,
+     "cert": 6862722.0,
+     "comp_anual": 4969063.0,
+     "comp_mensual": 4828246.0,
+     "dev": 4648884.0,
+     "gir": 4644996.0,
+     "avance_pct": 59.5
     },
     {
      "code": "2",
      "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO ANIMAL",
      "pia": 1008411.0,
-     "pim": 1132348.0,
-     "cert": 881063.0,
-     "comp_anual": 794578.0,
-     "comp_mensual": 689278.0,
-     "dev": 627263.0,
-     "gir": 627263.0,
-     "avance_pct": 55.4
+     "pim": 1143463.0,
+     "cert": 887243.0,
+     "comp_anual": 809238.0,
+     "comp_mensual": 707956.0,
+     "dev": 656768.0,
+     "gir": 656768.0,
+     "avance_pct": 57.4
     }
    ],
    "pliego_alimentos_por_actividad": [
@@ -3458,13 +3458,13 @@
      "code": "5005863",
      "name": "BIENESTAR Y ASISTENCIA SOCIAL",
      "pia": 3000000.0,
-     "pim": 4427636.0,
-     "cert": 4059405.0,
-     "comp_anual": 2663712.0,
-     "comp_mensual": 2511517.0,
-     "dev": 2261466.0,
-     "gir": 2261466.0,
-     "avance_pct": 51.1
+     "pim": 4435418.0,
+     "cert": 4067188.0,
+     "comp_anual": 2671495.0,
+     "comp_mensual": 2530679.0,
+     "dev": 2515816.0,
+     "gir": 2511928.0,
+     "avance_pct": 56.7
     },
     {
      "producto": "3000786 SERVICIOS ADECUADOS DE APOYO AL ESTUDIANTE",
@@ -3497,39 +3497,39 @@
      "code": "5000002",
      "name": "CONDUCCION Y ORIENTACION SUPERIOR",
      "pia": 1842.0,
-     "pim": 87815.0,
+     "pim": 92198.0,
      "cert": 85378.0,
      "comp_anual": 75808.0,
      "comp_mensual": 75808.0,
      "dev": 75808.0,
      "gir": 75808.0,
-     "avance_pct": 86.3
+     "avance_pct": 82.2
     },
     {
      "producto": "3999999 SIN PRODUCTO",
      "code": "5000003",
      "name": "GESTION ADMINISTRATIVA",
      "pia": 3244214.0,
-     "pim": 1554729.0,
-     "cert": 1333212.0,
-     "comp_anual": 1150356.0,
-     "comp_mensual": 1150356.0,
+     "pim": 1534089.0,
+     "cert": 1314856.0,
+     "comp_anual": 1314856.0,
+     "comp_mensual": 1314856.0,
      "dev": 1150356.0,
      "gir": 1150356.0,
-     "avance_pct": 74.0
+     "avance_pct": 75.0
     },
     {
      "producto": "3999999 SIN PRODUCTO",
      "code": "5000004",
      "name": "ASESORAMIENTO TECNICO Y JURIDICO",
      "pia": 0.0,
-     "pim": 97910.0,
+     "pim": 96950.0,
      "cert": 82850.0,
      "comp_anual": 81740.0,
      "comp_mensual": 81740.0,
      "dev": 81740.0,
      "gir": 81740.0,
-     "avance_pct": 83.5
+     "avance_pct": 84.3
     },
     {
      "producto": "3999999 SIN PRODUCTO",
@@ -3549,13 +3549,13 @@
      "code": "5000705",
      "name": "DESARROLLO Y EVALUACION DE PROGRAMAS DE POST GRADO",
      "pia": 469.0,
-     "pim": 41625.0,
+     "pim": 31510.0,
      "cert": 31510.0,
      "comp_anual": 31510.0,
      "comp_mensual": 31510.0,
      "dev": 31510.0,
      "gir": 31510.0,
-     "avance_pct": 75.7
+     "avance_pct": 100.0
     },
     {
      "producto": "3999999 SIN PRODUCTO",
@@ -3628,13 +3628,13 @@
      "code": "1",
      "name": "RECURSOS ORDINARIOS",
      "pia": 2412263.0,
-     "pim": 2119824.0,
-     "cert": 2079392.0,
-     "comp_anual": 1960883.0,
-     "comp_mensual": 1405309.0,
-     "dev": 1207078.0,
-     "gir": 1163025.0,
-     "avance_pct": 56.9
+     "pim": 2112996.0,
+     "cert": 2112828.0,
+     "comp_anual": 1991043.0,
+     "comp_mensual": 1462511.0,
+     "dev": 1306744.0,
+     "gir": 1301096.0,
+     "avance_pct": 61.8
     },
     {
      "code": "2",
@@ -3642,23 +3642,23 @@
      "pia": 2200000.0,
      "pim": 832261.0,
      "cert": 463749.0,
-     "comp_anual": 341919.0,
-     "comp_mensual": 341919.0,
-     "dev": 341919.0,
-     "gir": 341919.0,
+     "comp_anual": 342326.0,
+     "comp_mensual": 342326.0,
+     "dev": 342326.0,
+     "gir": 342326.0,
      "avance_pct": 41.1
     },
     {
      "code": "5",
      "name": "RECURSOS DETERMINADOS",
      "pia": 0.0,
-     "pim": 4164298.0,
-     "cert": 4164295.0,
-     "comp_anual": 2478357.0,
-     "comp_mensual": 2339401.0,
-     "dev": 2134939.0,
-     "gir": 2134939.0,
-     "avance_pct": 51.3
+     "pim": 4061252.0,
+     "cert": 4015721.0,
+     "comp_anual": 2486140.0,
+     "comp_mensual": 2341590.0,
+     "dev": 2332313.0,
+     "gir": 2332313.0,
+     "avance_pct": 57.4
     }
    ],
    "bienestar_arbol": [
@@ -3666,61 +3666,61 @@
      "code": "5-23",
      "name": "BIENES Y SERVICIOS",
      "pia": 4612263.0,
-     "pim": 7099901.0,
-     "cert": 6690955.0,
-     "comp_anual": 4764677.0,
-     "comp_mensual": 4076612.0,
-     "dev": 3673919.0,
-     "gir": 3629866.0,
-     "avance_pct": 51.7,
+     "pim": 6988027.0,
+     "cert": 6573817.0,
+     "comp_anual": 4809492.0,
+     "comp_mensual": 4136411.0,
+     "dev": 3971367.0,
+     "gir": 3965719.0,
+     "avance_pct": 56.8,
      "hijos": [
       {
        "code": "1",
        "name": "COMPRA DE BIENES",
        "pia": 3679264.0,
-       "pim": 5475420.0,
-       "cert": 5068597.0,
-       "comp_anual": 3653129.0,
-       "comp_mensual": 3113645.0,
-       "dev": 2793122.0,
-       "gir": 2750989.0,
-       "avance_pct": 51.0,
+       "pim": 5466336.0,
+       "cert": 5097919.0,
+       "comp_anual": 3700218.0,
+       "comp_mensual": 3174999.0,
+       "dev": 3083959.0,
+       "gir": 3080071.0,
+       "avance_pct": 56.4,
        "hijos": [
         {
          "code": "1",
          "name": "ALIMENTOS Y BEBIDAS",
          "pia": 3000000.0,
-         "pim": 4429636.0,
-         "cert": 4061405.0,
-         "comp_anual": 2665712.0,
-         "comp_mensual": 2513517.0,
-         "dev": 2263466.0,
-         "gir": 2263466.0,
-         "avance_pct": 51.1,
+         "pim": 4437418.0,
+         "cert": 4069188.0,
+         "comp_anual": 2673495.0,
+         "comp_mensual": 2532679.0,
+         "dev": 2517816.0,
+         "gir": 2513928.0,
+         "avance_pct": 56.7,
          "hijos": [
           {
            "code": "1",
            "name": "ALIMENTOS Y BEBIDAS",
            "pia": 3000000.0,
-           "pim": 4429636.0,
-           "cert": 4061405.0,
-           "comp_anual": 2665712.0,
-           "comp_mensual": 2513517.0,
-           "dev": 2263466.0,
-           "gir": 2263466.0,
-           "avance_pct": 51.1,
+           "pim": 4437418.0,
+           "cert": 4069188.0,
+           "comp_anual": 2673495.0,
+           "comp_mensual": 2532679.0,
+           "dev": 2517816.0,
+           "gir": 2513928.0,
+           "avance_pct": 56.7,
            "hijos": [
             {
              "code": "1",
              "name": "ALIMENTOS Y BEBIDAS PARA CONSUMO HUMANO",
              "pia": 3000000.0,
-             "pim": 4427636.0,
-             "cert": 4059405.0,
-             "comp_anual": 2663712.0,
-             "comp_mensual": 2511517.0,
-             "dev": 2261466.0,
-             "gir": 2261466.0,
-             "avance_pct": 51.1
+             "pim": 4435418.0,
+             "cert": 4067188.0,
+             "comp_anual": 2671495.0,
+             "comp_mensual": 2530679.0,
+             "dev": 2515816.0,
+             "gir": 2511928.0,
+             "avance_pct": 56.7
             },
             {
              "code": "2",
@@ -3743,9 +3743,9 @@
          "name": "VESTUARIOS Y TEXTILES",
          "pia": 38656.0,
          "pim": 25453.0,
-         "cert": 2405.0,
-         "comp_anual": 2405.0,
-         "comp_mensual": 2405.0,
+         "cert": 25453.0,
+         "comp_anual": 25453.0,
+         "comp_mensual": 25453.0,
          "dev": 2405.0,
          "gir": 2405.0,
          "avance_pct": 9.4,
@@ -3755,9 +3755,9 @@
            "name": "VESTUARIO, ZAPATERIA Y ACCESORIOS, TALABARTERIA Y MATERIALES TEXTILES",
            "pia": 38656.0,
            "pim": 25453.0,
-           "cert": 2405.0,
-           "comp_anual": 2405.0,
-           "comp_mensual": 2405.0,
+           "cert": 25453.0,
+           "comp_anual": 25453.0,
+           "comp_mensual": 25453.0,
            "dev": 2405.0,
            "gir": 2405.0,
            "avance_pct": 9.4,
@@ -3767,9 +3767,9 @@
              "name": "VESTUARIO, ACCESORIOS Y PRENDAS DIVERSAS",
              "pia": 26406.0,
              "pim": 25453.0,
-             "cert": 2405.0,
-             "comp_anual": 2405.0,
-             "comp_mensual": 2405.0,
+             "cert": 25453.0,
+             "comp_anual": 25453.0,
+             "comp_mensual": 25453.0,
              "dev": 2405.0,
              "gir": 2405.0,
              "avance_pct": 9.4
@@ -3794,37 +3794,37 @@
          "code": "3",
          "name": "COMBUSTIBLES, CARBURANTES, LUBRICANTES Y AFINES",
          "pia": 517655.0,
-         "pim": 688899.0,
+         "pim": 673543.0,
          "cert": 673542.0,
          "comp_anual": 671942.0,
-         "comp_mensual": 284653.0,
-         "dev": 245625.0,
-         "gir": 203493.0,
-         "avance_pct": 35.7,
+         "comp_mensual": 287540.0,
+         "dev": 270102.0,
+         "gir": 270102.0,
+         "avance_pct": 40.1,
          "hijos": [
           {
            "code": "1",
            "name": "COMBUSTIBLES, CARBURANTES, LUBRICANTES Y AFINES",
            "pia": 517655.0,
-           "pim": 688899.0,
+           "pim": 673543.0,
            "cert": 673542.0,
            "comp_anual": 671942.0,
-           "comp_mensual": 284653.0,
-           "dev": 245625.0,
-           "gir": 203493.0,
-           "avance_pct": 35.7,
+           "comp_mensual": 287540.0,
+           "dev": 270102.0,
+           "gir": 270102.0,
+           "avance_pct": 40.1,
            "hijos": [
             {
              "code": "1",
              "name": "COMBUSTIBLES Y CARBURANTES",
              "pia": 450000.0,
-             "pim": 644524.0,
+             "pim": 629168.0,
              "cert": 629167.0,
              "comp_anual": 627567.0,
-             "comp_mensual": 245003.0,
-             "dev": 205975.0,
-             "gir": 163843.0,
-             "avance_pct": 32.0
+             "comp_mensual": 247890.0,
+             "dev": 230452.0,
+             "gir": 230452.0,
+             "avance_pct": 36.6
             },
             {
              "code": "2",
@@ -3858,13 +3858,13 @@
          "code": "5",
          "name": "MATERIALES Y  UTILES",
          "pia": 49265.0,
-         "pim": 95025.0,
-         "cert": 94841.0,
-         "comp_anual": 77273.0,
-         "comp_mensual": 77273.0,
-         "dev": 69885.0,
-         "gir": 69885.0,
-         "avance_pct": 73.5,
+         "pim": 93515.0,
+         "cert": 93332.0,
+         "comp_anual": 93332.0,
+         "comp_mensual": 93332.0,
+         "dev": 75025.0,
+         "gir": 75025.0,
+         "avance_pct": 80.2,
          "hijos": [
           {
            "code": "1",
@@ -3872,11 +3872,11 @@
            "pia": 20344.0,
            "pim": 15682.0,
            "cert": 15501.0,
-           "comp_anual": 15441.0,
-           "comp_mensual": 15441.0,
-           "dev": 15441.0,
-           "gir": 15441.0,
-           "avance_pct": 98.5,
+           "comp_anual": 15501.0,
+           "comp_mensual": 15501.0,
+           "dev": 15501.0,
+           "gir": 15501.0,
+           "avance_pct": 98.8,
            "hijos": [
             {
              "code": "1",
@@ -3896,11 +3896,11 @@
              "pia": 20344.0,
              "pim": 13762.0,
              "cert": 13581.0,
-             "comp_anual": 13521.0,
-             "comp_mensual": 13521.0,
-             "dev": 13521.0,
-             "gir": 13521.0,
-             "avance_pct": 98.3
+             "comp_anual": 13581.0,
+             "comp_mensual": 13581.0,
+             "dev": 13581.0,
+             "gir": 13581.0,
+             "avance_pct": 98.7
             }
            ]
           },
@@ -3908,25 +3908,25 @@
            "code": "3",
            "name": "ASEO, LIMPIEZA Y COCINA",
            "pia": 28752.0,
-           "pim": 71710.0,
-           "cert": 71707.0,
-           "comp_anual": 54199.0,
-           "comp_mensual": 54199.0,
-           "dev": 46810.0,
-           "gir": 46810.0,
-           "avance_pct": 65.3,
+           "pim": 70200.0,
+           "cert": 70197.0,
+           "comp_anual": 70197.0,
+           "comp_mensual": 70197.0,
+           "dev": 51891.0,
+           "gir": 51891.0,
+           "avance_pct": 73.9,
            "hijos": [
             {
              "code": "1",
              "name": "ASEO, LIMPIEZA Y TOCADOR",
              "pia": 16752.0,
-             "pim": 44401.0,
-             "cert": 44398.0,
-             "comp_anual": 26890.0,
-             "comp_mensual": 26890.0,
-             "dev": 19501.0,
-             "gir": 19501.0,
-             "avance_pct": 43.9
+             "pim": 42891.0,
+             "cert": 42888.0,
+             "comp_anual": 42888.0,
+             "comp_mensual": 42888.0,
+             "dev": 24582.0,
+             "gir": 24582.0,
+             "avance_pct": 57.3
             },
             {
              "code": "2",
@@ -4004,9 +4004,9 @@
          "cert": 40946.0,
          "comp_anual": 40946.0,
          "comp_mensual": 40946.0,
-         "dev": 24034.0,
-         "gir": 24034.0,
-         "avance_pct": 58.7,
+         "dev": 24077.0,
+         "gir": 24077.0,
+         "avance_pct": 58.8,
          "hijos": [
           {
            "code": "1",
@@ -4016,9 +4016,9 @@
            "cert": 40946.0,
            "comp_anual": 40946.0,
            "comp_mensual": 40946.0,
-           "dev": 24034.0,
-           "gir": 24034.0,
-           "avance_pct": 58.7,
+           "dev": 24077.0,
+           "gir": 24077.0,
+           "avance_pct": 58.8,
            "hijos": [
             {
              "code": "1",
@@ -4040,9 +4040,9 @@
              "cert": 16913.0,
              "comp_anual": 16913.0,
              "comp_mensual": 16913.0,
-             "dev": 0.0,
-             "gir": 0.0,
-             "avance_pct": 0.0
+             "dev": 44.0,
+             "gir": 44.0,
+             "avance_pct": 0.3
             },
             {
              "code": "99",
@@ -4106,11 +4106,11 @@
          "pia": 32880.0,
          "pim": 48379.0,
          "cert": 48378.0,
-         "comp_anual": 48180.0,
-         "comp_mensual": 48180.0,
-         "dev": 41037.0,
-         "gir": 41037.0,
-         "avance_pct": 84.8,
+         "comp_anual": 48378.0,
+         "comp_mensual": 48378.0,
+         "dev": 47863.0,
+         "gir": 47863.0,
+         "avance_pct": 98.9,
          "hijos": [
           {
            "code": "1",
@@ -4120,9 +4120,9 @@
            "cert": 10310.0,
            "comp_anual": 10310.0,
            "comp_mensual": 10310.0,
-           "dev": 4206.0,
-           "gir": 4206.0,
-           "avance_pct": 40.8,
+           "dev": 10310.0,
+           "gir": 10310.0,
+           "avance_pct": 100.0,
            "hijos": [
             {
              "code": "2",
@@ -4132,9 +4132,9 @@
              "cert": 8700.0,
              "comp_anual": 8700.0,
              "comp_mensual": 8700.0,
-             "dev": 3079.0,
-             "gir": 3079.0,
-             "avance_pct": 35.4
+             "dev": 8700.0,
+             "gir": 8700.0,
+             "avance_pct": 100.0
             },
             {
              "code": "99",
@@ -4144,9 +4144,9 @@
              "cert": 1610.0,
              "comp_anual": 1610.0,
              "comp_mensual": 1610.0,
-             "dev": 1127.0,
-             "gir": 1127.0,
-             "avance_pct": 70.0
+             "dev": 1610.0,
+             "gir": 1610.0,
+             "avance_pct": 100.0
             }
            ]
           },
@@ -4156,11 +4156,11 @@
            "pia": 17440.0,
            "pim": 38069.0,
            "cert": 38069.0,
-           "comp_anual": 37871.0,
-           "comp_mensual": 37871.0,
-           "dev": 36832.0,
-           "gir": 36832.0,
-           "avance_pct": 96.8,
+           "comp_anual": 38069.0,
+           "comp_mensual": 38069.0,
+           "dev": 37553.0,
+           "gir": 37553.0,
+           "avance_pct": 98.6,
            "hijos": [
             {
              "code": "1",
@@ -4168,11 +4168,11 @@
              "pia": 17440.0,
              "pim": 38069.0,
              "cert": 38069.0,
-             "comp_anual": 37871.0,
-             "comp_mensual": 37871.0,
-             "dev": 36832.0,
-             "gir": 36832.0,
-             "avance_pct": 96.8
+             "comp_anual": 38069.0,
+             "comp_mensual": 38069.0,
+             "dev": 37553.0,
+             "gir": 37553.0,
+             "avance_pct": 98.6
             }
            ]
           }
@@ -4376,25 +4376,25 @@
        "code": "2",
        "name": "CONTRATACION DE SERVICIOS",
        "pia": 932999.0,
-       "pim": 1624481.0,
-       "cert": 1622358.0,
-       "comp_anual": 1111548.0,
-       "comp_mensual": 962966.0,
-       "dev": 880797.0,
-       "gir": 878877.0,
-       "avance_pct": 54.2,
+       "pim": 1521691.0,
+       "cert": 1475897.0,
+       "comp_anual": 1109274.0,
+       "comp_mensual": 961412.0,
+       "dev": 887408.0,
+       "gir": 885648.0,
+       "avance_pct": 58.3,
        "hijos": [
         {
          "code": "1",
          "name": "VIAJES",
          "pia": 3300.0,
-         "pim": 90120.0,
-         "cert": 88600.0,
-         "comp_anual": 79000.0,
-         "comp_mensual": 78520.0,
-         "dev": 66920.0,
-         "gir": 65000.0,
-         "avance_pct": 74.3,
+         "pim": 107800.0,
+         "cert": 107640.0,
+         "comp_anual": 85720.0,
+         "comp_mensual": 82360.0,
+         "dev": 71900.0,
+         "gir": 70140.0,
+         "avance_pct": 66.7,
          "hijos": [
           {
            "code": "1",
@@ -4426,13 +4426,13 @@
            "code": "2",
            "name": "VIAJES DOMESTICOS",
            "pia": 1000.0,
-           "pim": 90120.0,
-           "cert": 88600.0,
-           "comp_anual": 79000.0,
-           "comp_mensual": 78520.0,
-           "dev": 66920.0,
-           "gir": 65000.0,
-           "avance_pct": 74.3,
+           "pim": 107800.0,
+           "cert": 107640.0,
+           "comp_anual": 85720.0,
+           "comp_mensual": 82360.0,
+           "dev": 71900.0,
+           "gir": 70140.0,
+           "avance_pct": 66.7,
            "hijos": [
             {
              "code": "1",
@@ -4442,21 +4442,21 @@
              "cert": 11600.0,
              "comp_anual": 11600.0,
              "comp_mensual": 11600.0,
-             "dev": 0.0,
-             "gir": 0.0,
-             "avance_pct": 0.0
+             "dev": 1300.0,
+             "gir": 1300.0,
+             "avance_pct": 11.2
             },
             {
              "code": "2",
              "name": "VIATICOS Y ASIGNACIONES POR COMISION DE SERVICIO",
              "pia": 1000.0,
-             "pim": 78320.0,
-             "cert": 76800.0,
-             "comp_anual": 67200.0,
-             "comp_mensual": 66720.0,
-             "dev": 66720.0,
-             "gir": 64800.0,
-             "avance_pct": 85.2
+             "pim": 96000.0,
+             "cert": 95840.0,
+             "comp_anual": 73920.0,
+             "comp_mensual": 70560.0,
+             "dev": 70400.0,
+             "gir": 68640.0,
+             "avance_pct": 73.3
             },
             {
              "code": "99",
@@ -4520,11 +4520,11 @@
          "pia": 0.0,
          "pim": 1750.0,
          "cert": 1649.0,
-         "comp_anual": 1500.0,
-         "comp_mensual": 1500.0,
-         "dev": 1500.0,
-         "gir": 1500.0,
-         "avance_pct": 85.7,
+         "comp_anual": 1649.0,
+         "comp_mensual": 1649.0,
+         "dev": 1649.0,
+         "gir": 1649.0,
+         "avance_pct": 94.2,
          "hijos": [
           {
            "code": "5",
@@ -4532,11 +4532,11 @@
            "pia": 0.0,
            "pim": 1750.0,
            "cert": 1649.0,
-           "comp_anual": 1500.0,
-           "comp_mensual": 1500.0,
-           "dev": 1500.0,
-           "gir": 1500.0,
-           "avance_pct": 85.7,
+           "comp_anual": 1649.0,
+           "comp_mensual": 1649.0,
+           "dev": 1649.0,
+           "gir": 1649.0,
+           "avance_pct": 94.2,
            "hijos": [
             {
              "code": "1",
@@ -4544,11 +4544,11 @@
              "pia": 0.0,
              "pim": 1750.0,
              "cert": 1649.0,
-             "comp_anual": 1500.0,
-             "comp_mensual": 1500.0,
-             "dev": 1500.0,
-             "gir": 1500.0,
-             "avance_pct": 85.7
+             "comp_anual": 1649.0,
+             "comp_mensual": 1649.0,
+             "dev": 1649.0,
+             "gir": 1649.0,
+             "avance_pct": 94.2
             }
            ]
           }
@@ -4610,37 +4610,37 @@
          "code": "7",
          "name": "SERVICIOS PROFESIONALES Y TECNICOS",
          "pia": 913699.0,
-         "pim": 1362794.0,
-         "cert": 1362293.0,
+         "pim": 1251466.0,
+         "cert": 1205935.0,
          "comp_anual": 861232.0,
          "comp_mensual": 723930.0,
-         "dev": 703361.0,
-         "gir": 703361.0,
-         "avance_pct": 51.6,
+         "dev": 704843.0,
+         "gir": 704843.0,
+         "avance_pct": 56.3,
          "hijos": [
           {
            "code": "11",
            "name": "OTROS SERVICIOS",
            "pia": 801700.0,
-           "pim": 1212718.0,
-           "cert": 1212718.0,
+           "pim": 1101890.0,
+           "cert": 1056360.0,
            "comp_anual": 801457.0,
            "comp_mensual": 672405.0,
            "dev": 665318.0,
            "gir": 665318.0,
-           "avance_pct": 54.9,
+           "avance_pct": 60.4,
            "hijos": [
             {
              "code": "5",
              "name": "SERVICIOS DE ALIMENTACION DE CONSUMO HUMANO",
              "pia": 800000.0,
-             "pim": 1212718.0,
-             "cert": 1212718.0,
+             "pim": 1101890.0,
+             "cert": 1056360.0,
              "comp_anual": 801457.0,
              "comp_mensual": 672405.0,
              "dev": 665318.0,
              "gir": 665318.0,
-             "avance_pct": 54.9
+             "avance_pct": 60.4
             },
             {
              "code": "6",
@@ -4686,25 +4686,25 @@
            "code": "14",
            "name": "SERVICIOS TÉCNICOS Y PROFESIONALES DESARROLLADOS POR PERSONAS NATURALES",
            "pia": 111999.0,
-           "pim": 138251.0,
+           "pim": 137751.0,
            "cert": 137750.0,
            "comp_anual": 47950.0,
            "comp_mensual": 39700.0,
-           "dev": 26218.0,
-           "gir": 26218.0,
-           "avance_pct": 19.0,
+           "dev": 27700.0,
+           "gir": 27700.0,
+           "avance_pct": 20.1,
            "hijos": [
             {
              "code": "98",
              "name": "OTROS SERVICIOS TÉCNICOS Y PROFESIONALES DESARROLLADOS POR PERSONAS NATURALES",
              "pia": 111999.0,
-             "pim": 138251.0,
+             "pim": 137751.0,
              "cert": 137750.0,
              "comp_anual": 47950.0,
              "comp_mensual": 39700.0,
-             "dev": 26218.0,
-             "gir": 26218.0,
-             "avance_pct": 19.0
+             "dev": 27700.0,
+             "gir": 27700.0,
+             "avance_pct": 20.1
             }
            ]
           }
@@ -4714,37 +4714,37 @@
          "code": "9",
          "name": "LOCACIÓN DE SERVICIOS REALIZADOS POR PERSONA NATURAL",
          "pia": 0.0,
-         "pim": 132800.0,
-         "cert": 132800.0,
-         "comp_anual": 132800.0,
-         "comp_mensual": 122000.0,
+         "pim": 123658.0,
+         "cert": 123657.0,
+         "comp_anual": 123657.0,
+         "comp_mensual": 116457.0,
          "dev": 72000.0,
          "gir": 72000.0,
-         "avance_pct": 54.2,
+         "avance_pct": 58.2,
          "hijos": [
           {
            "code": "1",
            "name": "LOCACIÓN DE SERVICIOS REALIZADOS POR PERSONA NATURAL",
            "pia": 0.0,
-           "pim": 132800.0,
-           "cert": 132800.0,
-           "comp_anual": 132800.0,
-           "comp_mensual": 122000.0,
+           "pim": 123658.0,
+           "cert": 123657.0,
+           "comp_anual": 123657.0,
+           "comp_mensual": 116457.0,
            "dev": 72000.0,
            "gir": 72000.0,
-           "avance_pct": 54.2,
+           "avance_pct": 58.2,
            "hijos": [
             {
              "code": "1",
              "name": "LOCACIÓN DE SERVICIOS REALIZADOS POR PERSONA NATURAL",
              "pia": 0.0,
-             "pim": 132800.0,
-             "cert": 132800.0,
-             "comp_anual": 132800.0,
-             "comp_mensual": 122000.0,
+             "pim": 123658.0,
+             "cert": 123657.0,
+             "comp_anual": 123657.0,
+             "comp_mensual": 116457.0,
              "dev": 72000.0,
              "gir": 72000.0,
-             "avance_pct": 54.2
+             "avance_pct": 58.2
             }
            ]
           }
@@ -4758,61 +4758,61 @@
      "code": "5-25",
      "name": "OTROS GASTOS",
      "pia": 0.0,
-     "pim": 13542.0,
-     "cert": 13542.0,
-     "comp_anual": 13542.0,
+     "pim": 15542.0,
+     "cert": 15542.0,
+     "comp_anual": 7077.0,
      "comp_mensual": 7077.0,
      "dev": 7077.0,
      "gir": 7077.0,
-     "avance_pct": 52.3,
+     "avance_pct": 45.5,
      "hijos": [
       {
        "code": "3",
        "name": "SUBVENCIONES A PERSONAS NATURALES",
        "pia": 0.0,
-       "pim": 12182.0,
-       "cert": 12182.0,
-       "comp_anual": 12182.0,
+       "pim": 14182.0,
+       "cert": 14182.0,
+       "comp_anual": 5717.0,
        "comp_mensual": 5717.0,
        "dev": 5717.0,
        "gir": 5717.0,
-       "avance_pct": 46.9,
+       "avance_pct": 40.3,
        "hijos": [
         {
          "code": "1",
          "name": "SUBVENCIONES FINANCIERAS",
          "pia": 0.0,
-         "pim": 12182.0,
-         "cert": 12182.0,
-         "comp_anual": 12182.0,
+         "pim": 14182.0,
+         "cert": 14182.0,
+         "comp_anual": 5717.0,
          "comp_mensual": 5717.0,
          "dev": 5717.0,
          "gir": 5717.0,
-         "avance_pct": 46.9,
+         "avance_pct": 40.3,
          "hijos": [
           {
            "code": "1",
            "name": "SUBVENCIONES FINANCIERAS",
            "pia": 0.0,
-           "pim": 12182.0,
-           "cert": 12182.0,
-           "comp_anual": 12182.0,
+           "pim": 14182.0,
+           "cert": 14182.0,
+           "comp_anual": 5717.0,
            "comp_mensual": 5717.0,
            "dev": 5717.0,
            "gir": 5717.0,
-           "avance_pct": 46.9,
+           "avance_pct": 40.3,
            "hijos": [
             {
              "code": "1",
              "name": "A ESTUDIANTES",
              "pia": 0.0,
-             "pim": 12182.0,
-             "cert": 12182.0,
-             "comp_anual": 12182.0,
+             "pim": 14182.0,
+             "cert": 14182.0,
+             "comp_anual": 5717.0,
              "comp_mensual": 5717.0,
              "dev": 5717.0,
              "gir": 5717.0,
-             "avance_pct": 46.9
+             "avance_pct": 40.3
             }
            ]
           }
@@ -5079,31 +5079,31 @@
     {
      "mes": 11,
      "nombre": "Noviembre",
-     "cert": 197714.0,
-     "comp_anual": 197714.0,
-     "comp_mensual": 250392.0,
-     "dev": 340.0,
-     "gir": 340.0
+     "cert": 187142.0,
+     "comp_anual": 369998.0,
+     "comp_mensual": 434053.0,
+     "dev": 254690.0,
+     "gir": 250802.0
     }
    ]
   }
  },
  "proyeccion_2026": {
   "alimentos_bienestar": {
-   "pim": 4427636.0,
-   "certificado": 4059405.0,
-   "compromiso_anual": 2663712.0,
-   "devengado": 2261466.0,
-   "avance_pct": 51.1,
+   "pim": 4435418.0,
+   "certificado": 4067188.0,
+   "compromiso_anual": 2671495.0,
+   "devengado": 2515816.0,
+   "avance_pct": 56.7,
    "devengado_ene_oct": 2261467.0,
    "promedio_mensual_ene_oct": 226146.7,
    "promedio_mensual_meses_con_gasto": 226146.7,
-   "saldo_pim_menos_devengado": 2166170.0,
-   "saldo_certificado_por_devengar": 1797939.0,
-   "compromisos_por_devengar": 402246.0,
-   "pim_sin_certificar": 368231.0,
-   "necesidad_estimada_16nov_31dic": 339220.05,
-   "meses_cubiertos_por_saldo_pim": 9.6,
+   "saldo_pim_menos_devengado": 1919602.0,
+   "saldo_certificado_por_devengar": 1551372.0,
+   "compromisos_por_devengar": 155679.0,
+   "pim_sin_certificar": 368230.0,
+   "necesidad_estimada_corte_31dic": 252927.23,
+   "meses_cubiertos_por_saldo_pim": 8.5,
    "alcanza_a_diciembre_en_papel": true,
    "patron_historico_nov_dic": [
     {
@@ -5157,20 +5157,20 @@
    ]
   },
   "bienestar_total": {
-   "pim": 7116383.0,
-   "certificado": 6707436.0,
-   "compromiso_anual": 4781159.0,
-   "devengado": 3683935.0,
-   "avance_pct": 51.8,
+   "pim": 7006509.0,
+   "certificado": 6592298.0,
+   "compromiso_anual": 4819508.0,
+   "devengado": 3981383.0,
+   "avance_pct": 56.8,
    "devengado_ene_oct": 3569686.0,
    "promedio_mensual_ene_oct": 356968.6,
    "promedio_mensual_meses_con_gasto": 356968.6,
-   "saldo_pim_menos_devengado": 3432448.0,
-   "saldo_certificado_por_devengar": 3023501.0,
-   "compromisos_por_devengar": 1097224.0,
-   "pim_sin_certificar": 408947.0,
-   "necesidad_estimada_16nov_31dic": 535452.9,
-   "meses_cubiertos_por_saldo_pim": 9.6,
+   "saldo_pim_menos_devengado": 3025126.0,
+   "saldo_certificado_por_devengar": 2610915.0,
+   "compromisos_por_devengar": 838125.0,
+   "pim_sin_certificar": 414211.0,
+   "necesidad_estimada_corte_31dic": 399241.2,
+   "meses_cubiertos_por_saldo_pim": 8.5,
    "alcanza_a_diciembre_en_papel": true,
    "patron_historico_nov_dic": [
     {
@@ -5224,5 +5224,70 @@
    ]
   }
  },
- "noticias": []
+ "noticias": [
+  {
+   "fecha": "2025-12-01",
+   "medio": "UNSAAC (oficial)",
+   "tipo": "hecho_oficial",
+   "titulo": "UNSAAC inicia servicio de cena en el comedor universitario",
+   "url": "https://www.unsaac.edu.pe/unsaac-inicia-servicio-de-cena-en-el-comedor-universitario-en-beneficio-de-los-estudiantes-antonianos/",
+   "resumen": "Primera fase: 500 raciones diarias de cena, 6:30-8:00 p. m., sin reserva, hasta agotar raciones."
+  },
+  {
+   "fecha": "2026-04-13",
+   "medio": "UNSAAC (oficial)",
+   "tipo": "hecho_oficial",
+   "titulo": "UNSAAC inicia atención del comedor universitario para el semestre 2026-I",
+   "url": "https://www.unsaac.edu.pe/unsaac-inicia-atencion-del-comedor-universitario-para-el-semestre-academico-2026-i/",
+   "resumen": "Aprox. 2,200 estudiantes beneficiarios en la primera etapa y ampliación prevista de 600 cupos (becarios y vivienda universitaria). Servicio también en filiales Sicuani, Espinar, Santo Tomás, Canas, Puerto Maldonado y Andahuaylas."
+  },
+  {
+   "fecha": "2026-04-22",
+   "medio": "Wayka",
+   "tipo": "reclamo_estudiantil",
+   "titulo": "Estudiantes de la UNSAAC intensifican medidas de lucha (pronunciamiento FUC)",
+   "url": "https://wayka.pe/cusco-estudiantes-de-la-unsaac-intensifican-medidas-de-lucha-y-exigen-condiciones-dignas-no-vamos-a-parar-hasta-tener-respuestas/",
+   "resumen": "La FUC califica el comedor como insuficiente frente a la demanda; exige cena inmediata y mantenimiento del comedor de Kayra."
+  },
+  {
+   "fecha": "2026-06-18",
+   "medio": "Evidencia.pe",
+   "tipo": "reclamo_estudiantil",
+   "titulo": "Estudiantes toman la UNSAAC y exigen intervención del comedor universitario",
+   "url": "https://evidencia.pe/estudiantes-toman-la-unsaac-y-exigen-intervencion-del-comedor-universitario-en-cusco/",
+   "resumen": "Estudiantes de Agronomía y Zootecnia toman la granja Kayra y Perayoc por deterioro del comedor de Kayra (infraestructura, equipos y utensilios en mal estado)."
+  },
+  {
+   "fecha": "2026-07-20",
+   "medio": "Infobae",
+   "tipo": "reclamo_estudiantil",
+   "titulo": "Toma del campus en la UNSAAC continúa; estudiantes exigen laboratorios, comedor y obras",
+   "url": "https://www.infobae.com/peru/2026/07/20/toma-del-campus-en-la-unsaac-continua-mientras-estudiantes-exigen-laboratorios-comedor-universitario-y-obras-de-infraestructura/",
+   "resumen": "Toma del campus principal desde el 20-jul con respaldo de la FUC; la plataforma incluye ampliar el presupuesto de la Beca Comedor y las vacantes del servicio alimentario."
+  },
+  {
+   "fecha": "2026-08-10",
+   "medio": "UNSAAC (oficial)",
+   "tipo": "hecho_oficial",
+   "titulo": "UNSAAC inicia construcción de nuevo comedor universitario en Kayra (S/ 10.6 M)",
+   "url": "https://www.unsaac.edu.pe/unsaac-inicia-construccion-de-nuevo-comedor-universitario-en-kayra-con-una-inversion-superior-a-los-10-millones-de-soles/",
+   "resumen": "Obra por S/ 10,599,376.29 en 300 días calendario (inversión, genérica 2.6; no financia víveres)."
+  },
+  {
+   "fecha": "2026-09-29",
+   "medio": "UNSAAC (oficial)",
+   "tipo": "hecho_oficial",
+   "titulo": "UNSAAC asegura el abastecimiento de alimentos y confirma atención normal del comedor desde el 30 de setiembre",
+   "url": "https://www.unsaac.edu.pe/unsaac-asegura-el-abastecimiento-de-alimentos-y-confirma-la-atencion-normal-del-comedor-universitario-desde-el-miercoles-30-de-setiembre/",
+   "resumen": "La propia universidad reconoce una 'pausa transitoria' el 29-set por la culminación de los contratos de víveres; se emitieron adicionales y contratos complementarios mientras concluye el procedimiento de selección anual."
+  },
+  {
+   "fecha": "2026-11-16",
+   "medio": "Reporte de estudiantes (sin verificar)",
+   "tipo": "reclamo_estudiantil",
+   "titulo": "Estudiantes reportan que el comedor no atendió hoy y temen desabastecimiento en diciembre",
+   "url": null,
+   "resumen": "Reporte recibido por el observatorio; no se encontró nota de prensa ni comunicado oficial al corte."
+  }
+ ]
 }
