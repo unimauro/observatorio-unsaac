@@ -529,8 +529,22 @@ function renderAutoridades() {
       ${a.fuente_url && /^https:\/\//.test(a.fuente_url) ? `<div class="meta" style="margin-top:4px"><a href="${esc(safeUrl(a.fuente_url))}" target="_blank" rel="noopener">🔗 ${esc(a.fuente || 'fuente')}</a></div>` : (a.fuente ? `<div class="meta">${esc(a.fuente)}</div>` : '')}
     </div>`;
   };
-  const draw = () => { grid.innerHTML = A.filter(a => cur === 'Todos' || a.grupo === cur).map(card).join('');
-    document.querySelectorAll('#autTabs button').forEach(b => b.classList.toggle('on', b.dataset.g === cur)); };
+  const si = document.getElementById('autSearch'), staff = document.getElementById('autStaff');
+  const terms = () => { const q = norm(si?.value || ''); const t = q.split(/[^a-z0-9ñ]+/).filter(x => x.length >= 3); Object.entries(SYN).forEach(([k, v]) => { if (q.includes(k)) v.split(' ').forEach(w => t.push(w)); }); return t; };
+  const draw = () => {
+    const T = terms();
+    const hit = a => !T.length || T.some(t => norm(`${a.cargo} ${a.nombre || ''} ${a.grupo || ''} ${a.nota || ''} ${a.en_planilla?.dependencia || ''}`).includes(t));
+    const rows = A.filter(a => (T.length || cur === 'Todos' || a.grupo === cur) && hit(a));
+    grid.innerHTML = rows.map(card).join('') || `<div class="sitem">Ninguna autoridad coincide con «${esc(si.value)}».</div>`;
+    document.querySelectorAll('#autTabs button').forEach(b => b.classList.toggle('on', !T.length && b.dataset.g === cur));
+    // personal de la oficina buscada (PAP 2026)
+    if (staff) {
+      const P = T.length ? (DATA.plan?.personas || []).filter(p => T.some(t => norm(`${p.dependencia} ${p.cargo} ${p.nombre}`).includes(t))) : [];
+      staff.innerHTML = P.length ? `<div class="card"><h3>Personal relacionado en la planilla (PAP 2026) · ${P.length}</h3><div class="scroll"><table><thead><tr><th>Nombre</th><th>Cargo</th><th>Dependencia</th><th class="n">Mensual (S/)</th></tr></thead><tbody>${P.slice(0, 150).map(p => `<tr><td>${esc(p.nombre)}</td><td>${esc(p.cargo)}</td><td>${esc(p.dependencia)}</td><td class="n">${fmtN(Math.round(p.total || p.remun || 0))}</td></tr>`).join('')}</tbody></table></div><p class="note">El PAP 2026 es anterior al cambio de gestión (30-mar-2026): sirve para ver quién trabaja en cada oficina, no quién la dirige hoy. El jefe del OCI no figura porque lo paga la Contraloría.</p></div>` : '';
+    }
+    const u = new URL(location.href); if (si?.value.trim()) u.searchParams.set('aut', si.value.trim()); else u.searchParams.delete('aut'); history.replaceState(null, '', u);
+  };
+  if (si) { const q0 = new URLSearchParams(location.search).get('aut'); if (q0) { si.value = q0; setTimeout(() => document.getElementById('autoridades').scrollIntoView(), 300); } si.addEventListener('input', draw); }
   document.getElementById('autTabs').innerHTML = grupos.map(g => `<button data-g="${esc(g)}">${esc(g)}</button>`).join('');
   document.querySelectorAll('#autTabs button').forEach(b => b.addEventListener('click', () => { cur = b.dataset.g; draw(); }));
   draw();
