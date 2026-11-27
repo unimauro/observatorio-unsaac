@@ -6,23 +6,29 @@
   "ruc": "20172474501",
   "codigoentidad_conosce": 1909,
   "periodo": "2023-2026",
-  "extraido": "2026-11",
+  "extraido": "2026-11-27",
   "unidad_monto": "Soles (PEN), monto adjudicado por item",
-  "nota": "Agregado desde reportes anuales CONOSCE de Adjudicaciones (nivel item de buena pro), archivos CONOSCE_ADJUDICACIONES{2023,2024,2025,2026}_0.xlsx (versiones regeneradas por OECE al 2/3-nov-2026; 2026 parcial: buenas pro otorgadas hasta esa fecha), filtrando codigoentidad 001909 / RUC 20172474501 (UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO - UNSAAC, entidad de Gobierno Nacional; NO confundir con el Gobierno Regional de Cusco, municipalidades del Cusco ni la Universidad Nacional Diego Quispe Tito). 'monto' = suma de monto_adjudicado_item. 'n' = numero de procesos (codigoconvocatoria) distintos en que ese proveedor obtuvo buena pro. 'tipos' = procesos por tipo de proceso de seleccion. 'objeto' = items por objeto contractual (Bien/Servicio/Obra). tipo_persona por prefijo de RUC (20=empresa, 10/15=natural); consorcios y no domiciliados clasificados como empresa. NO incluye ordenes de compra <8 UIT (dataset aparte)."
+  "nota": "Agregado desde reportes anuales CONOSCE de Adjudicaciones (nivel item de buena pro), archivos CONOSCE_ADJUDICACIONES{2023,2024,2025,2026}_0.xlsx (versiones regeneradas por OECE al 2/3-nov-2026; 2026 parcial: buenas pro otorgadas hasta esa fecha), filtrando codigoentidad 001909 / RUC 20172474501 (UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO - UNSAAC, entidad de Gobierno Nacional; NO confundir con el Gobierno Regional de Cusco, municipalidades del Cusco ni la Universidad Nacional Diego Quispe Tito). 'monto' = suma de monto_adjudicado_item. 'n' = numero de procesos (codigoconvocatoria) distintos en que ese proveedor obtuvo buena pro. 'tipos' = procesos por tipo de proceso de seleccion. 'objeto' = items por objeto contractual (Bien/Servicio/Obra). tipo_persona por prefijo de RUC (20=empresa, 10/15=natural); consorcios y no domiciliados clasificados como empresa. NO incluye ordenes de compra <8 UIT (dataset aparte).",
+  "fuentes_por_anio": {
+   "2023": "csv.gz",
+   "2024": "csv.gz",
+   "2025": "csv.gz",
+   "2026": "xlsx 2026-11-27"
+  }
  },
  "totales": {
-  "monto_total": 410459898.71,
-  "n_proveedores": 212,
-  "n_procesos": 257,
-  "n_empresas": 176,
-  "n_personas_naturales": 36,
-  "monto_empresas": 394485758.3,
-  "monto_personas_naturales": 15974140.41,
+  "monto_total": 413270833.96,
+  "n_proveedores": 216,
+  "n_procesos": 264,
+  "n_empresas": 179,
+  "n_personas_naturales": 37,
+  "monto_empresas": 396681591.05,
+  "monto_personas_naturales": 16589242.91,
   "por_anio": {
    "2023": 60954789.33,
    "2024": 73814597.8,
    "2025": 264371258.44,
-   "2026": 11319253.14
+   "2026": 14130188.39
   }
  },
  "top_personas": [
@@ -41,8 +47,8 @@
   {
    "nombre": "CRUZ SUAREZ JUAN",
    "ruc": "10801746000",
-   "monto": 1969623.0,
-   "n": 8
+   "monto": 2054453.0,
+   "n": 9
   },
   {
    "nombre": "MIRANDA SAMANEZ MARTHA BLANCA",
@@ -57,6 +63,18 @@
    "n": 1
   },
   {
+   "nombre": "MONGE ALVAREZ ANA MADELEY",
+   "ruc": "10469926694",
+   "monto": 641325.0,
+   "n": 3
+  },
+  {
+   "nombre": "TELLO PRADO DE BEIZAGA IRMA",
+   "ruc": "10311649715",
+   "monto": 472042.5,
+   "n": 3
+  },
+  {
    "nombre": "CAHUANA CHALCO BETZABE GERALDINE",
    "ruc": "10419096925",
    "monto": 410186.4,
@@ -67,18 +85,6 @@
    "ruc": "10296118392",
    "monto": 392470.32,
    "n": 1
-  },
-  {
-   "nombre": "TELLO PRADO DE BEIZAGA IRMA",
-   "ruc": "10311649715",
-   "monto": 363795.0,
-   "n": 2
-  },
-  {
-   "nombre": "MONGE ALVAREZ ANA MADELEY",
-   "ruc": "10469926694",
-   "monto": 363375.0,
-   "n": 2
   },
   {
    "nombre": "ATAUSINCHI FARFAN TORIBIO",
@@ -162,6 +168,12 @@
    "nombre": "HUAMANI CONSA YOLANDA",
    "ruc": "10443500842",
    "monto": 170418.0,
+   "n": 1
+  },
+  {
+   "nombre": "PUENTE DE LA VEGA CARRILLO RUTH",
+   "ruc": "10245835910",
+   "monto": 144075.0,
    "n": 1
   },
   {
@@ -837,20 +849,22 @@
   {
    "nombre": "CRUZ SUAREZ JUAN",
    "ruc": "10801746000",
-   "monto": 1969623.0,
-   "n": 8,
+   "monto": 2054453.0,
+   "n": 9,
    "tipos": {
     "Licitación Pública": 4,
     "Adjudicación Simplificada": 2,
-    "Subasta Inversa Electrónica": 3
+    "Subasta Inversa Electrónica": 3,
+    "Concurso Público Abreviado": 1
    },
    "objeto": {
-    "Bien": 9
+    "Bien": 9,
+    "Servicio": 1
    },
    "por_anio": {
     "2024": 275933.0,
     "2025": 657370.0,
-    "2026": 1036320.0
+    "2026": 1121150.0
    },
    "tipo_persona": "natural",
    "tipo_proveedor_seace": "Persona Natural",
@@ -1217,6 +1231,27 @@
    "fuente_dueno": null
   },
   {
+   "nombre": "INFORMACION LOCALIZADA S.A.S. - SUCURSAL DEL PERU",
+   "ruc": "20604046450",
+   "monto": 1000023.62,
+   "n": 2,
+   "tipos": {
+    "Concurso Público Abreviado": 1,
+    "Concurso Público de Servicios": 1
+   },
+   "objeto": {
+    "Servicio": 2
+   },
+   "por_anio": {
+    "2025": 419805.87,
+    "2026": 580217.75
+   },
+   "tipo_persona": "empresa",
+   "tipo_proveedor_seace": "Persona Juridica",
+   "dueno": null,
+   "fuente_dueno": null
+  },
+  {
    "nombre": "CENTEX INSTRUMENTACION Y EQUIPOS S.A.C.",
    "ruc": "20508691301",
    "monto": 901935.0,
@@ -1231,6 +1266,28 @@
    "por_anio": {
     "2024": 708900.0,
     "2025": 193035.0
+   },
+   "tipo_persona": "empresa",
+   "tipo_proveedor_seace": "Persona Juridica",
+   "dueno": null,
+   "fuente_dueno": null
+  },
+  {
+   "nombre": "PRODUCTOS SANTIAGO S.A.C",
+   "ruc": "20610058991",
+   "monto": 824440.0,
+   "n": 3,
+   "tipos": {
+    "Adjudicación Simplificada": 1,
+    "Licitación Pública Abreviada": 2
+   },
+   "objeto": {
+    "Bien": 3
+   },
+   "por_anio": {
+    "2024": 244440.0,
+    "2025": 261000.0,
+    "2026": 319000.0
    },
    "tipo_persona": "empresa",
    "tipo_proveedor_seace": "Persona Juridica",
@@ -1253,6 +1310,25 @@
    },
    "tipo_persona": "empresa",
    "tipo_proveedor_seace": "Consorcio",
+   "dueno": null,
+   "fuente_dueno": null
+  },
+  {
+   "nombre": "AMERICA MOVIL PERU S.A.C.",
+   "ruc": "20467534026",
+   "monto": 817204.0,
+   "n": 1,
+   "tipos": {
+    "Concurso Público Abreviado": 1
+   },
+   "objeto": {
+    "Servicio": 1
+   },
+   "por_anio": {
+    "2026": 817204.0
+   },
+   "tipo_persona": "empresa",
+   "tipo_proveedor_seace": "Persona Juridica",
    "dueno": null,
    "fuente_dueno": null
   },
@@ -1310,6 +1386,27 @@
    },
    "tipo_persona": "empresa",
    "tipo_proveedor_seace": "Consorcio",
+   "dueno": null,
+   "fuente_dueno": null
+  },
+  {
+   "nombre": "MONGE ALVAREZ ANA MADELEY",
+   "ruc": "10469926694",
+   "monto": 641325.0,
+   "n": 3,
+   "tipos": {
+    "Concurso Público de Servicios": 4,
+    "Concurso Público Abreviado": 1
+   },
+   "objeto": {
+    "Servicio": 5
+   },
+   "por_anio": {
+    "2025": 363375.0,
+    "2026": 277950.0
+   },
+   "tipo_persona": "natural",
+   "tipo_proveedor_seace": "Persona Natural",
    "dueno": null,
    "fuente_dueno": null
   },
@@ -1412,27 +1509,6 @@
    "fuente_dueno": null
   },
   {
-   "nombre": "PRODUCTOS SANTIAGO S.A.C",
-   "ruc": "20610058991",
-   "monto": 505440.0,
-   "n": 2,
-   "tipos": {
-    "Adjudicación Simplificada": 1,
-    "Licitación Pública Abreviada": 1
-   },
-   "objeto": {
-    "Bien": 2
-   },
-   "por_anio": {
-    "2024": 244440.0,
-    "2025": 261000.0
-   },
-   "tipo_persona": "empresa",
-   "tipo_proveedor_seace": "Persona Juridica",
-   "dueno": null,
-   "fuente_dueno": null
-  },
-  {
    "nombre": "CONSULTORES Y EJECUTORES DELCA E.I.R.L.",
    "ruc": "20606652616",
    "monto": 495450.0,
@@ -1490,6 +1566,28 @@
    "fuente_dueno": null
   },
   {
+   "nombre": "TELLO PRADO DE BEIZAGA IRMA",
+   "ruc": "10311649715",
+   "monto": 472042.5,
+   "n": 3,
+   "tipos": {
+    "Adjudicación Simplificada": 2,
+    "Concurso Público de Servicios": 3
+   },
+   "objeto": {
+    "Servicio": 5
+   },
+   "por_anio": {
+    "2023": 134550.0,
+    "2025": 229245.0,
+    "2026": 108247.5
+   },
+   "tipo_persona": "natural",
+   "tipo_proveedor_seace": "Persona Natural",
+   "dueno": null,
+   "fuente_dueno": null
+  },
+  {
    "nombre": "INDUST.DEL VESTIDO SAN ANTONIO E.I.R.LTD",
    "ruc": "20277897734",
    "monto": 447728.5,
@@ -1521,25 +1619,6 @@
    },
    "por_anio": {
     "2023": 441000.0
-   },
-   "tipo_persona": "empresa",
-   "tipo_proveedor_seace": "Persona Juridica",
-   "dueno": null,
-   "fuente_dueno": null
-  },
-  {
-   "nombre": "INFORMACION LOCALIZADA S.A.S. - SUCURSAL DEL PERU",
-   "ruc": "20604046450",
-   "monto": 419805.87,
-   "n": 1,
-   "tipos": {
-    "Concurso Público Abreviado": 1
-   },
-   "objeto": {
-    "Servicio": 1
-   },
-   "por_anio": {
-    "2025": 419805.87
    },
    "tipo_persona": "empresa",
    "tipo_proveedor_seace": "Persona Juridica",
@@ -1704,47 +1783,6 @@
    },
    "tipo_persona": "empresa",
    "tipo_proveedor_seace": "Consorcio",
-   "dueno": null,
-   "fuente_dueno": null
-  },
-  {
-   "nombre": "TELLO PRADO DE BEIZAGA IRMA",
-   "ruc": "10311649715",
-   "monto": 363795.0,
-   "n": 2,
-   "tipos": {
-    "Adjudicación Simplificada": 2,
-    "Concurso Público de Servicios": 2
-   },
-   "objeto": {
-    "Servicio": 4
-   },
-   "por_anio": {
-    "2023": 134550.0,
-    "2025": 229245.0
-   },
-   "tipo_persona": "natural",
-   "tipo_proveedor_seace": "Persona Natural",
-   "dueno": null,
-   "fuente_dueno": null
-  },
-  {
-   "nombre": "MONGE ALVAREZ ANA MADELEY",
-   "ruc": "10469926694",
-   "monto": 363375.0,
-   "n": 2,
-   "tipos": {
-    "Concurso Público de Servicios": 2,
-    "Concurso Público Abreviado": 1
-   },
-   "objeto": {
-    "Servicio": 3
-   },
-   "por_anio": {
-    "2025": 363375.0
-   },
-   "tipo_persona": "natural",
-   "tipo_proveedor_seace": "Persona Natural",
    "dueno": null,
    "fuente_dueno": null
   },
@@ -1991,6 +2029,25 @@
    },
    "tipo_persona": "natural",
    "tipo_proveedor_seace": "Persona Natural",
+   "dueno": null,
+   "fuente_dueno": null
+  },
+  {
+   "nombre": "CONSORCIO INKAVE",
+   "ruc": "1849802",
+   "monto": 273005.0,
+   "n": 1,
+   "tipos": {
+    "Licitación Pública Abreviada": 1
+   },
+   "objeto": {
+    "Bien": 1
+   },
+   "por_anio": {
+    "2026": 273005.0
+   },
+   "tipo_persona": "empresa",
+   "tipo_proveedor_seace": "Consorcio",
    "dueno": null,
    "fuente_dueno": null
   },
@@ -2476,6 +2533,25 @@
    },
    "por_anio": {
     "2024": 199979.45
+   },
+   "tipo_persona": "empresa",
+   "tipo_proveedor_seace": "Persona Juridica",
+   "dueno": null,
+   "fuente_dueno": null
+  },
+  {
+   "nombre": "INDUSTRIAS BASA SOCIEDAD ANONIMA CERRADA-INDUBASA S.A.C.",
+   "ruc": "20538492028",
+   "monto": 199656.0,
+   "n": 1,
+   "tipos": {
+    "Licitación Pública Abreviada": 1
+   },
+   "objeto": {
+    "Bien": 1
+   },
+   "por_anio": {
+    "2026": 199656.0
    },
    "tipo_persona": "empresa",
    "tipo_proveedor_seace": "Persona Juridica",
@@ -2997,6 +3073,25 @@
    },
    "tipo_persona": "empresa",
    "tipo_proveedor_seace": "Persona Juridica",
+   "dueno": null,
+   "fuente_dueno": null
+  },
+  {
+   "nombre": "PUENTE DE LA VEGA CARRILLO RUTH",
+   "ruc": "10245835910",
+   "monto": 144075.0,
+   "n": 1,
+   "tipos": {
+    "Concurso Público de Servicios": 1
+   },
+   "objeto": {
+    "Servicio": 1
+   },
+   "por_anio": {
+    "2026": 144075.0
+   },
+   "tipo_persona": "natural",
+   "tipo_proveedor_seace": "Persona Natural",
    "dueno": null,
    "fuente_dueno": null
   },
@@ -3993,6 +4088,25 @@
    "fuente_dueno": null
   },
   {
+   "nombre": "OPCIONSCAN EIRL",
+   "ruc": "20509242462",
+   "monto": 60750.0,
+   "n": 1,
+   "tipos": {
+    "Concurso Público Abreviado": 1
+   },
+   "objeto": {
+    "Servicio": 1
+   },
+   "por_anio": {
+    "2026": 60750.0
+   },
+   "tipo_persona": "empresa",
+   "tipo_proveedor_seace": "Persona Juridica",
+   "dueno": null,
+   "fuente_dueno": null
+  },
+  {
    "nombre": "CARRION RUIZ EDELMIRA ZOILA",
    "ruc": "10180722284",
    "monto": 58500.0,
@@ -4062,25 +4176,6 @@
    },
    "por_anio": {
     "2023": 55900.0
-   },
-   "tipo_persona": "empresa",
-   "tipo_proveedor_seace": "Persona Juridica",
-   "dueno": null,
-   "fuente_dueno": null
-  },
-  {
-   "nombre": "SERVICIOS DE ARCHIVOS FISICOS Y DIGITALES S.A.C.",
-   "ruc": "20601310695",
-   "monto": 54000.0,
-   "n": 1,
-   "tipos": {
-    "Concurso Público Abreviado": 1
-   },
-   "objeto": {
-    "Servicio": 1
-   },
-   "por_anio": {
-    "2026": 54000.0
    },
    "tipo_persona": "empresa",
    "tipo_proveedor_seace": "Persona Juridica",

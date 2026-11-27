@@ -7,8 +7,8 @@
    "codigo_entidad_conosce": "001909",
    "ocds_buyer_id": "PE-CONSUCODE-1909"
   },
-  "generado": "2026-11-16T13:11:52",
-  "fecha_corte": "2026-11-16",
+  "generado": "2026-11-27T17:52:16",
+  "fecha_corte": "2026-11-27",
   "fuentes": [
    {
     "nombre": "OECE CONOSCE - datos abiertos (convocatorias, adjudicaciones, desiertos, contratos, postores, PAC)",
@@ -26,12 +26,12 @@
      "desiertos_2026"
     ],
     "descargado": [
-     "2026-11-16"
+     "2026-11-27"
     ]
    },
    {
     "nombre": "OECE CONOSCE - sancionados (TCE) e inhabilitados judiciales",
-    "fecha_corte": "2026-10-31"
+    "fecha_corte": "2026-11-14"
    },
    {
     "nombre": "OECE Contrataciones Abiertas (OCDS) - bulk mensual CSV",
@@ -382,18 +382,18 @@
   },
   {
    "anio": 2026,
-   "adjudicado__alimentacion": 4542162.0,
+   "adjudicado__alimentacion": 5072434.5,
    "adjudicado__combustible_comedor": 759030.0,
-   "desierto__alimentacion": 208310.0,
+   "desierto__alimentacion": 647356.25,
    "desierto__combustible_comedor": 0,
-   "items": 14,
-   "items_adjudicados_sin_contrato": 5,
-   "items_contratados": 7,
-   "items_desiertos": 2,
-   "monto_adjudicado": 5301192.0,
-   "monto_desierto": 208310.0,
-   "monto_referencial": 5454606.1,
-   "procesos": 5
+   "items": 21,
+   "items_adjudicados_sin_contrato": 8,
+   "items_contratados": 8,
+   "items_desiertos": 5,
+   "monto_adjudicado": 5831464.5,
+   "monto_desierto": 647356.25,
+   "monto_referencial": 6392751.1,
+   "procesos": 6
   }
  ],
  "resumen_por_categoria": {
@@ -423,9 +423,9 @@
    "monto_desierto": 14866301.95
   },
   "servicio_alimentacion_filiales": {
-   "procesos": 5,
-   "monto_adjudicado": 2184945.0,
-   "monto_desierto": 163208.33
+   "procesos": 6,
+   "monto_adjudicado": 2715217.5,
+   "monto_desierto": 602254.58
   }
  },
  "proveedores": [
@@ -469,7 +469,7 @@
      ]
     }
    ],
-   "participacion_pct": 22.0
+   "participacion_pct": 21.7
   },
   {
    "ruc": "17116738643",
@@ -500,7 +500,7 @@
     "ITEM 5 - CARNE BLANCA"
    ],
    "alertas": null,
-   "participacion_pct": 9.6
+   "participacion_pct": 9.5
   },
   {
    "ruc": "1491326",
@@ -518,7 +518,7 @@
     "EJECUCION DE OBRA: CONSTRUCCION DEL COME"
    ],
    "alertas": null,
-   "participacion_pct": 7.8
+   "participacion_pct": 7.7
   },
   {
    "ruc": "10801746000",
@@ -568,7 +568,7 @@
     "ITEM 1 - ABARROTES"
    ],
    "alertas": null,
-   "participacion_pct": 7.7
+   "participacion_pct": 7.6
   },
   {
    "ruc": "10239463610",
@@ -606,7 +606,7 @@
     "ITEM N° 02: FRUTAS"
    ],
    "alertas": null,
-   "participacion_pct": 7.0
+   "participacion_pct": 6.9
   },
   {
    "ruc": "10238723758",
@@ -787,7 +787,7 @@
     "ATUN EN FILETE EN ACEITE VEGETAL X 170 G"
    ],
    "alertas": null,
-   "participacion_pct": 2.1
+   "participacion_pct": 2.0
   },
   {
    "ruc": "20610058991",
@@ -877,6 +877,27 @@
    "participacion_pct": 1.5
   },
   {
+   "ruc": "10469926694",
+   "nombre": "MONGE ALVAREZ ANA MADELEY",
+   "tipo": "Persona Natural",
+   "items": 5,
+   "monto": 641325.0,
+   "anios": [
+    2025,
+    2026
+   ],
+   "procesos": [
+    "CP SER-SM-1-2025-UNSAAC-1",
+    "CP SER-SM-4-2026-OC-UNSAAC-1",
+    "CP-ABR-2-2025-UNSAAC-1"
+   ],
+   "rubros": [
+    "CONTRATACION DEL SERVICIO DE ATENCION DE"
+   ],
+   "alertas": null,
+   "participacion_pct": 1.3
+  },
+  {
    "ruc": "20420039728",
    "nombre": "CORPORACION TDN S.A.C.",
    "tipo": "Persona Juridica",
@@ -964,6 +985,29 @@
     "ITEM 6 - PAN",
     "PAN",
     "PAN FORTIFICADO"
+   ],
+   "alertas": null,
+   "participacion_pct": 1.0
+  },
+  {
+   "ruc": "10311649715",
+   "nombre": "TELLO PRADO DE BEIZAGA IRMA",
+   "tipo": "Persona Natural",
+   "items": 5,
+   "monto": 472042.5,
+   "anios": [
+    2023,
+    2025,
+    2026
+   ],
+   "procesos": [
+    "AS-SM-18-2023-UNSAAC-1",
+    "CP SER-SM-1-2025-UNSAAC-1",
+    "CP SER-SM-4-2026-OC-UNSAAC-1"
+   ],
+   "rubros": [
+    "CONTRATACION DEL SERVICIO DE ATENCION DE",
+    "SERVICIO DE ATENCION DE ALIMENTACION PAR"
    ],
    "alertas": null,
    "participacion_pct": 1.0
@@ -1096,46 +1140,6 @@
    "rubros": [
     "ACEITE",
     "AZUCAR RUBIA DOMESTICA"
-   ],
-   "alertas": null,
-   "participacion_pct": 0.8
-  },
-  {
-   "ruc": "10311649715",
-   "nombre": "TELLO PRADO DE BEIZAGA IRMA",
-   "tipo": "Persona Natural",
-   "items": 4,
-   "monto": 363795.0,
-   "anios": [
-    2023,
-    2025
-   ],
-   "procesos": [
-    "AS-SM-18-2023-UNSAAC-1",
-    "CP SER-SM-1-2025-UNSAAC-1"
-   ],
-   "rubros": [
-    "CONTRATACION DEL SERVICIO DE ATENCION DE",
-    "SERVICIO DE ATENCION DE ALIMENTACION PAR"
-   ],
-   "alertas": null,
-   "participacion_pct": 0.8
-  },
-  {
-   "ruc": "10469926694",
-   "nombre": "MONGE ALVAREZ ANA MADELEY",
-   "tipo": "Persona Natural",
-   "items": 3,
-   "monto": 363375.0,
-   "anios": [
-    2025
-   ],
-   "procesos": [
-    "CP SER-SM-1-2025-UNSAAC-1",
-    "CP-ABR-2-2025-UNSAAC-1"
-   ],
-   "rubros": [
-    "CONTRATACION DEL SERVICIO DE ATENCION DE"
    ],
    "alertas": null,
    "participacion_pct": 0.8
@@ -1441,6 +1445,24 @@
    "rubros": [
     "CONSERVA DE COCTEL DE FRUTAS X 820G.",
     "CONSERVA DE DURAZNO EN ALMIBAR"
+   ],
+   "alertas": null,
+   "participacion_pct": 0.3
+  },
+  {
+   "ruc": "10245835910",
+   "nombre": "PUENTE DE LA VEGA CARRILLO RUTH",
+   "tipo": "Persona Natural",
+   "items": 1,
+   "monto": 144075.0,
+   "anios": [
+    2026
+   ],
+   "procesos": [
+    "CP SER-SM-4-2026-OC-UNSAAC-1"
+   ],
+   "rubros": [
+    "CONTRATACION DEL SERVICIO DE ATENCION DE"
    ],
    "alertas": null,
    "participacion_pct": 0.3
@@ -2378,14 +2400,41 @@
    "nota": "Puede deberse a actualización del valor estimado/referencial no reflejada en el dataset; verificar en el expediente SEACE."
   },
   {
+   "tipo": "adjudicado_supera_referencial",
+   "nomenclatura": "CP SER-SM-4-2026-OC-UNSAAC-1",
+   "item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA",
+   "monto_referencial": 133875.0,
+   "monto_adjudicado": 144075.0,
+   "exceso_pct": 7.6,
+   "nota": "Puede deberse a actualización del valor estimado/referencial no reflejada en el dataset; verificar en el expediente SEACE."
+  },
+  {
+   "tipo": "adjudicado_supera_referencial",
+   "nomenclatura": "CP SER-SM-4-2026-OC-UNSAAC-1",
+   "item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA",
+   "monto_referencial": 117300.0,
+   "monto_adjudicado": 138975.0,
+   "exceso_pct": 18.5,
+   "nota": "Puede deberse a actualización del valor estimado/referencial no reflejada en el dataset; verificar en el expediente SEACE."
+  },
+  {
+   "tipo": "adjudicado_supera_referencial",
+   "nomenclatura": "CP SER-SM-4-2026-OC-UNSAAC-1",
+   "item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA",
+   "monto_referencial": 117300.0,
+   "monto_adjudicado": 138975.0,
+   "exceso_pct": 18.5,
+   "nota": "Puede deberse a actualización del valor estimado/referencial no reflejada en el dataset; verificar en el expediente SEACE."
+  },
+  {
    "tipo": "concentracion_proveedores_alimentos",
-   "detalle": "Víveres + servicio de alimentación + panetones 2018-2026 (S/ 29,420,478.98 adjudicados): top 6 proveedores",
+   "detalle": "Víveres + servicio de alimentación + panetones 2018-2026 (S/ 29,950,751.48 adjudicados): top 6 proveedores",
    "top": [
     {
      "ruc": "17116738643",
      "nombre": "ESPINOZA ALVAREZ AURELIANO",
      "monto": 4648021.6,
-     "participacion_pct": 15.8,
+     "participacion_pct": 15.5,
      "anios": [
       2019,
       2022,
@@ -2397,7 +2446,7 @@
      "ruc": "10801746000",
      "nombre": "CRUZ SUAREZ JUAN",
      "monto": 3713888.35,
-     "participacion_pct": 12.6,
+     "participacion_pct": 12.4,
      "anios": [
       2018,
       2019,
@@ -2412,7 +2461,7 @@
      "ruc": "10239463610",
      "nombre": "CARDENAS CORDOVA YULLIANA",
      "monto": 3378389.6,
-     "participacion_pct": 11.5,
+     "participacion_pct": 11.3,
      "anios": [
       2021,
       2022,
@@ -2425,7 +2474,7 @@
      "ruc": "10238723758",
      "nombre": "MIRANDA SAMANEZ MARTHA BLANCA",
      "monto": 1499093.6,
-     "participacion_pct": 5.1,
+     "participacion_pct": 5.0,
      "anios": [
       2021,
       2022,
@@ -2437,7 +2486,7 @@
      "ruc": "20509647012",
      "nombre": "GREEN LAND GROUP SOCIEDAD ANONIMA CERRADA - GL GROUP S.A.C.",
      "monto": 1414266.0,
-     "participacion_pct": 4.8,
+     "participacion_pct": 4.7,
      "anios": [
       2019,
       2020,
@@ -2448,7 +2497,7 @@
      "ruc": "20600440242",
      "nombre": "PUNTO FRESH S.R.L.",
      "monto": 1314098.0,
-     "participacion_pct": 4.5,
+     "participacion_pct": 4.4,
      "anios": [
       2018,
       2019
@@ -2475,16 +2524,6 @@
    "detalle": "Todos los ítems figuran NULO en OCDS (no aparece en CONOSCE adjudicaciones/desiertos).",
    "descripcion": "CONTRATACIÓN DE SUMINISTRO DE ALIMENTOS PARA LA ATENCION DEL COMEDOR UNIVERSITARIO PARA LA META 0045 ¿ BRINDAR SERVICIOS DE ALIMENTACION EN UNIVERSIDADES PUBLIC",
    "fuente": "OCDS 2026_08 (ocds-dgv273-seacev3-1239475)"
-  },
-  {
-   "tipo": "proceso_en_curso",
-   "nomenclatura": "CP SER-SM-4-2026-OC-UNSAAC-1",
-   "fecha": "2026-09-30",
-   "estado_items": [
-    "CONVOCADO"
-   ],
-   "descripcion": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LAS FILIALES DE LAS ESCUELAS PROFESIONALES DE LA UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO.",
-   "fuente": "OCDS 2026_09 (ocds-dgv273-seacev3-1254363)"
   },
   {
    "tipo": "proceso_en_curso",
@@ -2928,10 +2967,54 @@
     "fuente_vigencia": "OCDS"
    },
    {
+    "nomenclatura": "CP SER-SM-4-2026-OC-UNSAAC-1",
+    "categoria": "servicio_alimentacion_filiales",
+    "item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIA",
+    "estado": "Adjudicado",
+    "proveedor": "TELLO PRADO DE BEIZAGA IRMA",
+    "monto_adjudicado": 108247.5,
+    "fecha_buenapro": "2026-11-24",
+    "vigencia_fin": null,
+    "fuente_vigencia": null
+   },
+   {
+    "nomenclatura": "CP SER-SM-4-2026-OC-UNSAAC-1",
+    "categoria": "servicio_alimentacion_filiales",
+    "item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIA",
+    "estado": "Adjudicado",
+    "proveedor": "PUENTE DE LA VEGA CARRILLO RUTH",
+    "monto_adjudicado": 144075.0,
+    "fecha_buenapro": "2026-11-24",
+    "vigencia_fin": null,
+    "fuente_vigencia": null
+   },
+   {
+    "nomenclatura": "CP SER-SM-4-2026-OC-UNSAAC-1",
+    "categoria": "servicio_alimentacion_filiales",
+    "item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIA",
+    "estado": "Adjudicado",
+    "proveedor": "MONGE ALVAREZ ANA MADELEY",
+    "monto_adjudicado": 138975.0,
+    "fecha_buenapro": "2026-11-24",
+    "vigencia_fin": null,
+    "fuente_vigencia": null
+   },
+   {
+    "nomenclatura": "CP SER-SM-4-2026-OC-UNSAAC-1",
+    "categoria": "servicio_alimentacion_filiales",
+    "item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIA",
+    "estado": "Adjudicado",
+    "proveedor": "MONGE ALVAREZ ANA MADELEY",
+    "monto_adjudicado": 138975.0,
+    "fecha_buenapro": "2026-11-24",
+    "vigencia_fin": null,
+    "fuente_vigencia": null
+   },
+   {
     "nomenclatura": "SIE-SIE-1-2026-OC-UNSAAC-1",
     "categoria": "viveres_comedor",
     "item": "CONTRATACION DE SUMINISTRO DE ABARROTES",
-    "estado": "Consentido",
+    "estado": "Contratado",
     "proveedor": "INKORY E.I.R.L",
     "monto_adjudicado": 234540.0,
     "fecha_buenapro": "2026-10-26",
@@ -2975,7 +3058,7 @@
     "nomenclatura": "LP-ABR-11-2026-UNSAAC/OC-1",
     "categoria": "navidad_estudiantes",
     "item": "PANETON",
-    "estado": "Adjudicado",
+    "estado": "Consentido",
     "proveedor": "PRODUCTOS SANTIAGO S.A.C",
     "monto_adjudicado": 319000.0,
     "fecha_buenapro": "2026-11-12",
@@ -3557,83 +3640,6 @@
     ],
     "contratos": [],
     "fuente": "OCDS 2026_08 (ocds-dgv273-seacev3-1239475)"
-   },
-   {
-    "codigo_convocatoria": "1254363",
-    "nomenclatura": "CP SER-SM-4-2026-OC-UNSAAC-1",
-    "descripcion": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LAS FILIALES DE LAS ESCUELAS PROFESIONALES DE LA UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO.",
-    "categoria": "servicio_alimentacion_filiales",
-    "relacionado_no_comedor": false,
-    "confianza": "alta",
-    "fecha_publicacion": "2026-09-30",
-    "metodo": "Concurso Público de Servicios",
-    "valor_estimado": 0.0,
-    "plazo_ofertas": [
-     "2026-09-30",
-     "2026-09-30"
-    ],
-    "items": [
-     {
-      "descripcion": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE ING. AGROINDUSTRIAL CANCHIS DE LA UNSAAC.",
-      "estado": "CONVOCADO",
-      "monto": 0.0
-     },
-     {
-      "descripcion": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE ING. AGROPECUARIA ANDAHUAYLAS DE LA UNSAAC.",
-      "estado": "CONVOCADO",
-      "monto": 0.0
-     },
-     {
-      "descripcion": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE MEDICINA VETERINARIA CANCHIS DE LA UNSAAC.",
-      "estado": "CONVOCADO",
-      "monto": 0.0
-     },
-     {
-      "descripcion": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE ING. AGROPECUARIA SANTO TOMAS DE LA UNSAAC.",
-      "estado": "CONVOCADO",
-      "monto": 0.0
-     },
-     {
-      "descripcion": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE ING. FORESTAL PUERTO MALDONADO DE LA UNSAAC.",
-      "estado": "CONVOCADO",
-      "monto": 0.0
-     },
-     {
-      "descripcion": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE OBTETRICIA ANDAHUAYLAS DE LA UNSAAC.",
-      "estado": "CONVOCADO",
-      "monto": 0.0
-     },
-     {
-      "descripcion": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE EDUCACION CANAS DE LA UNSAAC.",
-      "estado": "CONVOCADO",
-      "monto": 0.0
-     }
-    ],
-    "estado_items": [
-     "CONVOCADO"
-    ],
-    "n_postores": "",
-    "postores": null,
-    "documentos": [
-     {
-      "tipo": "Bases Administrativas",
-      "fecha": "2026-09-30",
-      "url": "https://prod1.seace.gob.pe/SeaceWeb-PRO/SdescargarArchivoAlfresco?fileCode=8f2cf828-d557-4507-88d0-2d69c169f088"
-     },
-     {
-      "tipo": "Bases Integradas",
-      "fecha": "2026-11-03",
-      "url": "https://prod1.seace.gob.pe/SeaceWeb-PRO/SdescargarArchivoAlfresco?fileCode=d550eacd-8cd9-4cc3-8372-31b83b2fcc15"
-     },
-     {
-      "tipo": "Pliego de absolución de consultas y observaciones",
-      "fecha": "2026-11-03",
-      "url": "https://prod1.seace.gob.pe/SeaceWeb-PRO/SdescargarArchivoAlfresco?fileCode=3bca54a4-5051-4964-a36f-7c291f6bab4c"
-     }
-    ],
-    "adjudicaciones": [],
-    "contratos": [],
-    "fuente": "OCDS 2026_09 (ocds-dgv273-seacev3-1254363)"
    },
    {
     "codigo_convocatoria": "1254359",
@@ -17594,6 +17600,198 @@
    "url_ficha_seace": null
   },
   {
+   "codigo_convocatoria": "1254363",
+   "nomenclatura": "CP SER-SM-4-2026-OC-UNSAAC-1",
+   "descripcion": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LAS FILIALES DE LAS ESCUELAS PROFESIONALES DE LA UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO.",
+   "objeto": "Servicio",
+   "tipo_proceso": "Concurso Público de Servicios",
+   "fecha_convocatoria": "2026-09-30",
+   "monto_referencial_proceso": 938145.0,
+   "sistema": "Precios unitarios",
+   "categoria": "servicio_alimentacion_filiales",
+   "confianza": "alta",
+   "motivo_clasificacion": "servicio de alimentación (raciones/concesión) para estudiantes de filiales",
+   "items": [
+    {
+     "n_item": "1",
+     "descripcion_item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE ING. AGROPECUARIA ANDAHUAYLAS DE LA UNSAAC.",
+     "estado": "Desierto",
+     "cantidad": null,
+     "unidad": "Unidad",
+     "monto_referencial": 130623.75,
+     "monto_adjudicado": null,
+     "ruc_proveedor": null,
+     "proveedor": null,
+     "tipo_proveedor": null,
+     "fecha_buenapro": null,
+     "fecha_consentimiento": null,
+     "postores": null,
+     "n_postores": null,
+     "contratos": null,
+     "alertas_proveedor": null
+    },
+    {
+     "n_item": "2",
+     "descripcion_item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE OBTETRICIA ANDAHUAYLAS DE LA UNSAAC.",
+     "estado": "Adjudicado",
+     "cantidad": 12750.0,
+     "unidad": "Unidad",
+     "monto_referencial": 130623.75,
+     "monto_adjudicado": 108247.5,
+     "ruc_proveedor": "10311649715",
+     "proveedor": "TELLO PRADO DE BEIZAGA IRMA",
+     "tipo_proveedor": "Persona Natural",
+     "fecha_buenapro": "2026-11-24",
+     "fecha_consentimiento": "2026-12-05",
+     "postores": null,
+     "n_postores": null,
+     "contratos": null,
+     "contratos_ocds": null,
+     "alertas_proveedor": null
+    },
+    {
+     "n_item": "3",
+     "descripcion_item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE EDUCACION CANAS DE LA UNSAAC.",
+     "estado": "Adjudicado",
+     "cantidad": 12750.0,
+     "unidad": "Unidad",
+     "monto_referencial": 133875.0,
+     "monto_adjudicado": 144075.0,
+     "ruc_proveedor": "10245835910",
+     "proveedor": "PUENTE DE LA VEGA CARRILLO RUTH",
+     "tipo_proveedor": "Persona Natural",
+     "fecha_buenapro": "2026-11-24",
+     "fecha_consentimiento": "2026-12-05",
+     "postores": null,
+     "n_postores": null,
+     "contratos": null,
+     "contratos_ocds": null,
+     "alertas_proveedor": null
+    },
+    {
+     "n_item": "4",
+     "descripcion_item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE ING. FORESTAL PUERTO MALDONADO DE LA UNSAAC.",
+     "estado": "Desierto",
+     "cantidad": null,
+     "unidad": "Unidad",
+     "monto_referencial": 164985.0,
+     "monto_adjudicado": null,
+     "ruc_proveedor": null,
+     "proveedor": null,
+     "tipo_proveedor": null,
+     "fecha_buenapro": null,
+     "fecha_consentimiento": null,
+     "postores": null,
+     "n_postores": null,
+     "contratos": null,
+     "alertas_proveedor": null
+    },
+    {
+     "n_item": "5",
+     "descripcion_item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE ING. AGROPECUARIA SANTO TOMAS DE LA UNSAAC.",
+     "estado": "Desierto",
+     "cantidad": null,
+     "unidad": "Unidad",
+     "monto_referencial": 143437.5,
+     "monto_adjudicado": null,
+     "ruc_proveedor": null,
+     "proveedor": null,
+     "tipo_proveedor": null,
+     "fecha_buenapro": null,
+     "fecha_consentimiento": null,
+     "postores": null,
+     "n_postores": null,
+     "contratos": null,
+     "alertas_proveedor": null
+    },
+    {
+     "n_item": "6",
+     "descripcion_item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE ING. AGROINDUSTRIAL CANCHIS DE LA UNSAAC.",
+     "estado": "Adjudicado",
+     "cantidad": 12750.0,
+     "unidad": "Unidad",
+     "monto_referencial": 117300.0,
+     "monto_adjudicado": 138975.0,
+     "ruc_proveedor": "10469926694",
+     "proveedor": "MONGE ALVAREZ ANA MADELEY",
+     "tipo_proveedor": "Persona Natural",
+     "fecha_buenapro": "2026-11-24",
+     "fecha_consentimiento": "2026-12-05",
+     "postores": null,
+     "n_postores": null,
+     "contratos": null,
+     "contratos_ocds": null,
+     "alertas_proveedor": null
+    },
+    {
+     "n_item": "7",
+     "descripcion_item": "CONTRATACIÓN DEL SERVICIO DE ATENCIÓN DE ALIMENTACIÓN PARA LOS ESTUDIANTES DE LA ESCUELA PROFESIONAL DE MEDICINA VETERINARIA CANCHIS DE LA UNSAAC.",
+     "estado": "Adjudicado",
+     "cantidad": 12750.0,
+     "unidad": "Unidad",
+     "monto_referencial": 117300.0,
+     "monto_adjudicado": 138975.0,
+     "ruc_proveedor": "10469926694",
+     "proveedor": "MONGE ALVAREZ ANA MADELEY",
+     "tipo_proveedor": "Persona Natural",
+     "fecha_buenapro": "2026-11-24",
+     "fecha_consentimiento": "2026-12-05",
+     "postores": null,
+     "n_postores": null,
+     "contratos": null,
+     "contratos_ocds": null,
+     "alertas_proveedor": null
+    }
+   ],
+   "estado": "parcialmente desierto",
+   "anio": 2026,
+   "familia": "CP SER-SM-4-2026-OC-UNSAAC",
+   "n_convocatoria": 1,
+   "monto_referencial_items": 938145.0,
+   "monto_adjudicado": 530272.5,
+   "monto_desierto": 439046.25,
+   "proveedores": [
+    "MONGE ALVAREZ ANA MADELEY (10469926694)",
+    "PUENTE DE LA VEGA CARRILLO RUTH (10245835910)",
+    "TELLO PRADO DE BEIZAGA IRMA (10311649715)"
+   ],
+   "vigencia_fin_max": null,
+   "vigencia_fin_fuente": null,
+   "ocds": {
+    "ocid": "ocds-dgv273-seacev3-1254363",
+    "mes_archivo": "2026_09",
+    "fecha_publicacion": "2026-09-30",
+    "plazo_ofertas": [
+     "2026-09-30",
+     "2026-09-30"
+    ],
+    "n_postores": "",
+    "documentos": [
+     {
+      "tipo": "Bases Administrativas",
+      "fecha": "2026-09-30",
+      "url": "https://prod1.seace.gob.pe/SeaceWeb-PRO/SdescargarArchivoAlfresco?fileCode=8f2cf828-d557-4507-88d0-2d69c169f088"
+     },
+     {
+      "tipo": "Bases Integradas",
+      "fecha": "2026-11-03",
+      "url": "https://prod1.seace.gob.pe/SeaceWeb-PRO/SdescargarArchivoAlfresco?fileCode=d550eacd-8cd9-4cc3-8372-31b83b2fcc15"
+     },
+     {
+      "tipo": "Pliego de absolución de consultas y observaciones",
+      "fecha": "2026-11-03",
+      "url": "https://prod1.seace.gob.pe/SeaceWeb-PRO/SdescargarArchivoAlfresco?fileCode=3bca54a4-5051-4964-a36f-7c291f6bab4c"
+     }
+    ]
+   },
+   "fuente": [
+    "CONOSCE adjudicaciones_2026 (XLSX portal, fresco)",
+    "CONOSCE desiertos_2026 (XLSX portal, fresco)",
+    "OCDS 2026_09"
+   ],
+   "url_ficha_seace": null
+  },
+  {
    "codigo_convocatoria": "1256546",
    "nomenclatura": "SIE-SIE-1-2026-OC-UNSAAC-1",
    "descripcion": "CONTRATACIÓN DE SUMINISTRO DE ALIMENTOS PARA LA ATENCION DEL COMEDOR UNIVERSITARIO PARA LA META 0045 ¿ BRINDAR SERVICIOS DE ALIMENTACION EN UNIVERSIDADES PUBLICAS ¿ UNSAAC",
@@ -17610,7 +17808,7 @@
     {
      "n_item": "1",
      "descripcion_item": "CONTRATACION DE SUMINISTRO DE ABARROTES",
-     "estado": "Consentido",
+     "estado": "Contratado",
      "cantidad": 1.0,
      "unidad": "Unidad",
      "monto_referencial": 383825.0,
@@ -17936,7 +18134,7 @@
     {
      "n_item": "1",
      "descripcion_item": "PANETON",
-     "estado": "Adjudicado",
+     "estado": "Consentido",
      "cantidad": 20000.0,
      "unidad": "Unidad",
      "monto_referencial": 330000.0,
@@ -20460,7 +20658,7 @@
     {
      "n_item": "1",
      "descripcion_item": "CONTRATACION PARA LA ADQUISICION DE CONSUMO DE ALIMENTOS MEDIANTE TARJETAS FISICAS Y/O VIRTUALES CON RED DE ESTABLECIMIENTOS AFIALIADOS, DESTINADOS AL PERSONAL DOCENTE Y ADMINISTRATIVO DE LA UNSAAC",
-     "estado": "Consentido",
+     "estado": "Contratado",
      "cantidad": 1.0,
      "unidad": "Unidad",
      "monto_referencial": 3125850.0,
@@ -20482,7 +20680,7 @@
      "alertas_proveedor": null
     }
    ],
-   "estado": "adjudicado (buena pro, sin contrato registrado)",
+   "estado": "contratado",
    "anio": 2026,
    "familia": "LP-SM-6-2026-UNSAAC/OC",
    "n_convocatoria": 1,
@@ -20609,7 +20807,7 @@
     {
      "n_item": "1",
      "descripcion_item": "CONTRATACION PARA LA ADQUISICION DE PAVO CONGELADO PARA EL PERSONAL DOCENTE Y ADMINISTRATIVO DE LA UNSAAC.",
-     "estado": "Consentido",
+     "estado": "Contratado",
      "cantidad": 1451.0,
      "unidad": "Unidad",
      "monto_referencial": 182856.0,
@@ -20635,7 +20833,7 @@
      "alertas_proveedor": null
     }
    ],
-   "estado": "adjudicado (buena pro, sin contrato registrado)",
+   "estado": "contratado",
    "anio": 2026,
    "familia": "LP-ABR-17-2026-OC-UNSAAC",
    "n_convocatoria": 2,

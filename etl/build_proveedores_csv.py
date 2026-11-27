@@ -18,10 +18,19 @@ def tp(ruc, tipo_seace):
         return 'empresa'
     return 'natural' if str(ruc)[:2] in ('10', '15', '17') else 'empresa'
 
-rows = []
+# XLSX recién descargados del portal CONOSCE (build_comedor_contratos.py --fetch-conosce AAAA) reemplazan al CSV.gz de ese año
+FRESH = os.environ.get('CONOSCE_FRESH', os.path.expanduser('~/.cache/observatorio-unsaac/conosce-xlsx'))
+sys.path.insert(0, HERE)
+rows = []; fuentes = {}
 for y in YEARS:
-    with gzip.open(f'{D}/adjudicaciones_{y}.csv.gz', 'rt', encoding='utf-8') as f:
-        rows += [r for r in csv.DictReader(f) if r['entidad_ruc'] == RUC_ENT and r['codigo_entidad'] == CODIGO]
+    fx = os.path.join(FRESH, f'adjudicaciones_{y}.xlsx')
+    if os.path.exists(fx):
+        from build_comedor_contratos import read_xlsx
+        it = ({**r, 'anio': str(y)} for r in read_xlsx(fx)); fuentes[y] = 'xlsx ' + __import__('datetime').date.fromtimestamp(os.path.getmtime(fx)).isoformat()
+    else:
+        it = csv.DictReader(gzip.open(f'{D}/adjudicaciones_{y}.csv.gz', 'rt', encoding='utf-8')); fuentes[y] = 'csv.gz'
+    rows += [r for r in it if r['entidad_ruc'] == RUC_ENT and r['codigo_entidad'] == CODIGO]
+print('fuentes por año:', fuentes)
 
 agg = {}
 for r in rows:
@@ -50,9 +59,9 @@ for r in rows:
     por_anio[r['anio']] = round(por_anio.get(r['anio'], 0) + float(r['monto_adjudicado_item'] or 0), 2)
 
 meta = dict(prev['_meta'])
-meta.update({'periodo': '2023-2026', 'extraido': CORTE,
+meta.update({'periodo': '2023-2026', 'extraido': CORTE, 'fuentes_por_anio': {str(k): v for k, v in fuentes.items()},
   'nota': meta['nota'].replace('CONOSCE_ADJUDICACIONES{2023,2024,2025}_0.xlsx',
-          'CONOSCE_ADJUDICACIONES{2023,2024,2025,2026}_0.xlsx (versiones regeneradas por OECE al 2/3-nov-2026; 2026 parcial: buenas pro otorgadas hasta esa fecha)')
+          'CONOSCE_ADJUDICACIONES{2023,2024,2025,2026}_0.xlsx (2026 parcial: buenas pro otorgadas hasta la fecha de descarga)')
           .replace("'monto' = suma de monto_adjudicado_item_soles", "'monto' = suma de monto_adjudicado_item")})
 out = {'_meta': meta,
        'totales': {'monto_total': round(sum(p['monto'] for p in provs), 2), 'n_proveedores': len(provs),
