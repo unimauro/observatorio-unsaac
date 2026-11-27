@@ -1,15 +1,660 @@
 {
- "_meta": {
-  "titulo": "Autoridades y jefes de oficina — UNSAAC",
-  "corte": "2026-11-27",
-  "nota": "Versión inicial: solo cargos verificados con resolución publicada o con el PAP 2026 nominal. Se completará con directores y decanos.",
-  "fuentes_generales": ["https://busquedas.elperuano.pe", "https://www.gob.pe/institucion/unsaac/informes-publicaciones/8014341-presupuesto-analitico-de-personal-pap-2026-unsaac"]
- },
- "autoridades": [
-  {"cargo": "Rector", "grupo": "Alta dirección", "nombre": "Eleazar Crucinta Ugarte", "desde": null, "norma": null, "fuente_url": "https://www.gob.pe/institucion/unsaac/informes-publicaciones/8014341-presupuesto-analitico-de-personal-pap-2026-unsaac", "fuente": "PAP 2026 nominal (R-500-2026-UNSAAC)", "confianza": "media", "en_planilla": {"cargo": "RECTOR", "dependencia": "UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO"}, "nota": "Figura como Rector en el PAP 2026."},
-  {"cargo": "Vicerrectora Académica", "grupo": "Alta dirección", "nombre": "Paulina Taco Llave", "desde": null, "norma": null, "fuente_url": "https://www.gob.pe/institucion/unsaac/informes-publicaciones/8014341-presupuesto-analitico-de-personal-pap-2026-unsaac", "fuente": "PAP 2026 nominal (R-500-2026-UNSAAC)", "confianza": "media", "en_planilla": {"cargo": "VICERECTOR ACADEMICO", "dependencia": "UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO"}, "nota": "Figura como Vicerrector Académico en el PAP 2026."},
-  {"cargo": "Vicerrector de Investigación", "grupo": "Alta dirección", "nombre": "Leoncio Roberto Acurio Canal", "desde": null, "norma": null, "fuente_url": "https://www.gob.pe/institucion/unsaac/informes-publicaciones/8014341-presupuesto-analitico-de-personal-pap-2026-unsaac", "fuente": "PAP 2026 nominal (R-500-2026-UNSAAC)", "confianza": "media", "en_planilla": {"cargo": "VICERECTOR DE INVESTIGACION", "dependencia": "VICERECTORADO DE INVESTIGACION"}, "nota": "Figura como Vicerrector de Investigación en el PAP 2026."},
-  {"cargo": "Jefe del Órgano de Control Institucional (OCI)", "grupo": "Control y defensoría", "nombre": "Steve Raysso Figueroa Espinoza", "desde": "2024-05-09", "norma": "Resolución de Contraloría N° 234-2024-CG", "fuente_url": "https://busquedas.elperuano.pe/dispositivo/NL/2286516-1", "fuente": "El Peruano, 08-may-2024", "confianza": "media", "en_planilla": null, "nota": "Designado por la Contraloría (no por la universidad; Ley 30742) en reemplazo de Eyner León Ccana. Periodo de 3 años (hasta ~may-2027). No aparece en el PAP porque lo paga la Contraloría. No se halló resolución posterior que lo cambie, pero no está confirmado a nov-2026."},
-  {"cargo": "Defensora Universitaria", "grupo": "Control y defensoría", "nombre": "Kelma Ruth Mayhua Curo", "desde": null, "norma": "Resolución N° CU-456-2026-UNSAAC (13-ago-2026)", "fuente_url": "https://busquedas.elperuano.pe/dispositivo/NL/2547285-1", "fuente": "El Peruano", "confianza": "alta", "en_planilla": {"cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO", "dependencia": "FACULTAD DE CIENCIAS ADM. CONTAB. ECONOM. Y TURISMO"}, "nota": "La resolución la nombra como Defensora Universitaria al autorizar su viaje al encuentro de la Red Iberoamericana de Defensores Universitarios (Braga, set-2026)."}
- ]
+  "_meta": {
+    "titulo": "Directorio de autoridades y funcionarios de la UNSAAC (gestión 2026-2031)",
+    "corte": "2026-11-27",
+    "nota": "Cada entrada cita al menos una fuente. Confianza 'alta' = resolución oficial o página oficial de 2025-2026; 'media' = página web oficial sin fecha, noticia o solo planilla; 'baja' = no verificado. La planilla PAP 2026 (data/planilla-unsaac.json) refleja la gestión anterior al 30-mar-2026: lista a Eleazar Crucinta como Rector, Paulina Taco Llave como VRAC, Leoncio Acurio como VRIN, Olga Morales Pareja como DIGA, etc. Por eso, para autoridades y funcionarios se dio prioridad a las resoluciones de 2026. 'en_planilla' muestra el cargo y la dependencia de esa persona en la PAP, que normalmente es su plaza docente o administrativa de origen. Los textos de R-470-2026 y CU-166-2026 se leyeron por OCR de PDFs escaneados.",
+    "fuentes_generales": [
+      "https://www.unsaac.edu.pe/quienes-somos-3/",
+      "https://www.gob.pe/institucion/unsaac/normas-legales",
+      "https://busquedas.elperuano.pe/",
+      "https://radiolasoberana.com/2026/03/28/en-la-unsaac-juramentan-las-nuevas-autoridades-electas/",
+      "https://www.transparencia.gob.pe/enlaces/pte_transparencia_enlaces.aspx?id_entidad=10443",
+      "https://transparencia.unsaac.edu.pe/",
+      "data/planilla-unsaac.json (PAP 2026)"
+    ]
+  },
+  "autoridades": [
+    {
+      "cargo": "Rector",
+      "grupo": "Alta dirección",
+      "nombre": "LAURO ENCISO RODAS",
+      "desde": null,
+      "norma": "Res. 03-2026-CEU-UNSAAC (14-ene-2026; rectificada por CU-181-2026-UNSAAC)",
+      "fuente_url": "https://www.unsaac.edu.pe/quienes-somos-3/",
+      "fuente": "Portal UNSAAC – Autoridades (resolución de designación)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE INGENIERIA ELECTRICA INFOR. Y MECANICA"
+      },
+      "nota": "Electo en enero de 2026 para el periodo 2026-2031, juramentó el 27-mar-2026 y asumió al terminar la gestión de Eleazar Crucinta Ugarte (30-mar-2026). Firma como Rector las resoluciones CU publicadas en El Peruano de abril a octubre de 2026 (p. ej., CU-546-2026, publicada el 29-oct-2026). La PAP 2026 todavía lista a CRUCINTA UGARTE, ELEAZAR como RECTOR; ese dato es anterior al cambio de gestión.",
+      "fuentes_adicionales": [
+        "https://radiolasoberana.com/2026/03/28/en-la-unsaac-juramentan-las-nuevas-autoridades-electas/",
+        "https://www.transparencia.gob.pe/enlaces/pte_transparencia_enlaces.aspx?id_entidad=10443",
+        "https://busquedas.elperuano.pe/dispositivo/NL/2561804-1",
+        "https://larepublica.pe/sociedad/2026/01/09/cusco-lauro-enciso-rodas-gana-la-eleccion-y-asumira-el-rectorado-de-la-unsaac-desde-marzo-523179"
+      ]
+    },
+    {
+      "cargo": "Vicerrector Académico",
+      "grupo": "Alta dirección",
+      "nombre": "ALEJANDRO TTITO TTICA",
+      "desde": null,
+      "norma": "Res. 03-2026-CEU-UNSAAC",
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8802462-r-1800-2026-unsaac",
+      "fuente": "R-1800-2026-UNSAAC (26-oct-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE CIENCIAS"
+      },
+      "nota": "Encargado de las funciones de Rector en varias fechas (R-1759-2026, oct-2026). La PAP 2026 lista a TACO LLAVE, PAULINA como VICERECTOR ACADEMICO (gestión anterior). Algunas notas de prensa escriben 'Tito Ticona'; el portal oficial y las resoluciones usan 'Ttito Ttica'.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/",
+        "https://radiolasoberana.com/2026/03/28/en-la-unsaac-juramentan-las-nuevas-autoridades-electas/",
+        "https://www.gob.pe/institucion/unsaac/normas-legales/8795033-r-1759-2026-unsaac"
+      ]
+    },
+    {
+      "cargo": "Vicerrector de Investigación",
+      "grupo": "Alta dirección",
+      "nombre": "FELIX HURTADO HUAMAN",
+      "desde": null,
+      "norma": "Res. 03-2026-CEU-UNSAAC",
+      "fuente_url": "https://www.unsaac.edu.pe/vicerrectorado-investigacion/",
+      "fuente": "Portal UNSAAC – Vicerrectorado de Investigación",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE CIENCIAS AGRARIAS"
+      },
+      "nota": "Juramentó el 27-mar-2026. La PAP 2026 lista a ACURIO CANAL, LEONCIO ROBERTO como VICERECTOR DE INVESTIGACION (gestión anterior).",
+      "fuentes_adicionales": [
+        "https://radiolasoberana.com/2026/03/28/en-la-unsaac-juramentan-las-nuevas-autoridades-electas/"
+      ]
+    },
+    {
+      "cargo": "Director General de la Escuela de Posgrado",
+      "grupo": "Alta dirección",
+      "nombre": "LEONCIO SOLIS QUISPE",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.unsaac.edu.pe/quienes-somos-3/",
+      "fuente": "Portal UNSAAC – Asamblea Universitaria / Autoridades",
+      "confianza": "media",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE CIENCIAS"
+      },
+      "nota": "Juramentó junto con las autoridades electas el 27-mar-2026 (Radio La Soberana). Diario El Tiempo nombró por error a José Francisco Serrano Flores en este cargo; Serrano es Decano de Ingeniería Civil. La PAP 2026 lista a SANTISTEBAN FLORES, INDALECIO como DIRECTOR DE ESCUELA DE POSTGRADO (gestión anterior). No se encontró la resolución de proclamación en una norma de 2026.",
+      "fuentes_adicionales": [
+        "https://radiolasoberana.com/2026/03/28/en-la-unsaac-juramentan-las-nuevas-autoridades-electas/"
+      ]
+    },
+    {
+      "cargo": "Secretaria General (e)",
+      "grupo": "Alta dirección",
+      "nombre": "MIRIAM CAJIGAS CHAVEZ",
+      "desde": "2026-04-01",
+      "norma": "Res. CU-128-2026-UNSAAC (encargo de puesto; precisado por R-680-2026-UNSAAC)",
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8802462-r-1800-2026-unsaac",
+      "fuente": "R-1800-2026-UNSAAC (26-oct-2026): 'Secretaria General (e)'",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "ESPECIALISTA ADMINISTRATIVO III",
+        "dependencia": "UNIDAD DE ESTADISTICA"
+      },
+      "nota": "Ocupa el cargo por encargo, no por nombramiento con terna. Antes lo ejercía la Abog. María Myluska Villagarcía Zereceda (R-1305-2026 la llama 'ex Secretaria General').",
+      "fuentes_adicionales": [
+        "https://www.gob.pe/institucion/unsaac/normas-legales/8194701-r-680-2026-unsaac"
+      ]
+    },
+    {
+      "cargo": "Jefe del Órgano de Control Institucional (OCI 0223)",
+      "grupo": "Control y defensoría",
+      "nombre": "STEVE RAYSSO FIGUEROA ESPINOZA",
+      "desde": "2024-05-07",
+      "norma": "Res. de Contraloría N° 234-2024-CG",
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8712468-r-1605-2026-unsaac",
+      "fuente": "R-1605-2026-UNSAAC (22-sep-2026): toma conocimiento de vacaciones del jefe del OCI",
+      "confianza": "alta",
+      "en_planilla": null,
+      "nota": "Lo designa la Contraloría (Ley 30742) por 3 años, hasta aprox. mayo de 2027. Sigue en funciones: la R-1605-2026-UNSAAC (22-sep-2026) lo nombra jefe del OCI y registra que la CPC Karen Julia Castillo Pérez lo reemplazó del 14 al 16-sep-2026. No figura en la planilla UNSAAC porque es personal de la Contraloría.",
+      "fuentes_adicionales": [
+        "https://busquedas.elperuano.pe/dispositivo/NL/2286516-1"
+      ]
+    },
+    {
+      "cargo": "Defensora Universitaria",
+      "grupo": "Control y defensoría",
+      "nombre": "KELMA RUTH MAYHUA CURO",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://busquedas.elperuano.pe/dispositivo/NL/2547285-1",
+      "fuente": "Res. CU-456-2026-UNSAAC (13-ago-2026), El Peruano",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
+        "dependencia": "FACULTAD DE CIENCIAS ADM. CONTAB. ECONOM. Y TURISMO"
+      },
+      "nota": "Juramentó con las nuevas autoridades el 27-mar-2026. Es Profesora Principal TC.",
+      "fuentes_adicionales": [
+        "https://radiolasoberana.com/2026/03/28/en-la-unsaac-juramentan-las-nuevas-autoridades-electas/"
+      ]
+    },
+    {
+      "cargo": "Directora General de Administración",
+      "grupo": "Administración",
+      "nombre": "ZAIDA PACHECO FARFAN",
+      "desde": "2026-06-22",
+      "norma": "Res. CU-310-2026-UNSAAC (modificada por CU-451-2026-UNSAAC)",
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8307692-cu-310-2026-unsaac",
+      "fuente": "CU-310-2026-UNSAAC (22-jun-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "CONTADOR IV",
+        "dependencia": "UNIDAD DE OBRAS"
+      },
+      "nota": "Sucedió a Mgt. Gustavo Gabriel Vargas Castillo, cuya renuncia se aceptó desde el 01-jun-2026. La PAP 2026 lista a MORALES PAREJA, OLGA MARITZA como DIRECTOR GENERAL DE ADMINISTRACION (antes de 2026). Aparece como DIGA en R-1768-2026 (21-oct-2026).",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/direccion-general-de-administracion/",
+        "https://www.gob.pe/institucion/unsaac/normas-legales/8799390-r-1768-2026-unsaac"
+      ]
+    },
+    {
+      "cargo": "Jefa (e) de la Oficina de Planeamiento y Presupuesto",
+      "grupo": "Administración",
+      "nombre": "ZULMA VILLAFUERTE GAMARRA",
+      "desde": "2026-11-06",
+      "norma": "Res. CU-701-2026-UNSAAC (encargo)",
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8816245-cu-701-2026-unsaac",
+      "fuente": "CU-701-2026-UNSAAC (5-nov-2026)",
+      "confianza": "alta",
+      "en_planilla": null,
+      "nota": "Es servidora CAS, encargada desde el 06-nov-2026, y sucede a la Mgt. Mercedes Pinto Castillo (encargada por CU-129-2026). No figura en la PAP 2026 por ser CAS. El Jefe (e) de la Unidad de Planeamiento y Presupuesto, órgano subordinado, es el CPC Washington Raimar Pacheco Puma desde el 11-sep-2026 (R-1463-2026); la PAP lo lista como JEFE DE UNIDAD DE PRESUPUESTO.",
+      "fuentes_adicionales": [
+        "https://www.gob.pe/institucion/unsaac/normas-legales/8689758-r-1463-2026-unsaac"
+      ]
+    },
+    {
+      "cargo": "Jefe (e) de la Oficina de Asesoría Jurídica",
+      "grupo": "Administración",
+      "nombre": "OSCAR RAVELO ALFEREZ",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8628656-r-1579-2026-unsaac",
+      "fuente": "R-1579-2026-UNSAAC (17-sep-2026); R-1800-2026 (26-oct-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "ABOGADO/A IV",
+        "dependencia": "DIRECCION DE ASESORIA JURIDICA"
+      },
+      "nota": "Las resoluciones de 2026 lo nombran 'jefe (e)' y 'jefe' (R-635-2026, 11-may-2026). No se encontró la resolución de encargo. La PAP 2026 lista a FERNANDEZ TTITO, ALFREDO como DIRECTOR DE ASESORIA JURIDICA (gestión anterior).",
+      "fuentes_adicionales": [
+        "https://www.gob.pe/institucion/unsaac/normas-legales/8802462-r-1800-2026-unsaac",
+        "https://www.unsaac.edu.pe/asesoria-juridica/"
+      ]
+    },
+    {
+      "cargo": "Jefa de la Unidad de Recursos Humanos (Talento Humano)",
+      "grupo": "Administración",
+      "nombre": "SHIRLEY RUTH VELAZQUE ROJAS",
+      "desde": "2026-04-06",
+      "norma": "Res. R-470-2026-UNSAAC (personal de confianza, RECAS)",
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8215985-r-470-20216-unsaac",
+      "fuente": "R-470-2026-UNSAAC (6-abr-2026; texto leído por OCR del PDF escaneado)",
+      "confianza": "alta",
+      "en_planilla": null,
+      "nota": "La resolución escribe 'Velazque Rojas' y el portal web 'Velasquez Rojas'. Sucede a la Lic. Miriam Roxana Siancas Valdarrago, que la PAP 2026 todavía lista como 'JEFE DE UNIDAD'. No figura en la PAP 2026 por ser personal de confianza CAS.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/unidad-de-recursos-humanos/"
+      ]
+    },
+    {
+      "cargo": "Jefa de la Unidad de Abastecimiento (Logística)",
+      "grupo": "Administración",
+      "nombre": "EVELYN PALOMINO QUISPE",
+      "desde": "2026-04-06",
+      "norma": "Res. R-470-2026-UNSAAC (personal de confianza, RECAS)",
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8215985-r-470-20216-unsaac",
+      "fuente": "R-470-2026-UNSAAC; R-1343-2026-UNSAAC (25-ago-2026)",
+      "confianza": "alta",
+      "en_planilla": null,
+      "nota": "La PAP 2026 lista a ACURIO MOLDIZ, GONZALO como JEFE DE UNIDAD de la Unidad de Logística (gestión anterior). No figura en la PAP 2026 por ser CAS.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/unidad-de-logistica/"
+      ]
+    },
+    {
+      "cargo": "Director de Bienestar Universitario (incluye Unidad de Comedor Universitario)",
+      "grupo": "Administración",
+      "nombre": "ROGER VENERO GIBAJA",
+      "desde": null,
+      "norma": "Res. R-616-2026-UNSAAC (5-may-2026)",
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8242978-r-616-2026-unsaac",
+      "fuente": "R-616-2026-UNSAAC; R-1439-2026-UNSAAC (8-sep-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE CIENCIAS ADM. CONTAB. ECONOM. Y TURISMO"
+      },
+      "nota": "Sucede a la Dra. Roxana Julia Abarca Arrambide, cuya renuncia se aceptó desde el 29-abr-2026. No se encontró el nombre del jefe de la Unidad de Comedor Universitario (ver la entrada siguiente).",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/bienestar-universitario/",
+        "https://www.gob.pe/institucion/unsaac/normas-legales/8688997-r-1439-2026-unsaac"
+      ]
+    },
+    {
+      "cargo": "Jefe de la Unidad de Comedor Universitario",
+      "grupo": "Administración",
+      "nombre": null,
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.unsaac.edu.pe/bienestar-universitario/",
+      "fuente": "Portal UNSAAC – Bienestar Universitario",
+      "confianza": "baja",
+      "en_planilla": null,
+      "nota": "No se encontró. Se revisaron: la página de Bienestar (no nombra al jefe de la unidad), las normas gob.pe 2026 con el término 'Comedor' (solo contratos y racionamiento), la planilla de racionamiento R-1779-2026 por OCR (lista personas por dependencia, sin cargo) y búsqueda web."
+    },
+    {
+      "cargo": "Jefa de la Oficina de Comunicaciones e Imagen Institucional",
+      "grupo": "Administración",
+      "nombre": "JULISSA ACOSTA LUNA",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8628656-r-1579-2026-unsaac",
+      "fuente": "R-1579-2026-UNSAAC (17-sep-2026)",
+      "confianza": "alta",
+      "en_planilla": null,
+      "nota": "No se encontró la resolución de designación y no figura en la PAP 2026 (probablemente CAS o de confianza)."
+    },
+    {
+      "cargo": "Director del Directorio de Admisión",
+      "grupo": "Académico",
+      "nombre": "DENNIS IVAN CANDIA OVIEDO",
+      "desde": "2026-04-16",
+      "norma": "Res. CU-166-2026-UNSAAC (periodo de 2 años)",
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8875639-cu-166-2026-unsaac",
+      "fuente": "CU-166-2026-UNSAAC (17-abr-2026; texto leído por OCR del PDF)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
+        "dependencia": "FACULTAD DE INGENIERIA ELECTRICA INFOR. Y MECANICA"
+      },
+      "nota": "Coordinador Académico: Dr. Cleto de la Torre Dueñas; Coordinador de Administración y Tarjetas: Mgt. Guido Vicente Huamán Miranda. Sucede al directorio del Dr. Domingo Gonzales Gallegos."
+    },
+    {
+      "cargo": "Responsable de acceso a la información pública (Ley 27806)",
+      "grupo": "Administración",
+      "nombre": "JUBER JERSSON SERRANO CERVANTES",
+      "desde": "2026-04-30",
+      "norma": "Res. R-603-2026-UNSAAC",
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8082316-r-603-2026-unsaac",
+      "fuente": "R-603-2026-UNSAAC (29-abr-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "TECNICO ADMINISTRATIVO III",
+        "dependencia": "UNIDAD DE TALENTO HUMANO"
+      },
+      "nota": "Es además Jefe de la Unidad de Red de Comunicaciones.",
+      "fuentes_adicionales": [
+        "https://transparencia.unsaac.edu.pe/"
+      ]
+    },
+    {
+      "cargo": "Presidente del Comité Electoral Universitario 2026",
+      "grupo": "Órganos electos",
+      "nombre": "BENJAMIN ZAPATA ECHEGARAY",
+      "desde": null,
+      "norma": "Res. AU-03-2026-UNSAAC (constitución); R-929-2026-UNSAAC (3-jul-2026, junta directiva)",
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8389352-r-929-2026-unsaac",
+      "fuente": "R-929-2026-UNSAAC",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE CIENCIAS AGRARIAS"
+      },
+      "nota": "Comité constituido para elegir a los representantes docentes ante la Asamblea Universitaria. Vicepresidente: Dr. Julio Lucas Warthon Ascarza. Secretario: Ing. Andrés Corsino Gómez Noblega, elegido el 16-sep-2026 tras la renuncia de Waldo Valenzuela Zea (R-1658-2026).",
+      "fuentes_adicionales": [
+        "https://www.gob.pe/institucion/unsaac/normas-legales/8717421-r-1658-2026-unsaac",
+        "https://www.gob.pe/institucion/unsaac/normas-legales/8338617-au-03-2026-unsaac"
+      ]
+    },
+    {
+      "cargo": "Presidente del Tribunal de Honor Universitario",
+      "grupo": "Órganos electos",
+      "nombre": null,
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/",
+      "fuente": "gob.pe normas legales UNSAAC",
+      "confianza": "baja",
+      "en_planilla": null,
+      "nota": "No se encontró. Las búsquedas de 'Tribunal de Honor' en las normas UNSAAC de 2026 (gob.pe) solo devuelven resoluciones de la Comisión y el Tribunal Disciplinario para Casos de Hostigamiento Sexual. La búsqueda web tampoco dio resultados. La PAP 2026 no tiene cargos de Tribunal de Honor."
+    },
+    {
+      "cargo": "Decano de la Facultad de Agronomía y Zootecnia",
+      "grupo": "Facultades",
+      "nombre": "WALTER GUILLERMO VERGARA ABARCA",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8875419-r-1957-2026-unsaac",
+      "fuente": "R-1957-2026-UNSAAC (19-nov-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE CIENCIAS AGRARIAS"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Arquitectura y Artes Plásticas",
+      "grupo": "Facultades",
+      "nombre": "ADOLFO ANTONIO SALOMA GONZALEZ",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8802621-r-1792-2026-unsaac",
+      "fuente": "R-1792-2026-UNSAAC (26-oct-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE ARQUITECTURA E INGENIERIA CIVIL"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Ciencias Contables y Financieras",
+      "grupo": "Facultades",
+      "nombre": "ZENON LATORRE VALDEIGLESIAS",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8633691-cu-490-2026-unsaac",
+      "fuente": "CU-490-2026-UNSAAC (27-ago-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE CIENCIAS ADM. CONTAB. ECONOM. Y TURISMO"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Derecho y Ciencias Políticas",
+      "grupo": "Facultades",
+      "nombre": "JOSE BEJAR QUISPE",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8796006-cu-690-2026-unsaac",
+      "fuente": "CU-690-2026-UNSAAC (3-nov-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE DERECHO Y CIENCIAS SOCIALES"
+      },
+      "nota": "Decano titular reincorporado con eficacia anticipada desde el 17-oct-2026, tras un periodo fuera del cargo. En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decana de la Facultad de Enfermería",
+      "grupo": "Facultades",
+      "nombre": "CLORINDA CAJIGAS CHACON",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://busquedas.elperuano.pe/dispositivo/NL/2528128-1",
+      "fuente": "CU-303-2026-UNSAAC (18-jun-2026), El Peruano",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE CIENCIAS DE LA SALUD"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Ingeniería de Procesos",
+      "grupo": "Facultades",
+      "nombre": "ARNALDO MARIO HURTADO PEREZ",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8628656-r-1579-2026-unsaac",
+      "fuente": "R-1579-2026-UNSAAC (17-sep-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE INGENIERIA DE PROCESOS"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Administración y Turismo",
+      "grupo": "Facultades",
+      "nombre": "MANRIQUE BORDA PILINCO",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://busquedas.elperuano.pe/dispositivo/NL/2558117-1",
+      "fuente": "CU-590-2026-UNSAAC (24-sep-2026), El Peruano",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE CIENCIAS ADM. CONTAB. ECONOM. Y TURISMO"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Ciencias Biológicas",
+      "grupo": "Facultades",
+      "nombre": "LUCIANO JULIAN CRUZ MIRANDA",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8389595-r-923-2026-unsaac",
+      "fuente": "R-923-2026-UNSAAC (3-jul-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE CIENCIAS"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Ciencias Químicas, Físicas y Matemáticas",
+      "grupo": "Facultades",
+      "nombre": "DOMINGO WALTER KEHUARUCHO CARDENAS",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://busquedas.elperuano.pe/dispositivo/NL/2530601-1",
+      "fuente": "CU-319-2026-UNSAAC (22-jun-2026), El Peruano",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE CIENCIAS"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Ciencias Sociales",
+      "grupo": "Facultades",
+      "nombre": "FRANCISCO MEDINA MARTINEZ",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://busquedas.elperuano.pe/dispositivo/NL/2561818-1",
+      "fuente": "CU-400-2026-UNSAAC (20-jul-2026), El Peruano",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE DERECHO Y CIENCIAS SOCIALES"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decana de la Facultad de Comunicación Social e Idiomas",
+      "grupo": "Facultades",
+      "nombre": "MARIA DEL PILAR BENAVENTE GARCIA",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.unsaac.edu.pe/quienes-somos-3/",
+      "fuente": "Portal UNSAAC – Decanos (sin fecha)",
+      "confianza": "media",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE EDUCACION Y CIENCIAS DE LA COMUNICACION"
+      },
+      "nota": "Solo lo confirma el portal web, que no tiene fecha y en parte está desactualizado: todavía lista a Lauro Enciso como Decano de FIEEIM. No se encontró ninguna resolución de 2026 que la nombre como decana. En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Economía",
+      "grupo": "Facultades",
+      "nombre": "RAFAEL FERNANDO VARGAS SALINAS",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8633697-cu-491-2026-unsaac",
+      "fuente": "CU-491-2026-UNSAAC (27-ago-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
+        "dependencia": "FACULTAD DE CIENCIAS ADM. CONTAB. ECONOM. Y TURISMO"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Educación",
+      "grupo": "Facultades",
+      "nombre": "LEONARDO CHILE LETONA",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://busquedas.elperuano.pe/dispositivo/NL/2558164-1",
+      "fuente": "CU-586-2026-UNSAAC (24-sep-2026), El Peruano",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE EDUCACION Y CIENCIAS DE LA COMUNICACION"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Ingeniería Civil",
+      "grupo": "Facultades",
+      "nombre": "JOSE FRANCISCO SERRANO FLORES",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://busquedas.elperuano.pe/dispositivo/NL/2552106-1",
+      "fuente": "CU-475-2026-UNSAAC (21-ago-2026), El Peruano",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE ARQUITECTURA E INGENIERIA CIVIL"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Ingeniería Eléctrica, Electrónica, Informática y Mecánica",
+      "grupo": "Facultades",
+      "nombre": "JORGE HERMOGENES CHINCHIHUALPA GONZALES",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8222060-cu-232-2026-unsaac",
+      "fuente": "CU-232-2026-UNSAAC (15-may-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
+        "dependencia": "FACULTAD DE INGENIERIA ELECTRICA INFOR. Y MECANICA"
+      },
+      "nota": "Decano por encargo de puesto desde el 30-mar-2026 y hasta el 31-dic-2026; reemplaza a Lauro Enciso Rodas, que pasó a Rector. El portal web todavía lista a Enciso como decano (desactualizado). En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Medicina Humana",
+      "grupo": "Facultades",
+      "nombre": "HECTOR PAUCAR SOTOMAYOR",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://busquedas.elperuano.pe/dispositivo/NL/2561804-1",
+      "fuente": "CU-546-2026-UNSAAC (14-sep-2026), El Peruano",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A TIEMPO PARCIAL",
+        "dependencia": "FACULTAD DE CIENCIAS DE LA SALUD"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Ingeniería Geológica, Minas y Metalúrgica",
+      "grupo": "Facultades",
+      "nombre": "FREDY VICTOR BUSTAMANTE PRADO",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.unsaac.edu.pe/quienes-somos-3/",
+      "fuente": "Portal UNSAAC – Decanos (sin fecha)",
+      "confianza": "media",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE INGENIERIA GEOLOGICA MINAS Y METALURGIA"
+      },
+      "nota": "Solo lo confirma el portal web (sin fecha). La R-1673-2026-UNSAAC (5-oct-2026) lo llama solo 'profesor principal', en un trámite personal, y no es concluyente. No se encontró ninguna resolución de 2026 que lo nombre como decano. En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    },
+    {
+      "cargo": "Decano de la Facultad de Ciencias de la Salud",
+      "grupo": "Facultades",
+      "nombre": "NERIO GONGORA AMAUT",
+      "desde": null,
+      "norma": null,
+      "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8875419-r-1957-2026-unsaac",
+      "fuente": "R-1957-2026-UNSAAC (19-nov-2026)",
+      "confianza": "alta",
+      "en_planilla": {
+        "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+        "dependencia": "FACULTAD DE CIENCIAS DE LA SALUD"
+      },
+      "nota": "En la PAP 2026 figura como docente, no como decano.",
+      "fuentes_adicionales": [
+        "https://www.unsaac.edu.pe/quienes-somos-3/"
+      ]
+    }
+  ]
 }

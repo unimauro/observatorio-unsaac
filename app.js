@@ -510,6 +510,7 @@ function renderComedor() {
 }
 
 // ---- Autoridades ----
+const slug = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 const norm = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 function renderAutoridades() {
   const A = DATA.aut?.autoridades, grid = document.getElementById('autGrid');
@@ -519,7 +520,8 @@ function renderAutoridades() {
   let cur = 'Todos';
   const card = a => {
     const cf = a.nombre ? (a.confianza || 'media') : 'vacio';
-    return `<div class="acard ${cf}"><div class="c">${esc(a.cargo)}</div>
+    const id = 'aut-' + slug(a.cargo);
+    return `<div class="acard ${cf}" id="${id}"><div class="c">${esc(a.cargo)} <a class="share" href="#${id}" data-share="${id}" title="Copiar enlace a esta ficha">🔗</a></div>
       <div class="nm">${a.nombre ? esc(a.nombre) : '<span style="color:var(--muted)">No verificado</span>'}</div>
       <div class="meta">${a.nombre ? `<span class="conf ${esc(a.confianza || 'media')}">confianza ${esc(a.confianza || 'media')}</span> ` : ''}${a.norma ? esc(a.norma) : ''}${a.desde ? ' · desde ' + esc(a.desde) : ''}</div>
       ${a.en_planilla ? `<div class="meta">En planilla: ${esc(a.en_planilla.cargo || '')} · ${esc(a.en_planilla.dependencia || '')}</div>` : ''}
@@ -532,6 +534,8 @@ function renderAutoridades() {
   document.getElementById('autTabs').innerHTML = grupos.map(g => `<button data-g="${esc(g)}">${esc(g)}</button>`).join('');
   document.querySelectorAll('#autTabs button').forEach(b => b.addEventListener('click', () => { cur = b.dataset.g; draw(); }));
   draw();
+  const h = location.hash.slice(1);
+  if (h.startsWith('aut-')) { const a = A.find(x => 'aut-' + slug(x.cargo) === h); if (a && cur !== 'Todos') { cur = 'Todos'; draw(); } setTimeout(() => { const el = document.getElementById(h); if (el) { el.scrollIntoView({ block: 'center' }); el.style.outline = '3px solid var(--oro)'; } }, 400); }
   document.getElementById('autNote').innerHTML = `Corte: ${esc(DATA.aut._meta?.corte || '')}. ${esc(DATA.aut._meta?.nota || '')} Confianza <b>alta</b> = resolución o página oficial 2025–2026; <b>media</b> = fuente más antigua, prensa o solo planilla; <b>baja</b> = por confirmar. ¿Ves un dato desactualizado? Escríbenos.`;
 }
 
@@ -565,7 +569,10 @@ function initGuia() {
   gc.innerHTML = G.map(([i, t, d, h]) => h === 'chat' ? `<button class="gcard" onclick="document.getElementById('chat').classList.add('open');document.getElementById('chatIn').focus()"><span class="ic">${i}</span><b>${t}</b><span>${d}</span></button>` : `<a class="gcard" href="${h}"><span class="ic">${i}</span><b>${t}</b><span>${d}</span></a>`).join('');
   const inp = document.getElementById('gSearch'), out = document.getElementById('gRes');
   let tmr;
+  const q0 = new URLSearchParams(location.search).get('q');
+  if (q0) { inp.value = q0; setTimeout(() => { inp.dispatchEvent(new Event('input')); document.getElementById('guia').scrollIntoView(); }, 300); }
   inp.addEventListener('input', () => { clearTimeout(tmr); tmr = setTimeout(() => {
+    const u = new URL(location.href); if (inp.value.trim()) u.searchParams.set('q', inp.value.trim()); else u.searchParams.delete('q'); u.hash = 'guia'; history.replaceState(null, '', u);
     const r = searchAll(inp.value, 8);
     if (!r) { out.innerHTML = ''; return; }
     const hl = s => { let t = esc(s); r.T.forEach(x => { t = t.replace(new RegExp('(' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>'); }); return t; };
@@ -574,7 +581,7 @@ function initGuia() {
       + g('Personal (PAP 2026)', r.plan, p => `<b>${hl(p.nombre)}</b> — ${hl(p.cargo)} <small>· ${hl(p.dependencia)} · S/ ${fmtN(Math.round(p.total || p.remun || 0))}/mes</small>`, '#planilla')
       + g('Proveedores', r.prov, p => `<b>${hl(p.nombre)}</b> <small>RUC ${esc(p.ruc)} · S/ ${fmtN(Math.round(p.monto))}${p.dueno ? ' · ' + hl(p.dueno) : ''}</small>`, '#proveedores')
       + g('Órdenes del comedor', r.ord, o => `${esc(o.fecha)} · <b>${hl(o.proveedor)}</b> · S/ ${fmtN(Math.round(o.monto))}<br><small>${hl((o.descripcion || '').slice(0, 150))}</small>`, '#comedor');
-    out.innerHTML = html || `<div class="sitem">Sin resultados para «${esc(inp.value)}». Prueba con otra palabra o pregúntale al asistente 💬.</div>`;
+    out.innerHTML = (html ? `<div class="note" style="margin:0">Enlace a esta búsqueda: <a href="#" data-share-url="${esc(location.href)}">📋 copiar</a></div>` : '') + (html || `<div class="sitem">Sin resultados para «${esc(inp.value)}». Prueba con otra palabra o pregúntale al asistente 💬.</div>`);
   }, 180); });
 }
 function initChips() {
@@ -583,6 +590,22 @@ function initChips() {
   c.innerHTML = Q.map(q => `<button>${esc(q)}</button>`).join('');
   c.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { document.getElementById('chatIn').value = b.textContent; sendChat(); }));
 }
+
+// ---- Enlaces para compartir ----
+function copyLink(url, el) {
+  const done = () => { if (el) { const t = el.textContent; el.textContent = '✅ copiado'; setTimeout(() => el.textContent = t, 1400); } };
+  (navigator.clipboard?.writeText(url) || Promise.reject()).then(done).catch(() => { history.replaceState(null, '', url); done(); });
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-share],[data-share-url]'); if (!a) return;
+  e.preventDefault();
+  const url = a.dataset.shareUrl || (location.origin + location.pathname + '#' + a.dataset.share);
+  copyLink(url, a);
+});
+document.querySelectorAll('section[id] h2').forEach(h => {
+  const id = h.closest('section').id;
+  h.insertAdjacentHTML('beforeend', ` <a class="share h2share" href="#${id}" data-share="${id}" title="Copiar enlace a esta sección">🔗</a>`);
+});
 
 // ---- Asistente IA ----
 // Render seguro de markdown básico (negrita, viñetas, enlaces https) SIN dependencias:
@@ -609,7 +632,7 @@ const CHAT_HIST = [];
 function retrieveCtx(q) {
   const r = searchAll(q, 6); if (!r) return '';
   let c = ' DATOS RECUPERADOS DEL PORTAL PARA ESTA PREGUNTA (úsalos y cita la fuente; si no responden la pregunta, dilo):';
-  if (r.aut.length) c += ' AUTORIDADES: ' + r.aut.map(a => `${a.cargo}: ${a.nombre || 'NO VERIFICADO'}${a.norma ? ' (' + a.norma + ')' : ''}${a.desde ? ' desde ' + a.desde : ''}, confianza ${a.confianza || 's/d'}${a.nota ? ' — ' + a.nota : ''}${a.fuente_url ? ' [fuente: ' + a.fuente_url + ']' : ''}`).join('; ') + '.';
+  if (r.aut.length) c += ' AUTORIDADES: ' + r.aut.map(a => `${a.cargo}: ${a.nombre || 'NO VERIFICADO'}${a.norma ? ' (' + a.norma + ')' : ''}${a.desde ? ' desde ' + a.desde : ''}, confianza ${a.confianza || 's/d'}${a.nota ? ' — ' + a.nota : ''}${a.fuente_url ? ' [fuente: ' + a.fuente_url + ']' : ''} [ficha en el portal: ${location.origin + location.pathname}#aut-${slug(a.cargo)}]`).join('; ') + '. Al responder sobre una autoridad, incluye el enlace a su ficha en formato markdown [ver ficha](url).';
   if (r.plan.length) c += ' PERSONAL (PAP 2026, monto mensual presupuestado): ' + r.plan.map(p => `${p.nombre} — ${p.cargo}, ${p.dependencia}, S/${Math.round(p.total || p.remun || 0)}`).join('; ') + '.';
   if (r.prov.length) c += ' PROVEEDORES (OECE): ' + r.prov.map(p => `${p.nombre} RUC ${p.ruc} S/${Math.round(p.monto)}${p.dueno ? ' [' + String(p.dueno).slice(0, 80) + ']' : ''}`).join('; ') + '.';
   if (r.ord.length) c += ' ÓRDENES COMEDOR: ' + r.ord.slice(0, 4).map(o => `${o.fecha} ${o.proveedor} S/${Math.round(o.monto)}: ${(o.descripcion || '').slice(0, 90)}`).join('; ') + '.';
