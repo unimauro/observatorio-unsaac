@@ -319,7 +319,7 @@ function renderPlan() {
   ];
   if (hasPay) {
     kpis.push(['Masa mensual (nominal)', fmtM(P._meta?.masa_mensual_total || 0), fmtN(P.personas.length) + ' plazas ocupadas']);
-    kpis.push(['Remun. máx', 'S/ ' + fmtN(Math.round(P.personas[0]?.total || P.personas[0]?.remun || 0)), esc(P.personas[0]?.cargo || '')]);
+    kpis.push(['Remun. máx', 'S/ ' + fmtN(Math.round(P.personas[0]?.total || P.personas[0]?.remun || 0)), esc(P.personas[0]?.cargo || '') + ' (PAP, gestión anterior)']);
   } else kpis.push(['Nominal público', fmtN(P.personas.length), 'directorio de autoridades']);
   if (kp) kp.innerHTML = kpis.map(x => `<div class="kpi"><div class="v">${x[1]}</div><div class="l">${x[0]}</div><div class="s">${x[2] || ''}</div></div>`).join('');
   // charts régimen
@@ -592,7 +592,7 @@ function initGuia() {
     const hl = s => { let t = esc(s); r.T.forEach(x => { t = t.replace(new RegExp('(' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>'); }); return t; };
     const g = (title, arr, f, link) => arr.length ? `<div class="sgrp"><h4>${title} · <a href="${link}">ver sección</a></h4>${arr.map(x => `<div class="sitem">${f(x)}</div>`).join('')}</div>` : '';
     const html = g('Autoridades', r.aut, a => `<b>${hl(a.cargo)}</b>: ${a.nombre ? hl(a.nombre) : 'no verificado'} <small>${esc(a.norma || '')}</small>`, '#autoridades')
-      + g('Personal (PAP 2026)', r.plan, p => `<b>${hl(p.nombre)}</b> — ${hl(p.cargo)} <small>· ${hl(p.dependencia)} · S/ ${fmtN(Math.round(p.total || p.remun || 0))}/mes</small>`, '#planilla')
+      + g('Personal en planilla (PAP 2026 · cargos de la gestión anterior al 30-mar-2026)', r.plan, p => `<b>${hl(p.nombre)}</b> — ${hl(p.cargo)} <small>· ${hl(p.dependencia)} · S/ ${fmtN(Math.round(p.total || p.remun || 0))}/mes</small>`, '#planilla')
       + g('Proveedores', r.prov, p => `<b>${hl(p.nombre)}</b> <small>RUC ${esc(p.ruc)} · S/ ${fmtN(Math.round(p.monto))}${p.dueno ? ' · ' + hl(p.dueno) : ''}</small>`, '#proveedores')
       + g('Órdenes del comedor', r.ord, o => `${esc(o.fecha)} · <b>${hl(o.proveedor)}</b> · S/ ${fmtN(Math.round(o.monto))}<br><small>${hl((o.descripcion || '').slice(0, 150))}</small>`, '#comedor');
     out.innerHTML = (html ? `<div class="note" style="margin:0">Enlace a esta búsqueda: <a href="#" data-share-url="${esc(location.href)}">📋 copiar</a></div>` : '') + (html || `<div class="sitem">Sin resultados para «${esc(inp.value)}». Prueba con otra palabra o pregúntale al asistente 💬.</div>`);
@@ -647,7 +647,7 @@ function retrieveCtx(q) {
   const r = searchAll(q, 6); if (!r) return '';
   let c = ' DATOS RECUPERADOS DEL PORTAL PARA ESTA PREGUNTA (úsalos y cita la fuente; si no responden la pregunta, dilo):';
   if (r.aut.length) c += ' AUTORIDADES: ' + r.aut.map(a => `${a.cargo}: ${a.nombre || 'NO VERIFICADO'}${a.norma ? ' (' + a.norma + ')' : ''}${a.desde ? ' desde ' + a.desde : ''}, confianza ${a.confianza || 's/d'}${a.nota ? ' — ' + a.nota : ''}${a.fuente_url ? ' [fuente: ' + a.fuente_url + ']' : ''} [ficha en el portal: ${location.origin + location.pathname}#aut-${slug(a.cargo)}]`).join('; ') + '. Al responder sobre una autoridad, incluye el enlace a su ficha en formato markdown [ver ficha](url).';
-  if (r.plan.length) c += ' PERSONAL (PAP 2026, monto mensual presupuestado): ' + r.plan.map(p => `${p.nombre} — ${p.cargo}, ${p.dependencia}, S/${Math.round(p.total || p.remun || 0)}`).join('; ') + '.';
+  if (r.plan.length) c += ' PERSONAL (PAP 2026, monto mensual presupuestado; OJO: el PAP es de la gestión ANTERIOR al 30-mar-2026, sus cargos de rector/vicerrector/jefes NO son los actuales — para quién dirige hoy usa SOLO AUTORIDADES): ' + r.plan.map(p => `${p.nombre} — ${p.cargo}, ${p.dependencia}, S/${Math.round(p.total || p.remun || 0)}`).join('; ') + '.';
   if (r.prov.length) c += ' PROVEEDORES (OECE): ' + r.prov.map(p => `${p.nombre} RUC ${p.ruc} S/${Math.round(p.monto)}${p.dueno ? ' [' + String(p.dueno).slice(0, 80) + ']' : ''}`).join('; ') + '.';
   if (r.ord.length) c += ' ÓRDENES COMEDOR: ' + r.ord.slice(0, 4).map(o => `${o.fecha} ${o.proveedor} S/${Math.round(o.monto)}: ${(o.descripcion || '').slice(0, 90)}`).join('; ') + '.';
   return c;
@@ -696,7 +696,7 @@ function buildCtx() {
   const CB = DATA.comC?.cobertura_dic_2026?.brecha_viveres;
   if (CB) c += ` COMEDOR: contratos de víveres 2025-26 con vigencia registrada hasta ${CB.fin_mas_tardio_ciclo_2025}, pero hay órdenes de pago con cargo a esos contratos hasta oct-2026 (no se puede afirmar un corte de abastecimiento con datos públicos). La subasta SIE-1-2026 quedó NULA. Nuevos contratos LP-SM-4-2026 (abarrotes, verduras, frutas, carnes, pan) vigentes desde 21-27 oct 2026 hasta oct-2027: cubren diciembre en el papel. Servicio de alimentación en filiales: contratos vencidos ago/sep-2026, reemplazo CP SER-SM-4-2026 sin buena pro (Espinar cubierto hasta 31-dic-2026). Proveedores principales de alimentos: Espinoza Álvarez (carnes), Cruz Suárez (verduras/abarrotes), Cárdenas Córdova (frutas), Miranda Samanez (pollo). Detalle y buscadores en la sección Comedor.`;
   const AU = DATA.aut?.autoridades?.filter(a => a.nombre);
-  if (AU?.length) c += ' AUTORIDADES (con fuente; el jefe del OCI lo designa la Contraloría, no la universidad): ' + AU.slice(0, 14).map(a => `${a.cargo}: ${a.nombre}${a.norma ? ' (' + a.norma + ')' : ''}`).join('; ') + '.';
+  if (AU?.length) c += ' AUTORIDADES ACTUALES (gestión 2026-2031 desde el 30-mar-2026; con fuente; el jefe del OCI lo designa la Contraloría, no la universidad; PREVALECEN sobre cualquier cargo del PAP/planilla): ' + AU.slice(0, 40).map(a => `${a.cargo}: ${a.nombre}${a.norma ? ' (' + a.norma + ')' : ''}`).join('; ') + '.';
   const PA = DATA.comP?.proyeccion_2026?.alimentos_bienestar;
   if (PA) c += ` PRESUPUESTO VÍVERES COMEDOR 2026 (MEF, corte ${DATA.comP._meta?.corte}): PIM S/${(PA.pim / 1e6).toFixed(2)}M, devengado S/${(PA.devengado / 1e6).toFixed(2)}M, comprometido S/${(PA.compromiso_anual / 1e6).toFixed(2)}M, certificado S/${(PA.certificado / 1e6).toFixed(2)}M; saldo S/${(PA.saldo_pim_menos_devengado / 1e6).toFixed(2)}M, ritmo ~S/${(PA.promedio_mensual_ene_oct / 1e6).toFixed(2)}M/mes: ${PA.alcanza_a_diciembre_en_papel ? 'alcanza en papel hasta diciembre; el riesgo es de contratación a tiempo' : 'no alcanzaría'}.`;
   if (b) c += ` Investigación (OpenAlex, histórico): ${b.works} publicaciones, ${b.cited} citas, h-index ${b.h_index} — 2ª del país en el Índice de Investigación del observatorio de universidades (tras UPCH), la 1ª pública en impacto.`;

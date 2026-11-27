@@ -10,6 +10,7 @@
       "https://radiolasoberana.com/2026/03/28/en-la-unsaac-juramentan-las-nuevas-autoridades-electas/",
       "https://www.transparencia.gob.pe/enlaces/pte_transparencia_enlaces.aspx?id_entidad=10443",
       "https://transparencia.unsaac.edu.pe/",
+      "https://www.gob.pe/institucion/unsaac/informes-publicaciones/8014341-presupuesto-analitico-de-personal-pap-2026-unsaac",
       "data/planilla-unsaac.json (PAP 2026)"
     ]
   },
@@ -27,7 +28,7 @@
         "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
         "dependencia": "FACULTAD DE INGENIERIA ELECTRICA INFOR. Y MECANICA"
       },
-      "nota": "Electo en enero de 2026 para el periodo 2026-2031, juramentó el 27-mar-2026 y asumió al terminar la gestión de Eleazar Crucinta Ugarte (30-mar-2026). Firma como Rector las resoluciones CU publicadas en El Peruano de abril a octubre de 2026 (p. ej., CU-546-2026, publicada el 29-oct-2026). La PAP 2026 todavía lista a CRUCINTA UGARTE, ELEAZAR como RECTOR; ese dato es anterior al cambio de gestión.",
+      "nota": "Electo en enero de 2026 para el periodo 2026-2031, juramentó el 27-mar-2026 y asumió al terminar la gestión de Eleazar Crucinta Ugarte (30-mar-2026). Firma como Rector las resoluciones CU publicadas en El Peruano de abril a octubre de 2026 (p. ej., CU-546-2026, publicada el 29-oct-2026). La PAP 2026 todavía lista a CRUCINTA UGARTE, ELEAZAR como RECTOR; ese dato es anterior al cambio de gestión. Reemplaza en este archivo la versión inicial (d297775), que tomaba del PAP a Crucinta como Rector, a Taco Llave como Vicerrectora Académica y a Acurio Canal como Vicerrector de Investigación; esos datos son anteriores al cambio de gestión del 30-mar-2026.",
       "fuentes_adicionales": [
         "https://radiolasoberana.com/2026/03/28/en-la-unsaac-juramentan-las-nuevas-autoridades-electas/",
         "https://www.transparencia.gob.pe/enlaces/pte_transparencia_enlaces.aspx?id_entidad=10443",
@@ -116,10 +117,10 @@
       "desde": "2024-05-07",
       "norma": "Res. de Contraloría N° 234-2024-CG",
       "fuente_url": "https://www.gob.pe/institucion/unsaac/normas-legales/8712468-r-1605-2026-unsaac",
-      "fuente": "R-1605-2026-UNSAAC (22-sep-2026): toma conocimiento de vacaciones del jefe del OCI",
+      "fuente": "R-1605-2026-UNSAAC (22-sep-2026): toma conocimiento de vacaciones del jefe del OCI ; designación: El Peruano 08-may-2024",
       "confianza": "alta",
       "en_planilla": null,
-      "nota": "Lo designa la Contraloría (Ley 30742) por 3 años, hasta aprox. mayo de 2027. Sigue en funciones: la R-1605-2026-UNSAAC (22-sep-2026) lo nombra jefe del OCI y registra que la CPC Karen Julia Castillo Pérez lo reemplazó del 14 al 16-sep-2026. No figura en la planilla UNSAAC porque es personal de la Contraloría.",
+      "nota": "Reemplazó a Eyner León Ccana. Lo designa la Contraloría (Ley 30742) por 3 años, hasta aprox. mayo de 2027. Sigue en funciones: la R-1605-2026-UNSAAC (22-sep-2026) lo nombra jefe del OCI y registra que la CPC Karen Julia Castillo Pérez lo reemplazó del 14 al 16-sep-2026. No figura en la planilla UNSAAC porque es personal de la Contraloría. 'desde' es la fecha de la Res. 234-2024-CG; se publicó en El Peruano el 08-may-2024.",
       "fuentes_adicionales": [
         "https://busquedas.elperuano.pe/dispositivo/NL/2286516-1"
       ]
